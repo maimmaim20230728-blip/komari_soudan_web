@@ -33224,10 +33224,10 @@ window.KOMARI_DATA = {
       "hours": "",
       "src": {
        "org": "هيئة الهلال الأحمر السعودي",
-       "title": "اتصل بنا",
-       "url": "https://www.srca.gov.sa/contact-us/",
+       "title": "هيئة الهلال الأحمر السعودي - SRCA",
+       "url": "https://www.srca.gov.sa/",
        "kind": "fact",
-       "upd": "2026-09-16"
+       "upd": "2026-10-01"
       }
      },
      "en": {
@@ -33236,18 +33236,18 @@ window.KOMARI_DATA = {
       "hours": "",
       "src": {
        "org": "هيئة الهلال الأحمر السعودي",
-       "title": "اتصل بنا",
-       "url": "https://www.srca.gov.sa/contact-us/",
+       "title": "هيئة الهلال الأحمر السعودي - SRCA",
+       "url": "https://www.srca.gov.sa/",
        "kind": "fact",
-       "upd": "2026-09-16"
+       "upd": "2026-10-01"
       }
      },
      "src": {
       "org": "هيئة الهلال الأحمر السعودي",
-      "title": "اتصل بنا",
-      "url": "https://www.srca.gov.sa/contact-us/",
+      "title": "هيئة الهلال الأحمر السعودي - SRCA",
+      "url": "https://www.srca.gov.sa/",
       "kind": "fact",
-      "upd": "2026-09-16"
+      "upd": "2026-10-01"
      }
     },
     {
