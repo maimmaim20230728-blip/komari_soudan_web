@@ -5088,7 +5088,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-11-24"
       }
      },
      "en": {
@@ -5100,7 +5100,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-11-24"
       }
      },
      "src": {
@@ -5108,7 +5108,7 @@ window.KOMARI_DATA = {
       "title": "Les lignes d’écoute",
       "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
       "kind": "fact",
-      "upd": "2026-11-16"
+      "upd": "2026-11-24"
      }
     },
     {
@@ -5127,7 +5127,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-11-24"
       }
      },
      "en": {
@@ -5139,7 +5139,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-11-24"
       }
      },
      "src": {
@@ -5147,7 +5147,7 @@ window.KOMARI_DATA = {
       "title": "Les lignes d’écoute",
       "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
       "kind": "fact",
-      "upd": "2026-11-16"
+      "upd": "2026-11-24"
      }
     },
     {
@@ -5588,33 +5588,33 @@ window.KOMARI_DATA = {
      "url": "",
      "linkOk": false,
      "fr": {
-      "name": "Autisme Info Service",
+      "name": "Ligne nationale d’écoute, d’information et d’orientation (Maison de l’autisme)",
       "desc": "Pour échanger sur votre situation personnelle autour de l’autisme, avec une écoutante, par téléphone ou par e-mail.",
-      "hours": "Du lundi au vendredi, de 9 h à 13 h et de 14 h à 17 h ; le mardi, aussi de 18 h à 20 h.",
+      "hours": "Du lundi au vendredi, de 9 h à 13 h et de 14 h à 17 h. Des horaires en soirée (18 h à 20 h) existent certains jours : renseignez-vous auprès de la Maison de l’autisme.",
       "src": {
        "org": "Maison de l’autisme",
-       "title": "Qu’est-ce que la Maison de l’autisme ?",
-       "url": "https://maisondelautisme.gouv.fr/presentation-maison-de-l-autisme/",
+       "title": "La Maison de l'autisme",
+       "url": "https://maisondelautisme.gouv.fr/reseau-tnd/maison-de-l-autisme",
        "kind": "fact",
        "upd": "none"
       }
      },
      "en": {
-      "name": "Autisme Info Service (autism helpline)",
+      "name": "Maison de l’autisme national helpline (listening, information and guidance)",
       "desc": "To talk about your own situation around autism with a listener, by phone or by e-mail.",
-      "hours": "Monday to Friday, 9 a.m. to 1 p.m. and 2 p.m. to 5 p.m.; on Tuesdays, also 6 p.m. to 8 p.m.",
+      "hours": "Monday to Friday, 9 a.m. to 1 p.m. and 2 p.m. to 5 p.m. There are also evening hours (6 p.m. to 8 p.m.) on some days: check with the Maison de l’autisme.",
       "src": {
        "org": "Maison de l’autisme",
-       "title": "Qu’est-ce que la Maison de l’autisme ?",
-       "url": "https://maisondelautisme.gouv.fr/presentation-maison-de-l-autisme/",
+       "title": "La Maison de l'autisme",
+       "url": "https://maisondelautisme.gouv.fr/reseau-tnd/maison-de-l-autisme",
        "kind": "fact",
        "upd": "none"
       }
      },
      "src": {
       "org": "Maison de l’autisme",
-      "title": "Qu’est-ce que la Maison de l’autisme ?",
-      "url": "https://maisondelautisme.gouv.fr/presentation-maison-de-l-autisme/",
+      "title": "La Maison de l'autisme",
+      "url": "https://maisondelautisme.gouv.fr/reseau-tnd/maison-de-l-autisme",
       "kind": "fact",
       "upd": "none"
      }
@@ -5632,8 +5632,8 @@ window.KOMARI_DATA = {
       "hours": "Selon le centre.",
       "src": {
        "org": "Maison de l’autisme",
-       "title": "Qu'est-ce qu'un centre de ressources autisme (CRA)",
-       "url": "https://maisondelautisme.gouv.fr/accueil/centre-ressources-autisme-cra/",
+       "title": "Les centres de ressources autisme (CRA)",
+       "url": "https://maisondelautisme.gouv.fr/reseau-tnd/cra",
        "kind": "fact",
        "upd": "none"
       }
@@ -5644,16 +5644,16 @@ window.KOMARI_DATA = {
       "hours": "Depends on the center.",
       "src": {
        "org": "Maison de l’autisme",
-       "title": "Qu'est-ce qu'un centre de ressources autisme (CRA)",
-       "url": "https://maisondelautisme.gouv.fr/accueil/centre-ressources-autisme-cra/",
+       "title": "Les centres de ressources autisme (CRA)",
+       "url": "https://maisondelautisme.gouv.fr/reseau-tnd/cra",
        "kind": "fact",
        "upd": "none"
       }
      },
      "src": {
       "org": "Maison de l’autisme",
-      "title": "Qu'est-ce qu'un centre de ressources autisme (CRA)",
-      "url": "https://maisondelautisme.gouv.fr/accueil/centre-ressources-autisme-cra/",
+      "title": "Les centres de ressources autisme (CRA)",
+      "url": "https://maisondelautisme.gouv.fr/reseau-tnd/cra",
       "kind": "fact",
       "upd": "none"
      }
@@ -6255,24 +6255,24 @@ window.KOMARI_DATA = {
        },
        {
         "name": "Troubles des conduites alimentaires (anorexie mentale, boulimie, frénésie alimentaire)",
-        "why": "« Les troubles des conduites alimentaires, ou TCA, sont également appelés troubles des comportements alimentaires. Il en existe trois : l’anorexie, la boulimie et la frénésie alimentaire, appelée auparavant hyperphagie boulimique. »",
+        "why": "« Les trois plus connues sont l’anorexie mentale, la boulimie nerveuse et l’hyperphagie boulimique (ou trouble de la frénésie alimentaire). »",
         "src": {
          "org": "© Psycom",
-         "title": "Troubles des conduites alimentaires (TCA)",
-         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-des-conduites-alimentaires-tca/",
+         "title": "Troubles du comportement alimentaire (TCA)",
+         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "quote",
-         "upd": "2026-09-07"
+         "upd": "2026-12-02"
         }
        },
        {
         "name": "Trouble de l’apport alimentaire évitant-restrictif (ARFID)",
-        "why": "« Ils comprennent le trouble de l’apport alimentaire évitant-restrictif ou ARFID, la personne étant très sélective dans ce qu’elle mange ; le Pica, dans lequel la personne peut manger des substances non comestibles, comme de la terre ou de la craie ; le trouble de rumination-régurgitation, dans lequel la personne régurgite et remâche les aliments. »",
+        "why": "« Nos difficultés peuvent notamment être liées à des particularités sensorielles (sensibilités aux goûts, aux odeurs ou aux textures des aliments par exemple) ou à une peur de l’ingestion apparue après un épisode marquant comme une fausse route. »",
         "src": {
          "org": "© Psycom",
-         "title": "Troubles des conduites alimentaires (TCA)",
-         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-des-conduites-alimentaires-tca/",
+         "title": "Troubles du comportement alimentaire (TCA)",
+         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "quote",
-         "upd": "2026-09-07"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -6291,10 +6291,10 @@ window.KOMARI_DATA = {
         "why": "Cette page explique que les difficultés avec l’alimentation sont fréquentes chez les personnes avec autisme : un choix d’aliments très limité, le refus de certaines textures, couleurs ou odeurs, des rituels autour des repas, ou le stress des repas en groupe. Elle indique qu’elles sont souvent liées à des particularités sensorielles et à un fort besoin de prévisibilité.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Particularités alimentaires chez les personnes avec autisme",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/particularites-alimentaires-autisme/",
+         "title": "Particularités alimentaires dans l’autisme : repérage clinique, évaluation fonctionnelle et stratégies d’accompagnement",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/alimentation-autisme-pro",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -6527,10 +6527,10 @@ window.KOMARI_DATA = {
         "why": "Selon cette page, dans le trouble du spectre de l’autisme, l’attention peut se fixer très fortement sur un centre d’intérêt, avec du mal à passer à autre chose ; la pensée peut aussi être rigide, avec un besoin de routine. Elle rappelle que certaines difficultés ressemblent à celles du TDAH sans avoir les mêmes causes.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Autisme et TDAH : quand les troubles coexistent",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/autisme-et-tdah/",
+         "title": "Qu’est-ce que le trouble déficit de l’attention avec ou sans hyperactivité (TDAH) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/tdah-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -6616,10 +6616,10 @@ window.KOMARI_DATA = {
         "why": "Selon cette page, une personne autiste peut prendre les mots au pied de la lettre et avoir du mal avec ce qui est sous-entendu ou avec les codes sociaux. La page parle aussi d’un besoin de routines très précises, de difficultés face aux changements, et de sons, de lumières ou de textures perçus plus fort ou moins fort.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Qu’est-ce que l’autisme ?",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/qu-est-ce-que-l-autisme/",
+         "title": "Qu'est-ce que le trouble du spectre de l'autisme (TSA) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/trouble-spectre-autisme-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -6693,13 +6693,13 @@ window.KOMARI_DATA = {
        },
        {
         "name": "Trouble développemental de la coordination (dyspraxie)",
-        "why": "Cette page explique que ce trouble touche la planification et la coordination des gestes, avec des effets sur l’écriture et sur les gestes fins. Elle cite aussi la dysgraphie, une difficulté du geste d’écriture, qui devient lent, douloureux ou difficile à relire.",
+        "why": "Cette page explique que ce trouble désigne des difficultés importantes et durables à apprendre et à réaliser des gestes coordonnés adaptés à l’âge. Elle cite de la maladresse, de la lenteur et un manque de précision dans les activités motrices. Elle indique que ces difficultés peuvent toucher l’écriture ou le dessin, le découpage et l’habillage.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Troubles dys au sein des TND",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/troubles-dys/",
+         "title": "Que sont les troubles moteurs (tics, stéréotypies, TDC) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/troubles-moteurs-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        },
        {
@@ -6859,12 +6859,12 @@ window.KOMARI_DATA = {
       },
       {
        "h": "Vous pouvez parler de vos difficultés, même sans diagnostic",
-       "body": "Même sans nom de maladie, vous pouvez parler de vos difficultés telles qu’elles sont. Par exemple, toute personne concernée par des difficultés psychiques ou par des troubles du neurodéveloppement peut s’adresser au centre médico-psychologique (CMP) de son secteur : on peut y prendre rendez-vous directement, et les séances sont gratuites. Votre médecin traitant peut aussi être un premier interlocuteur.\n\nAu travail, vous pouvez demander un rendez-vous au médecin du travail (ou au médecin de prévention dans la fonction publique) à tout moment. Les salariés peuvent le contacter directement, sans demander l’accord de l’employeur, et cette demande ne peut pas être sanctionnée. Le médecin du travail et le médecin traitant sont tenus au secret professionnel : ils ne donnent à l’employeur aucune information médicale vous concernant. Le médecin du travail peut proposer à l’employeur des aménagements du poste ou du temps de travail.\n\nDans le droit du travail, l’obligation pour l’employeur de prévoir les aménagements nécessaires (on parle d’aménagement raisonnable) concerne les personnes dont le handicap est reconnu (RQTH, par exemple). Dans ce cadre, l’employeur doit prendre en compte les recommandations écrites du médecin du travail et, s’il refuse un aménagement, en expliquer les raisons. Sans reconnaissance, vous pouvez quand même demander un aménagement de poste ou d’horaires, et en parler par l’intermédiaire du médecin du travail. Déclarer une RQTH à l’employeur n’est pas obligatoire : c’est un choix personnel. En cas de refus vécu comme une discrimination, le Défenseur des droits peut être contacté.\n\nCe que vous souhaitez, et ce qui est faisable, dépend de la situation et de l’autre personne : cela se décide en en parlant ensemble.",
+       "body": "Même sans nom de maladie, vous pouvez parler de vos difficultés telles qu’elles sont. Par exemple, toute personne concernée par des difficultés psychiques ou par des troubles du neurodéveloppement peut s’adresser au centre médico-psychologique (CMP) de son secteur : il accueille tout le monde, sans condition et sans avance de frais. Votre médecin traitant peut aussi être un premier interlocuteur.\n\nAu travail, vous pouvez demander un rendez-vous au médecin du travail (ou au médecin de prévention dans la fonction publique) à tout moment. Les salariés peuvent le contacter directement, sans demander l’accord de l’employeur, et cette demande ne peut pas être sanctionnée. Le médecin du travail et le médecin traitant sont tenus au secret professionnel : ils ne donnent à l’employeur aucune information médicale vous concernant. Le médecin du travail peut proposer à l’employeur des aménagements du poste ou du temps de travail.\n\nDans le droit du travail, l’obligation pour l’employeur de prévoir les aménagements nécessaires (on parle d’aménagement raisonnable) concerne les personnes dont le handicap est reconnu (RQTH, par exemple). Dans ce cadre, l’employeur doit prendre en compte les recommandations écrites du médecin du travail et, s’il refuse un aménagement, en expliquer les raisons. Sans reconnaissance, vous pouvez quand même demander un aménagement de poste ou d’horaires, et en parler par l’intermédiaire du médecin du travail. Déclarer une RQTH à l’employeur n’est pas obligatoire : c’est un choix personnel. En cas de refus vécu comme une discrimination, le Défenseur des droits peut être contacté.\n\nCe que vous souhaitez, et ce qui est faisable, dépend de la situation et de l’autre personne : cela se décide en en parlant ensemble.",
        "srcs": [
         {
-         "org": "Maison de l’autisme",
-         "title": "Acteurs et organismes dans l’autisme",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/acteurs-et-organismes-autisme/",
+         "org": "Santé publique France (Santé Mentale Info Service)",
+         "title": "Où consulter ?",
+         "url": "https://www.santementale-info-service.fr/trouver-de-l-aide/toutes-les-aides/ou-consulter",
          "kind": "fact",
          "upd": "none"
         },
@@ -6988,11 +6988,11 @@ window.KOMARI_DATA = {
        }
       },
       {
-       "text": "Centre médico-psychologique (CMP) : « Toute personne concernée par des troubles neurodéveloppementaux ou psychiques peut consulter ou être accueillie dans un centre médico-psychologique. »",
+       "text": "Centre médico-psychologique (CMP) : « Cette structure accueille tout le monde, sans condition et sans avance de frais. »",
        "src": {
-        "org": "Maison de l’autisme",
-        "title": "Acteurs et organismes dans l’autisme",
-        "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/acteurs-et-organismes-autisme/",
+        "org": "Santé publique France (Santé Mentale Info Service)",
+        "title": "Où consulter ?",
+        "url": "https://www.santementale-info-service.fr/trouver-de-l-aide/toutes-les-aides/ou-consulter",
         "kind": "quote",
         "upd": "none"
        }
@@ -7568,24 +7568,24 @@ window.KOMARI_DATA = {
        },
        {
         "name": "Eating disorders (anorexia nervosa, bulimia nervosa, binge-eating disorder)",
-        "why": "This page describes three eating disorders, called TCA in French: anorexia, bulimia and binge-eating disorder, which was once called hyperphagie boulimique. It notes that they also go by another French name, troubles des comportements alimentaires.",
+        "why": "This page describes three eating disorders, known in French as TCA (troubles du comportement alimentaire): anorexia nervosa, bulimia nervosa and hyperphagie boulimique, also called binge-eating disorder (trouble de la frénésie alimentaire). It notes that they are also called troubles des conduites alimentaires.",
         "src": {
-         "org": "Psycom",
-         "title": "Troubles des conduites alimentaires (TCA)",
-         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-des-conduites-alimentaires-tca/",
+         "org": "© Psycom",
+         "title": "Troubles du comportement alimentaire (TCA)",
+         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "fact",
-         "upd": "2026-09-07"
+         "upd": "2026-12-02"
         }
        },
        {
         "name": "Avoidant/restrictive food intake disorder (ARFID)",
-        "why": "This page describes ARFID as a disorder in which the person is very selective about what they eat. It also describes pica, in which a person may eat things that are not food, such as soil or chalk, and rumination-regurgitation disorder, in which a person brings food back up and chews it again.",
+        "why": "This page describes ARFID as a disorder in which a person has trouble eating enough, or eating a varied enough range of foods, to get the nutrients and energy the body needs. It says the difficulties can be linked to sensory differences, such as sensitivity to tastes, smells or textures, or to a fear of swallowing that began after a distressing episode such as choking. It also describes pica, in which a person regularly eats non-food substances such as chalk, soil or soap.",
         "src": {
-         "org": "Psycom",
-         "title": "Troubles des conduites alimentaires (TCA)",
-         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-des-conduites-alimentaires-tca/",
+         "org": "© Psycom",
+         "title": "Troubles du comportement alimentaire (TCA)",
+         "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "fact",
-         "upd": "2026-09-07"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -7604,10 +7604,10 @@ window.KOMARI_DATA = {
         "why": "This page explains that difficulties with eating are common among people with autism: a very limited choice of foods, refusing certain textures, colors or smells, rituals around meals, or stress at group meals. It says that they are often linked to sensory differences and a strong need for predictability.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Particularités alimentaires chez les personnes avec autisme",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/particularites-alimentaires-autisme/",
+         "title": "Particularités alimentaires dans l’autisme : repérage clinique, évaluation fonctionnelle et stratégies d’accompagnement",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/alimentation-autisme-pro",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -7840,10 +7840,10 @@ window.KOMARI_DATA = {
         "why": "According to this page, in autism spectrum disorder, attention can lock very strongly onto one interest, with difficulty moving on to something else. Thinking can also be rigid, with a need for routine. The page points out that some difficulties look like those of ADHD without having the same causes.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Autisme et TDAH : quand les troubles coexistent",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/autisme-et-tdah/",
+         "title": "Qu’est-ce que le trouble déficit de l’attention avec ou sans hyperactivité (TDAH) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/tdah-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -7929,10 +7929,10 @@ window.KOMARI_DATA = {
         "why": "According to this page, a person with autism may take words literally and have difficulty with what is implied or with social codes. The page also talks about a need for very precise routines, difficulty with changes, and sounds, lights or textures felt more strongly or less strongly.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Qu’est-ce que l’autisme ?",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/qu-est-ce-que-l-autisme/",
+         "title": "Qu'est-ce que le trouble du spectre de l'autisme (TSA) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/trouble-spectre-autisme-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        }
       ],
@@ -8006,13 +8006,13 @@ window.KOMARI_DATA = {
        },
        {
         "name": "Developmental coordination disorder (DCD, dyspraxia)",
-        "why": "This page explains that this disorder affects the planning and coordination of movements, with effects on handwriting and on fine motor skills. It also mentions dysgraphia, a difficulty with the movements of handwriting, which becomes slow, painful or hard to read.",
+        "why": "This page explains that this disorder means significant and lasting difficulty learning and carrying out coordinated movements appropriate for a person’s age. It lists clumsiness, slowness and a lack of precision in motor activities. It says these difficulties can affect writing or drawing, cutting out and getting dressed.",
         "src": {
          "org": "Maison de l’autisme",
-         "title": "Troubles dys au sein des TND",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/troubles-dys/",
+         "title": "Que sont les troubles moteurs (tics, stéréotypies, TDC) ?",
+         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques/troubles-moteurs-tnd",
          "kind": "fact",
-         "upd": "none"
+         "upd": "2026-11-06"
         }
        },
        {
@@ -8172,12 +8172,12 @@ window.KOMARI_DATA = {
       },
       {
        "h": "You can talk about your difficulties, even without a diagnosis",
-       "body": "Even without the name of an illness, you can talk about your difficulties as they are. For example, anyone affected by psychological difficulties or by neurodevelopmental disorders can go to the centre médico-psychologique (CMP) for their area: you can make an appointment directly, and the sessions are free. Your regular doctor (médecin traitant) can also be a first point of contact.\n\nAt work, you can ask the occupational physician (médecin du travail), or the prevention doctor (médecin de prévention) in the civil service, for an appointment at any time. Employees can contact them directly, without asking the employer's agreement, and the employer cannot penalize them for this request. The occupational physician and your regular doctor are bound by professional confidentiality: they give your employer no medical information about you. The occupational physician can propose adjustments to your workstation or working hours to the employer.\n\nUnder employment law, the employer's obligation to provide the necessary adjustments (known as reasonable accommodation, aménagement raisonnable) applies to people whose disability is recognized (RQTH, for example). In that framework, the employer must take into account the occupational physician's written recommendations and, if the employer refuses an adjustment, explain why. Without recognition, you can still ask for an adjustment of your workstation or hours, and discuss it through the occupational physician. Declaring an RQTH to your employer is not compulsory: it is a personal choice. If a refusal feels like discrimination, you can contact the Défenseur des droits (Defender of Rights).\n\nWhat you would like, and what is feasible, depends on the situation and on the other person: it is decided by talking about it together.",
+       "body": "Even without the name of an illness, you can talk about your difficulties as they are. For example, anyone affected by psychological difficulties or by neurodevelopmental disorders can go to the centre médico-psychologique (CMP) for their area: it welcomes everyone, with no conditions and no advance payment. Your regular doctor (médecin traitant) can also be a first point of contact.\n\nAt work, you can ask the occupational physician (médecin du travail), or the prevention doctor (médecin de prévention) in the civil service, for an appointment at any time. Employees can contact them directly, without asking the employer's agreement, and the employer cannot penalize them for this request. The occupational physician and your regular doctor are bound by professional confidentiality: they give your employer no medical information about you. The occupational physician can propose adjustments to your workstation or working hours to the employer.\n\nUnder employment law, the employer's obligation to provide the necessary adjustments (known as reasonable accommodation, aménagement raisonnable) applies to people whose disability is recognized (RQTH, for example). In that framework, the employer must take into account the occupational physician's written recommendations and, if the employer refuses an adjustment, explain why. Without recognition, you can still ask for an adjustment of your workstation or hours, and discuss it through the occupational physician. Declaring an RQTH to your employer is not compulsory: it is a personal choice. If a refusal feels like discrimination, you can contact the Défenseur des droits (Defender of Rights).\n\nWhat you would like, and what is feasible, depends on the situation and on the other person: it is decided by talking about it together.",
        "srcs": [
         {
-         "org": "Maison de l’autisme",
-         "title": "Acteurs et organismes dans l’autisme",
-         "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/acteurs-et-organismes-autisme/",
+         "org": "Santé publique France (Santé Mentale Info Service)",
+         "title": "Où consulter ?",
+         "url": "https://www.santementale-info-service.fr/trouver-de-l-aide/toutes-les-aides/ou-consulter",
          "kind": "fact",
          "upd": "none"
         },
@@ -8301,11 +8301,11 @@ window.KOMARI_DATA = {
        }
       },
       {
-       "text": "Centre médico-psychologique (CMP): This page explains that people with neurodevelopmental or psychological disorders can all go to a CMP, whether to have a consultation or to be welcomed there.",
+       "text": "Centre médico-psychologique (CMP): This page says that a CMP welcomes everyone, with no conditions and no advance payment.",
        "src": {
-        "org": "Maison de l’autisme",
-        "title": "Acteurs et organismes dans l’autisme",
-        "url": "https://maisondelautisme.gouv.fr/fiches-pratiques-autisme/acteurs-et-organismes-autisme/",
+        "org": "Santé publique France (Santé Mentale Info Service)",
+        "title": "Où consulter ?",
+        "url": "https://www.santementale-info-service.fr/trouver-de-l-aide/toutes-les-aides/ou-consulter",
         "kind": "fact",
         "upd": "none"
        }
@@ -21685,14 +21685,14 @@ window.KOMARI_DATA = {
       },
       "names": [
        {
-        "name": "甲狀腺亢進症",
-        "why": "新聞稿寫到，甲狀腺亢進時，會有心悸、手抖等情形，咖啡、濃茶等刺激性飲品可能讓心悸和焦慮更明顯。",
+        "name": "甲狀腺功能亢進",
+        "why": "頁面（寫作「甲狀腺機能亢進」）寫到，這時有時會精神亢奮、手抖、心跳快，也會焦慮不安、睡不著；也寫到，光有這些情形，並不能說就是這個問題。",
         "src": {
-         "org": "臺北市政府衛生局",
-         "title": "甲狀腺亢進",
-         "url": "https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&sms=72544237BBE4C5F6&s=6BBABDA76F1F086B",
-         "kind": "summary",
-         "upd": "114-11-13"
+         "org": "臺北榮民總醫院護理部",
+         "title": "甲狀腺機能亢進之照護",
+         "url": "https://ihealth.vghtpe.gov.tw/media/1077",
+         "kind": "fact",
+         "upd": "2025-05-01"
         }
        },
        {
@@ -22055,14 +22055,14 @@ window.KOMARI_DATA = {
       },
       "names": [
        {
-        "name": "甲狀腺亢進症",
-        "why": "頁面寫到，甲狀腺分泌過多賀爾蒙時，身體的代謝會變快，可能出現心悸、手抖，也可能食慾很好、體重卻下降。",
+        "name": "甲狀腺功能亢進",
+        "why": "頁面（寫作「甲狀腺機能亢進」）寫到，這時有時會食慾增加但體重下降，也會手抖、心跳快；也寫到，光有這些情形，並不能說就是這個問題。",
         "src": {
-         "org": "臺北市政府衛生局",
-         "title": "甲狀腺亢進",
-         "url": "https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&sms=72544237BBE4C5F6&s=6BBABDA76F1F086B",
-         "kind": "summary",
-         "upd": "114-11-13"
+         "org": "臺北榮民總醫院護理部",
+         "title": "甲狀腺機能亢進之照護",
+         "url": "https://ihealth.vghtpe.gov.tw/media/1077",
+         "kind": "fact",
+         "upd": "2025-05-01"
         }
        },
        {
@@ -22876,13 +22876,13 @@ window.KOMARI_DATA = {
       "names": [
        {
         "name": "Hyperthyroidism (overactive thyroid)",
-        "why": "The press release says that with an overactive thyroid there can be palpitations, shaky hands and similar changes, and that stimulating drinks such as coffee and strong tea can make the palpitations and anxiety more noticeable.",
+        "why": "The page (which writes the name as 甲狀腺機能亢進) says that with this, a person sometimes feels wound up, has shaky hands and a fast heartbeat, and also feels anxious and restless and cannot sleep. It also says that having these things alone does not mean it is this condition.",
         "src": {
-         "org": "臺北市政府衛生局",
-         "title": "甲狀腺亢進",
-         "url": "https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&sms=72544237BBE4C5F6&s=6BBABDA76F1F086B",
-         "kind": "summary",
-         "upd": "114-11-13"
+         "org": "臺北榮民總醫院護理部",
+         "title": "甲狀腺機能亢進之照護",
+         "url": "https://ihealth.vghtpe.gov.tw/media/1077",
+         "kind": "fact",
+         "upd": "2025-05-01"
         }
        },
        {
@@ -23246,13 +23246,13 @@ window.KOMARI_DATA = {
       "names": [
        {
         "name": "Hyperthyroidism (overactive thyroid)",
-        "why": "The page says that when the thyroid makes too much hormone, the body's metabolism speeds up, and a person may have a racing heart and shaky hands, or may have a good appetite and still lose weight.",
+        "why": "The page (which writes the name as 甲狀腺機能亢進) says that with this, a person sometimes has a bigger appetite but loses weight, and also has shaky hands and a fast heartbeat. It also says that having these things alone does not mean it is this condition.",
         "src": {
-         "org": "臺北市政府衛生局",
-         "title": "甲狀腺亢進",
-         "url": "https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&sms=72544237BBE4C5F6&s=6BBABDA76F1F086B",
-         "kind": "summary",
-         "upd": "114-11-13"
+         "org": "臺北榮民總醫院護理部",
+         "title": "甲狀腺機能亢進之照護",
+         "url": "https://ihealth.vghtpe.gov.tw/media/1077",
+         "kind": "fact",
+         "upd": "2025-05-01"
         }
        },
        {
@@ -24509,8 +24509,8 @@ window.KOMARI_DATA = {
       "hours": "Per telefono, dal lunedì al venerdì, dalle 10.30 alle 12.30. Orario italiano.",
       "src": {
        "org": "Garante per la protezione dei dati personali",
-       "title": "Contatti - URP",
-       "url": "https://www.garanteprivacy.it/home/footer/contatti",
+       "title": "URP",
+       "url": "https://www.garanteprivacy.it/urp",
        "kind": "fact",
        "upd": "none"
       }
@@ -24521,16 +24521,16 @@ window.KOMARI_DATA = {
       "hours": "By phone, Monday to Friday, from 10:30 a.m. to 12:30 p.m. Italian time.",
       "src": {
        "org": "Garante per la protezione dei dati personali",
-       "title": "Contatti - URP",
-       "url": "https://www.garanteprivacy.it/home/footer/contatti",
+       "title": "URP",
+       "url": "https://www.garanteprivacy.it/urp",
        "kind": "fact",
        "upd": "none"
       }
      },
      "src": {
       "org": "Garante per la protezione dei dati personali",
-      "title": "Contatti - URP",
-      "url": "https://www.garanteprivacy.it/home/footer/contatti",
+      "title": "URP",
+      "url": "https://www.garanteprivacy.it/urp",
       "kind": "fact",
       "upd": "none"
      }
@@ -27530,34 +27530,34 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "sv": {
       "name": "Habilitering",
-      "desc": "Habilitering är stöd till personer med en varaktig funktionsnedsättning och till deras anhöriga. I Stockholms län tar Habilitering & Hälsa emot personer med till exempel autism, intellektuell funktionsnedsättning eller rörelsenedsättning, och det finns också center med stöd vid bland annat adhd och förvärvad hjärnskada. Titta på 1177.se för vad som finns i din region.",
+      "desc": "Habilitering är stöd till personer som har en funktionsnedsättning. Även närstående kan få råd och stöd. Habiliteringen kan till exempel ge stöd vid autism, intellektuell funktionsnedsättning, rörelsenedsättning, dövblindhet eller en hjärnskada som man har fått senare i livet. Titta på 1177.se för vad som finns i din region.",
       "hours": "",
       "src": {
        "org": "1177 (ett samarbete mellan Sveriges regioner)",
        "title": "Habilitering i Stockholms län",
-       "url": "https://www.1177.se/Stockholm/undersokning-behandling/habilitering/habilitering-i-stockholms-lan/",
+       "url": "https://www.1177.se/Stockholm/sa-fungerar-varden/varden-i-stockholms-lan/hjalp-att-valja-mottagning/habilitering-i-stockholms-lan/",
        "kind": "fact",
-       "upd": "2026-07-17"
+       "upd": "2026-11-26"
       }
      },
      "en": {
-      "name": "Habilitering (support for people with a lasting disability)",
-      "desc": "Habilitering is support for people with a lasting disability and for their relatives. In Stockholm County, Habilitering & Hälsa receives people with, for example, autism, intellectual disability or a mobility impairment, and there are also centers with support for, among other things, ADHD and acquired brain injury. Look at 1177.se for what is available in your region.",
+      "name": "Habilitering (support for people with a disability)",
+      "desc": "Habilitering is support for people who have a disability. Relatives can also get advice and support. Habilitering can, for example, give support with autism, intellectual disability, mobility impairment, deafblindness or a brain injury acquired later in life. Look at 1177.se for what is available in your region.",
       "hours": "",
       "src": {
        "org": "1177 (ett samarbete mellan Sveriges regioner)",
        "title": "Habilitering i Stockholms län",
-       "url": "https://www.1177.se/Stockholm/undersokning-behandling/habilitering/habilitering-i-stockholms-lan/",
+       "url": "https://www.1177.se/Stockholm/sa-fungerar-varden/varden-i-stockholms-lan/hjalp-att-valja-mottagning/habilitering-i-stockholms-lan/",
        "kind": "fact",
-       "upd": "2026-07-17"
+       "upd": "2026-11-26"
       }
      },
      "src": {
       "org": "1177 (ett samarbete mellan Sveriges regioner)",
       "title": "Habilitering i Stockholms län",
-      "url": "https://www.1177.se/Stockholm/undersokning-behandling/habilitering/habilitering-i-stockholms-lan/",
+      "url": "https://www.1177.se/Stockholm/sa-fungerar-varden/varden-i-stockholms-lan/hjalp-att-valja-mottagning/habilitering-i-stockholms-lan/",
       "kind": "fact",
-      "upd": "2026-07-17"
+      "upd": "2026-11-26"
      }
     },
     {
@@ -37743,7 +37743,7 @@ window.KOMARI_DATA = {
          "title": "Anxiety",
          "url": "https://www.healthdirect.gov.au/symptoms/anxiety",
          "kind": "fact",
-         "upd": "2024-09"
+         "upd": "2026-07"
         }
        },
        {
@@ -37799,7 +37799,7 @@ window.KOMARI_DATA = {
          "title": "Anxiety",
          "url": "https://www.healthdirect.gov.au/symptoms/anxiety",
          "kind": "fact",
-         "upd": "2024-09"
+         "upd": "2026-07"
         }
        },
        {
@@ -37810,7 +37810,7 @@ window.KOMARI_DATA = {
          "title": "Anxiety",
          "url": "https://www.healthdirect.gov.au/symptoms/anxiety",
          "kind": "fact",
-         "upd": "2024-09"
+         "upd": "2026-07"
         }
        },
        {
@@ -38434,7 +38434,7 @@ window.KOMARI_DATA = {
          "title": "Anxiety",
          "url": "https://www.healthdirect.gov.au/symptoms/anxiety",
          "kind": "fact",
-         "upd": "2024-09"
+         "upd": "2026-07"
         }
        ]
       },
@@ -38568,7 +38568,7 @@ window.KOMARI_DATA = {
        "title": "Anxiety",
        "url": "https://www.healthdirect.gov.au/symptoms/anxiety",
        "kind": "fact",
-       "upd": "2024-09"
+       "upd": "2026-07"
       }
      },
      "fewNote": "Only a few names could be confirmed on public health pages."
@@ -40793,7 +40793,7 @@ window.KOMARI_DATA = {
          "title": "Symptoms and diagnosis - Obstructive sleep apnoea",
          "url": "https://www2.hse.ie/conditions/obstructive-sleep-apnoea/",
          "kind": "fact",
-         "upd": "2023-09-13"
+         "upd": "2026-07-15"
         }
        },
        {
@@ -45588,7 +45588,7 @@ window.KOMARI_DATA = {
        "title": "Contactez la Commission",
        "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-12-02"
       }
      },
      "en": {
@@ -45600,7 +45600,7 @@ window.KOMARI_DATA = {
        "title": "Contactez la Commission",
        "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
        "kind": "fact",
-       "upd": "2026-11-16"
+       "upd": "2026-12-02"
       }
      },
      "src": {
@@ -45608,7 +45608,7 @@ window.KOMARI_DATA = {
       "title": "Contactez la Commission",
       "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
       "kind": "fact",
-      "upd": "2026-11-16"
+      "upd": "2026-12-02"
      }
     },
     {
@@ -47686,7 +47686,7 @@ window.KOMARI_DATA = {
        "title": "Inscrever-se no centro de saúde",
        "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
        "kind": "fact",
-       "upd": "12.05.2026"
+       "upd": "19.10.2026"
       }
      },
      "en": {
@@ -47698,7 +47698,7 @@ window.KOMARI_DATA = {
        "title": "Inscrever-se no centro de saúde",
        "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
        "kind": "fact",
-       "upd": "12.05.2026"
+       "upd": "19.10.2026"
       }
      },
      "src": {
@@ -47706,7 +47706,7 @@ window.KOMARI_DATA = {
       "title": "Inscrever-se no centro de saúde",
       "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
       "kind": "fact",
-      "upd": "12.05.2026"
+      "upd": "19.10.2026"
      }
     },
     {
@@ -47764,7 +47764,7 @@ window.KOMARI_DATA = {
        "title": "Pedir Cheque Cuida-te - Psicologia",
        "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-psicologia",
        "kind": "fact",
-       "upd": "30.09.2026"
+       "upd": "27.11.2026"
       }
      },
      "en": {
@@ -47776,7 +47776,7 @@ window.KOMARI_DATA = {
        "title": "Pedir Cheque Cuida-te - Psicologia",
        "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-psicologia",
        "kind": "fact",
-       "upd": "30.09.2026"
+       "upd": "27.11.2026"
       }
      },
      "src": {
@@ -47784,7 +47784,7 @@ window.KOMARI_DATA = {
       "title": "Pedir Cheque Cuida-te - Psicologia",
       "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-psicologia",
       "kind": "fact",
-      "upd": "30.09.2026"
+      "upd": "27.11.2026"
      }
     },
     {
@@ -47803,7 +47803,7 @@ window.KOMARI_DATA = {
        "title": "Pedir Cheque Cuida-te - Nutrição",
        "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-nutricao",
        "kind": "fact",
-       "upd": "01.10.2026"
+       "upd": "27.11.2026"
       }
      },
      "en": {
@@ -47815,7 +47815,7 @@ window.KOMARI_DATA = {
        "title": "Pedir Cheque Cuida-te - Nutrição",
        "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-nutricao",
        "kind": "fact",
-       "upd": "01.10.2026"
+       "upd": "27.11.2026"
       }
      },
      "src": {
@@ -47823,7 +47823,7 @@ window.KOMARI_DATA = {
       "title": "Pedir Cheque Cuida-te - Nutrição",
       "url": "https://www.gov.pt/servicos/pedir-cheque-cuida-te-nutricao",
       "kind": "fact",
-      "upd": "01.10.2026"
+      "upd": "27.11.2026"
      }
     },
     {
@@ -48748,7 +48748,7 @@ window.KOMARI_DATA = {
          "title": "Inscrever-se no centro de saúde",
          "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
          "kind": "quote",
-         "upd": "12.05.2026"
+         "upd": "19.10.2026"
         },
         {
          "org": "SNS 24 (SPMS, E.P.E.)",
@@ -49554,7 +49554,7 @@ window.KOMARI_DATA = {
          "title": "Inscrever-se no centro de saúde",
          "url": "https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude",
          "kind": "fact",
-         "upd": "12.05.2026"
+         "upd": "19.10.2026"
         },
         {
          "org": "SNS 24 (SPMS, E.P.E.)",
@@ -52609,7 +52609,7 @@ window.KOMARI_DATA = {
      "band": "now",
      "tel": "1800 777 0000",
      "tel2": "",
-     "url": "https://familyassist.msf.gov.sg/content/making-decisions/seeking-safety/getting-help/support-services-available/",
+     "url": "https://familyassist.msf.gov.sg/content/coping-with-family-stress/seeking-safety/getting-help/support-services-available/",
      "linkOk": false,
      "en": {
       "name": "National Anti-Violence and Sexual Harassment Helpline (NAVH)",
@@ -52618,7 +52618,7 @@ window.KOMARI_DATA = {
       "src": {
        "org": "Ministry of Social and Family Development",
        "title": "Getting Help",
-       "url": "https://familyassist.msf.gov.sg/content/making-decisions/seeking-safety/getting-help/support-services-available/",
+       "url": "https://familyassist.msf.gov.sg/content/coping-with-family-stress/seeking-safety/getting-help/support-services-available/",
        "kind": "fact",
        "upd": "2026-11-17"
       }
@@ -52626,7 +52626,7 @@ window.KOMARI_DATA = {
      "src": {
       "org": "Ministry of Social and Family Development",
       "title": "Getting Help",
-      "url": "https://familyassist.msf.gov.sg/content/making-decisions/seeking-safety/getting-help/support-services-available/",
+      "url": "https://familyassist.msf.gov.sg/content/coping-with-family-stress/seeking-safety/getting-help/support-services-available/",
       "kind": "fact",
       "upd": "2026-11-17"
      }
@@ -53724,7 +53724,7 @@ window.KOMARI_DATA = {
        "title": "緊急求助熱線",
        "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "en": {
@@ -53744,7 +53744,7 @@ window.KOMARI_DATA = {
       "title": "緊急求助熱線",
       "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
       "kind": "fact",
-      "upd": "2025-09-04"
+      "upd": "2026-11-23"
      }
     },
     {
@@ -53841,19 +53841,19 @@ window.KOMARI_DATA = {
        "title": "緊急求助熱線",
        "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "en": {
       "name": "The Samaritan Befrienders Hong Kong",
-      "desc": "A hotline service listed on the emergency helplines page of Shall We Talk.",
+      "desc": "A hotline service listed on the Chinese-language version of the emergency helplines page of Shall We Talk.",
       "hours": "24 hours a day",
       "src": {
        "org": "Shall We Talk (Advisory Committee on Mental Health)",
-       "title": "Emergency Helplines",
-       "url": "https://www.shallwetalk.hk/en/get-help/emergency-helplines/",
+       "title": "Emergency Helplines (Chinese-language page)",
+       "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "src": {
@@ -53861,7 +53861,7 @@ window.KOMARI_DATA = {
       "title": "緊急求助熱線",
       "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
       "kind": "fact",
-      "upd": "2025-09-04"
+      "upd": "2026-11-23"
      }
     },
     {
@@ -53880,7 +53880,7 @@ window.KOMARI_DATA = {
        "title": "緊急求助熱線",
        "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "en": {
@@ -53892,7 +53892,7 @@ window.KOMARI_DATA = {
        "title": "Emergency Helplines",
        "url": "https://www.shallwetalk.hk/en/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "src": {
@@ -53900,7 +53900,7 @@ window.KOMARI_DATA = {
       "title": "緊急求助熱線",
       "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
       "kind": "fact",
-      "upd": "2025-09-04"
+      "upd": "2026-11-23"
      }
     },
     {
@@ -53919,11 +53919,11 @@ window.KOMARI_DATA = {
        "title": "緊急求助熱線",
        "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "en": {
-      "name": "The Samaritans",
+      "name": "The Samaritans Hong Kong",
       "desc": "A hotline in Chinese and other languages, listed on the emergency helplines page of Shall We Talk.",
       "hours": "24 hours a day",
       "src": {
@@ -53931,7 +53931,7 @@ window.KOMARI_DATA = {
        "title": "Emergency Helplines",
        "url": "https://www.shallwetalk.hk/en/get-help/emergency-helplines/",
        "kind": "fact",
-       "upd": "2025-09-04"
+       "upd": "2026-11-23"
       }
      },
      "src": {
@@ -53939,7 +53939,7 @@ window.KOMARI_DATA = {
       "title": "緊急求助熱線",
       "url": "https://www.shallwetalk.hk/zh/get-help/emergency-helplines/",
       "kind": "fact",
-      "upd": "2025-09-04"
+      "upd": "2026-11-23"
      }
     },
     {
