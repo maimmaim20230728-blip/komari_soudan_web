@@ -54,7 +54,10 @@ window.KOMARI_DATA = {
   "be",
   "ch",
   "co",
-  "uy"
+  "uy",
+  "th",
+  "pl",
+  "ph"
  ],
  "c": {
   "jp": {
@@ -80,7 +83,10 @@ window.KOMARI_DATA = {
     "pt": "Japão",
     "ptpt": "Japão",
     "ar": "اليابان",
-    "hi": "जापान"
+    "hi": "जापान",
+    "th": "ญี่ปุ่น",
+    "pl": "Japonia",
+    "fil": "Japan"
    },
    "langs": [
     "ja",
@@ -3208,7 +3214,10 @@ window.KOMARI_DATA = {
     "pt": "Estados Unidos",
     "ptpt": "Estados Unidos",
     "ar": "الولايات المتحدة",
-    "hi": "संयुक्त राज्य अमेरिका"
+    "hi": "संयुक्त राज्य अमेरिका",
+    "th": "สหรัฐอเมริกา",
+    "pl": "Stany Zjednoczone",
+    "fil": "United States"
    },
    "langs": [
     "en"
@@ -4939,7 +4948,10 @@ window.KOMARI_DATA = {
     "pt": "França",
     "ptpt": "França",
     "ar": "فرنسا",
-    "hi": "फ़्रांस"
+    "hi": "फ़्रांस",
+    "th": "ฝรั่งเศส",
+    "pl": "Francja",
+    "fil": "France"
    },
    "langs": [
     "fr",
@@ -8336,7 +8348,10 @@ window.KOMARI_DATA = {
     "pt": "Alemanha",
     "ptpt": "Alemanha",
     "ar": "ألمانيا",
-    "hi": "जर्मनी"
+    "hi": "जर्मनी",
+    "th": "เยอรมนี",
+    "pl": "Niemcy",
+    "fil": "Germany"
    },
    "langs": [
     "de",
@@ -11771,7 +11786,10 @@ window.KOMARI_DATA = {
     "pt": "Espanha",
     "ptpt": "Espanha",
     "ar": "إسبانيا",
-    "hi": "स्पेन"
+    "hi": "स्पेन",
+    "th": "สเปน",
+    "pl": "Hiszpania",
+    "fil": "Spain"
    },
    "langs": [
     "es",
@@ -14767,7 +14785,10 @@ window.KOMARI_DATA = {
     "pt": "Países Baixos",
     "ptpt": "Países Baixos",
     "ar": "هولندا",
-    "hi": "नीदरलैंड"
+    "hi": "नीदरलैंड",
+    "th": "เนเธอร์แลนด์",
+    "pl": "Niderlandy",
+    "fil": "Netherlands"
    },
    "langs": [
     "nl",
@@ -17766,7 +17787,10 @@ window.KOMARI_DATA = {
     "pt": "Coreia do Sul",
     "ptpt": "Coreia do Sul",
     "ar": "كوريا الجنوبية",
-    "hi": "दक्षिण कोरिया"
+    "hi": "दक्षिण कोरिया",
+    "th": "เกาหลีใต้",
+    "pl": "Korea Południowa",
+    "fil": "South Korea"
    },
    "langs": [
     "ko",
@@ -20939,7 +20963,10 @@ window.KOMARI_DATA = {
     "pt": "Taiwan",
     "ptpt": "Taiwan",
     "ar": "تايوان",
-    "hi": "ताइवान"
+    "hi": "ताइवान",
+    "th": "ไต้หวัน",
+    "pl": "Tajwan",
+    "fil": "Taiwan"
    },
    "langs": [
     "zh",
@@ -23912,7 +23939,10 @@ window.KOMARI_DATA = {
     "pt": "Itália",
     "ptpt": "Itália",
     "ar": "إيطاليا",
-    "hi": "इटली"
+    "hi": "इटली",
+    "th": "อิตาลี",
+    "pl": "Włochy",
+    "fil": "Italy"
    },
    "langs": [
     "it",
@@ -26940,7 +26970,10 @@ window.KOMARI_DATA = {
     "pt": "Suécia",
     "ptpt": "Suécia",
     "ar": "السويد",
-    "hi": "स्वीडन"
+    "hi": "स्वीडन",
+    "th": "สวีเดน",
+    "pl": "Szwecja",
+    "fil": "Sweden"
    },
    "langs": [
     "sv",
@@ -30400,7 +30433,10 @@ window.KOMARI_DATA = {
     "pt": "Brasil",
     "ptpt": "Brasil",
     "ar": "البرازيل",
-    "hi": "ब्राज़ील"
+    "hi": "ब्राज़ील",
+    "th": "บราซิล",
+    "pl": "Brazylia",
+    "fil": "Brazil"
    },
    "langs": [
     "pt",
@@ -33138,7 +33174,10 @@ window.KOMARI_DATA = {
     "pt": "Arábia Saudita",
     "ptpt": "Arábia Saudita",
     "ar": "المملكة العربية السعودية",
-    "hi": "सऊदी अरब"
+    "hi": "सऊदी अरब",
+    "th": "ซาอุดีอาระเบีย",
+    "pl": "Arabia Saudyjska",
+    "fil": "Saudi Arabia"
    },
    "langs": [
     "ar",
@@ -35115,7 +35154,10 @@ window.KOMARI_DATA = {
     "pt": "Reino Unido",
     "ptpt": "Reino Unido",
     "ar": "المملكة المتحدة",
-    "hi": "यूनाइटेड किंगडम"
+    "hi": "यूनाइटेड किंगडम",
+    "th": "สหราชอาณาจักร",
+    "pl": "Wielka Brytania",
+    "fil": "United Kingdom"
    },
    "langs": [
     "en"
@@ -36896,7 +36938,10 @@ window.KOMARI_DATA = {
     "pt": "Austrália",
     "ptpt": "Austrália",
     "ar": "أستراليا",
-    "hi": "ऑस्ट्रेलिया"
+    "hi": "ऑस्ट्रेलिया",
+    "th": "ออสเตรเลีย",
+    "pl": "Australia",
+    "fil": "Australia"
    },
    "langs": [
     "en"
@@ -38553,7 +38598,10 @@ window.KOMARI_DATA = {
     "pt": "Nova Zelândia",
     "ptpt": "Nova Zelândia",
     "ar": "نيوزيلندا",
-    "hi": "न्यूज़ीलैंड"
+    "hi": "न्यूज़ीलैंड",
+    "th": "นิวซีแลนด์",
+    "pl": "Nowa Zelandia",
+    "fil": "New Zealand"
    },
    "langs": [
     "en"
@@ -39853,7 +39901,10 @@ window.KOMARI_DATA = {
     "pt": "Irlanda",
     "ptpt": "Irlanda",
     "ar": "أيرلندا",
-    "hi": "आयरलैंड"
+    "hi": "आयरलैंड",
+    "th": "ไอร์แลนด์",
+    "pl": "Irlandia",
+    "fil": "Ireland"
    },
    "langs": [
     "en"
@@ -41244,7 +41295,10 @@ window.KOMARI_DATA = {
     "pt": "Áustria",
     "ptpt": "Áustria",
     "ar": "النمسا",
-    "hi": "ऑस्ट्रिया"
+    "hi": "ऑस्ट्रिया",
+    "th": "ออสเตรีย",
+    "pl": "Austria",
+    "fil": "Austria"
    },
    "langs": [
     "de",
@@ -44304,7 +44358,10 @@ window.KOMARI_DATA = {
     "pt": "Canadá",
     "ptpt": "Canadá",
     "ar": "كندا",
-    "hi": "कनाडा"
+    "hi": "कनाडा",
+    "th": "แคนาดา",
+    "pl": "Kanada",
+    "fil": "Canada"
    },
    "langs": [
     "fr",
@@ -47340,7 +47397,10 @@ window.KOMARI_DATA = {
     "pt": "Portugal",
     "ptpt": "Portugal",
     "ar": "البرتغال",
-    "hi": "पुर्तगाल"
+    "hi": "पुर्तगाल",
+    "th": "โปรตุเกส",
+    "pl": "Portugalia",
+    "fil": "Portugal"
    },
    "langs": [
     "ptpt",
@@ -49598,7 +49658,10 @@ window.KOMARI_DATA = {
     "pt": "México",
     "ptpt": "México",
     "ar": "المكسيك",
-    "hi": "मेक्सिको"
+    "hi": "मेक्सिको",
+    "th": "เม็กซิโก",
+    "pl": "Meksyk",
+    "fil": "Mexico"
    },
    "langs": [
     "esmx",
@@ -52427,7 +52490,10 @@ window.KOMARI_DATA = {
     "pt": "Singapura",
     "ptpt": "Singapura",
     "ar": "سنغافورة",
-    "hi": "सिंगापुर"
+    "hi": "सिंगापुर",
+    "th": "สิงคโปร์",
+    "pl": "Singapur",
+    "fil": "Singapore"
    },
    "langs": [
     "en"
@@ -53606,7 +53672,10 @@ window.KOMARI_DATA = {
     "pt": "Hong Kong",
     "ptpt": "Hong Kong",
     "ar": "هونغ كونغ",
-    "hi": "हांगकांग"
+    "hi": "हांगकांग",
+    "th": "ฮ่องกง",
+    "pl": "Hongkong",
+    "fil": "Hong Kong"
    },
    "langs": [
     "zhhk",
@@ -56136,7 +56205,10 @@ window.KOMARI_DATA = {
     "pt": "Emirados Árabes Unidos",
     "ptpt": "Emirados Árabes Unidos",
     "ar": "الإمارات العربية المتحدة",
-    "hi": "संयुक्त अरब अमीरात"
+    "hi": "संयुक्त अरब अमीरात",
+    "th": "สหรัฐอาหรับเอมิเรตส์",
+    "pl": "Zjednoczone Emiraty Arabskie",
+    "fil": "United Arab Emirates"
    },
    "langs": [
     "ar",
@@ -58209,7 +58281,10 @@ window.KOMARI_DATA = {
     "pt": "Chile",
     "ptpt": "Chile",
     "ar": "تشيلي",
-    "hi": "चिली"
+    "hi": "चिली",
+    "th": "ชิลี",
+    "pl": "Chile",
+    "fil": "Chile"
    },
    "langs": [
     "escl",
@@ -59984,7 +60059,10 @@ window.KOMARI_DATA = {
     "pt": "Índia",
     "ptpt": "Índia",
     "ar": "الهند",
-    "hi": "भारत"
+    "hi": "भारत",
+    "th": "อินเดีย",
+    "pl": "Indie",
+    "fil": "India"
    },
    "langs": [
     "hi",
@@ -61668,7 +61746,10 @@ window.KOMARI_DATA = {
     "pt": "Argentina",
     "ptpt": "Argentina",
     "ar": "الأرجنتين",
-    "hi": "अर्जेंटीना"
+    "hi": "अर्जेंटीना",
+    "th": "อาร์เจนตินา",
+    "pl": "Argentyna",
+    "fil": "Argentina"
    },
    "langs": [
     "esar",
@@ -63811,7 +63892,10 @@ window.KOMARI_DATA = {
     "pt": "Bélgica",
     "ptpt": "Bélgica",
     "ar": "بلجيكا",
-    "hi": "बेल्जियम"
+    "hi": "बेल्जियम",
+    "th": "เบลเยียม",
+    "pl": "Belgia",
+    "fil": "Belgium"
    },
    "langs": [
     "nl",
@@ -68105,7 +68189,10 @@ window.KOMARI_DATA = {
     "pt": "Suíça",
     "ptpt": "Suíça",
     "ar": "سويسرا",
-    "hi": "स्विट्ज़रलैंड"
+    "hi": "स्विट्ज़रलैंड",
+    "th": "สวิตเซอร์แลนด์",
+    "pl": "Szwajcaria",
+    "fil": "Switzerland"
    },
    "langs": [
     "dech",
@@ -72321,7 +72408,10 @@ window.KOMARI_DATA = {
     "pt": "Colômbia",
     "ptpt": "Colômbia",
     "ar": "كولومبيا",
-    "hi": "कोलंबिया"
+    "hi": "कोलंबिया",
+    "th": "โคลอมเบีย",
+    "pl": "Kolumbia",
+    "fil": "Colombia"
    },
    "langs": [
     "esco",
@@ -73981,7 +74071,10 @@ window.KOMARI_DATA = {
     "pt": "Uruguai",
     "ptpt": "Uruguai",
     "ar": "الأوروغواي",
-    "hi": "उरुग्वे"
+    "hi": "उरुग्वे",
+    "th": "อุรุกวัย",
+    "pl": "Urugwaj",
+    "fil": "Uruguay"
    },
    "langs": [
     "esuy",
@@ -76066,6 +76159,5438 @@ window.KOMARI_DATA = {
        "url": "https://www.impo.com.uy/bases/leyes/19529-2017",
        "kind": "fact",
        "upd": "2017-09-19"
+      }
+     },
+     "fewNote": "Only a few names could be confirmed on public health pages.",
+     "noNames": "We could not confirm names for this group on public health pages, so no list of names is shown here. You can still find places to get help in this app."
+    }
+   }
+  },
+  "th": {
+   "id": "th",
+   "name": {
+    "ja": "タイ",
+    "en": "Thailand",
+    "fr": "Thaïlande",
+    "de": "Thailand",
+    "dech": "Thailand",
+    "es": "Tailandia",
+    "esmx": "Tailandia",
+    "escl": "Tailandia",
+    "esar": "Tailandia",
+    "esuy": "Tailandia",
+    "esco": "Tailandia",
+    "nl": "Thailand",
+    "ko": "태국",
+    "zh": "泰國",
+    "zhhk": "泰國",
+    "it": "Thailandia",
+    "sv": "Thailand",
+    "pt": "Tailândia",
+    "ptpt": "Tailândia",
+    "ar": "تايلاند",
+    "hi": "थाईलैंड",
+    "th": "ไทย",
+    "pl": "Tajlandia",
+    "fil": "Thailand"
+   },
+   "langs": [
+    "th",
+    "en"
+   ],
+   "main": "th",
+   "fallback": "th",
+   "srcLang": "th",
+   "freeHosts": [],
+   "adaptHosts": [],
+   "srcNote": {},
+   "factRef": true,
+   "ver": "2026-12-03",
+   "order": [
+    "mood",
+    "anxiety",
+    "repeat",
+    "after",
+    "sleep",
+    "eating",
+    "habit",
+    "attention",
+    "social",
+    "reading",
+    "wave"
+   ],
+   "links": {
+    "junbi": ""
+   },
+   "windows": [
+    {
+     "id": "thurg",
+     "band": "now",
+     "tel": "1669",
+     "tel2": "191",
+     "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=41007",
+     "linkOk": false,
+     "th": {
+      "name": "เหตุฉุกเฉิน 1669 / 191",
+      "desc": "ถ้าชีวิตของคุณหรือคนใกล้ตัวอยู่ในอันตรายตอนนี้ โทร 1669 หรือ 191 เพื่อขอความช่วยเหลือ",
+      "hours": "สำหรับเหตุฉุกเฉิน",
+      "src": {
+       "org": "กรมการแพทย์",
+       "title": "กรมการแพทย์เตือน การดื่มแอลกอฮอล์ปริมาณมากในระยะเวลาสั้น ออกฤทธิ์รุนแรงอันตรายถึงตาย",
+       "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=41007",
+       "kind": "fact",
+       "upd": "2023-05-24"
+      }
+     },
+     "en": {
+      "name": "Emergency 1669 / 191",
+      "desc": "If your life, or the life of someone close to you, is in danger right now, call 1669 or 191 and ask for help.",
+      "hours": "For emergencies.",
+      "src": {
+       "org": "กรมการแพทย์",
+       "title": "กรมการแพทย์เตือน การดื่มแอลกอฮอล์ปริมาณมากในระยะเวลาสั้น ออกฤทธิ์รุนแรงอันตรายถึงตาย",
+       "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=41007",
+       "kind": "fact",
+       "upd": "2023-05-24"
+      }
+     },
+     "src": {
+      "org": "กรมการแพทย์",
+      "title": "กรมการแพทย์เตือน การดื่มแอลกอฮอล์ปริมาณมากในระยะเวลาสั้น ออกฤทธิ์รุนแรงอันตรายถึงตาย",
+      "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=41007",
+      "kind": "fact",
+      "upd": "2023-05-24"
+     }
+    },
+    {
+     "id": "th1323",
+     "band": "now",
+     "tel": "1323",
+     "tel2": "",
+     "url": "https://dmh.go.th/",
+     "linkOk": false,
+     "th": {
+      "name": "สายด่วนสุขภาพจิต 1323",
+      "desc": "สายด่วนของกรมสุขภาพจิต กระทรวงสาธารณสุข กรมสุขภาพจิตระบุว่าให้บริการปรึกษาปัญหาสุขภาพจิตฟรี เช่น ความเครียด ความกังวล ความเศร้า และความสูญเสีย",
+      "hours": "ตลอด 24 ชั่วโมง",
+      "src": {
+       "org": "กรมสุขภาพจิต",
+       "title": "1323 สายด่วนสุขภาพจิต",
+       "url": "https://dmh.go.th/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Mental health hotline 1323 (Department of Mental Health)",
+      "desc": "The mental health hotline of the Department of Mental Health. The Department says the service is free, for stress, worry, sadness and loss.",
+      "hours": "24 hours",
+      "src": {
+       "org": "Department of Mental Health",
+       "title": "1323 สายด่วนสุขภาพจิต",
+       "url": "https://dmh.go.th/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "กรมสุขภาพจิต",
+      "title": "1323 สายด่วนสุขภาพจิต",
+      "url": "https://dmh.go.th/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "thhosp",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+     "linkOk": false,
+     "th": {
+      "name": "โรงพยาบาลหรือหน่วยบริการใกล้บ้าน",
+      "desc": "หน่วยบริการในระบบหลักประกันสุขภาพแห่งชาติ เช่น โรงพยาบาลของรัฐ และโรงพยาบาลส่งเสริมสุขภาพตำบล (รพ.สต.) แต่ละแห่งให้บริการต่างกัน ถามหน่วยบริการตามสิทธิของคุณ หรือถามสายด่วน สปสช. 1330",
+      "hours": "ขึ้นอยู่กับแต่ละแห่ง",
+      "src": {
+       "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+       "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+       "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+       "kind": "fact",
+       "upd": "2026"
+      }
+     },
+     "en": {
+      "name": "A hospital or health service unit near you",
+      "desc": "Health service units in Thailand's universal health coverage system, such as public hospitals and sub-district health promoting hospitals. What each place offers is different. Ask the service unit registered for your coverage, or call the NHSO hotline 1330.",
+      "hours": "Depends on each place.",
+      "src": {
+       "org": "National Health Security Office (NHSO)",
+       "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+       "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+       "kind": "fact",
+       "upd": "2026"
+      }
+     },
+     "src": {
+      "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+      "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+      "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+      "kind": "fact",
+      "upd": "2026"
+     }
+    },
+    {
+     "id": "th1330",
+     "band": "day",
+     "tel": "1330",
+     "tel2": "",
+     "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+     "linkOk": false,
+     "th": {
+      "name": "สายด่วน สปสช. 1330",
+      "desc": "สายด่วนของสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) สำหรับสอบถามสิทธิ หน่วยบริการ และร้องเรียน ไม่ใช่สายสำหรับปรึกษาเรื่องสุขภาพจิต สปสช. ระบุว่าโทรฟรี",
+      "hours": "ตลอด 24 ชั่วโมง",
+      "src": {
+       "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+       "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+       "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+       "kind": "fact",
+       "upd": "2026"
+      }
+     },
+     "en": {
+      "name": "NHSO hotline 1330 (National Health Security Office)",
+      "desc": "The hotline of the National Health Security Office, for questions about coverage, service units and complaints. It is not a line for talking about mental health. The Office says it is available 24/7 in Thai and English.",
+      "hours": "24 hours",
+      "src": {
+       "org": "National Health Security Office (NHSO)",
+       "title": "Contact Us",
+       "url": "https://eng.nhso.go.th/contact",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+      "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+      "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+      "kind": "fact",
+      "upd": "2026"
+     }
+    },
+    {
+     "id": "th1300",
+     "band": "day",
+     "tel": "1300",
+     "tel2": "",
+     "url": "https://psdg.m-society.go.th/wp-content/uploads/2025/10/คู่มือสำหรับประชาชน%20ประจำปีงบประมาณ%20พ.ศ.%202569.pdf",
+     "linkOk": false,
+     "th": {
+      "name": "สายด่วน 1300 ศูนย์ช่วยเหลือสังคม",
+      "desc": "สายด่วนของกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ รับเรื่องร้องทุกข์ ร้องเรียน และให้คำปรึกษาแนะนำ ผู้ถูกกระทำด้วยความรุนแรงในครอบครัวแจ้งขอความช่วยเหลือได้ทางสายด่วนนี้ด้วย กระทรวงระบุว่าสายด่วนนี้เปิดตลอด 24 ชั่วโมง",
+      "hours": "ตลอด 24 ชั่วโมง",
+      "src": {
+       "org": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์",
+       "title": "คู่มือสำหรับประชาชน ประจำปีงบประมาณ พ.ศ. 2569",
+       "url": "https://psdg.m-society.go.th/wp-content/uploads/2025/10/คู่มือสำหรับประชาชน%20ประจำปีงบประมาณ%20พ.ศ.%202569.pdf",
+       "kind": "fact",
+       "upd": "2025"
+      }
+     },
+     "en": {
+      "name": "Social assistance hotline 1300",
+      "desc": "A hotline of Thailand's social development ministry. It takes complaints and requests for advice, and people who face violence at home can also ask for help through it. The ministry says the line is open 24 hours.",
+      "hours": "24 hours",
+      "src": {
+       "org": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์",
+       "title": "คู่มือสำหรับประชาชน ประจำปีงบประมาณ พ.ศ. 2569",
+       "url": "https://psdg.m-society.go.th/wp-content/uploads/2025/10/คู่มือสำหรับประชาชน%20ประจำปีงบประมาณ%20พ.ศ.%202569.pdf",
+       "kind": "fact",
+       "upd": "2025"
+      }
+     },
+     "src": {
+      "org": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์",
+      "title": "คู่มือสำหรับประชาชน ประจำปีงบประมาณ พ.ศ. 2569",
+      "url": "https://psdg.m-society.go.th/wp-content/uploads/2025/10/คู่มือสำหรับประชาชน%20ประจำปีงบประมาณ%20พ.ศ.%202569.pdf",
+      "kind": "fact",
+      "upd": "2025"
+     }
+    },
+    {
+     "id": "th1165",
+     "band": "day",
+     "tel": "1165",
+     "tel2": "",
+     "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=54200",
+     "linkOk": false,
+     "th": {
+      "name": "สายด่วนบำบัดยาเสพติด 1165",
+      "desc": "สายด่วนที่กรมการแพทย์แนะนำสำหรับปรึกษาเรื่องยาและสารเสพติด รวมถึงสุราและบุหรี่",
+      "hours": "",
+      "src": {
+       "org": "กรมการแพทย์",
+       "title": "เตือนภัย! “บุหรี่ซอมบี้” มีส่วนผสมของยานำสลบ ภัยร้ายในรูปแบบใหม่ที่วัยรุ่นต้องระวัง",
+       "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=54200",
+       "kind": "fact",
+       "upd": "2025-02-22"
+      }
+     },
+     "en": {
+      "name": "Drug hotline 1165",
+      "desc": "A hotline listed by Thailand's medical services department for advice about drugs and other addictive substances, including alcohol and tobacco.",
+      "hours": "",
+      "src": {
+       "org": "กรมการแพทย์",
+       "title": "เตือนภัย! “บุหรี่ซอมบี้” มีส่วนผสมของยานำสลบ ภัยร้ายในรูปแบบใหม่ที่วัยรุ่นต้องระวัง",
+       "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=54200",
+       "kind": "fact",
+       "upd": "2025-02-22"
+      }
+     },
+     "src": {
+      "org": "กรมการแพทย์",
+      "title": "เตือนภัย! “บุหรี่ซอมบี้” มีส่วนผสมของยานำสลบ ภัยร้ายในรูปแบบใหม่ที่วัยรุ่นต้องระวัง",
+      "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=54200",
+      "kind": "fact",
+      "upd": "2025-02-22"
+     }
+    },
+    {
+     "id": "th1413",
+     "band": "day",
+     "tel": "1413",
+     "tel2": "",
+     "url": "https://ddc.moph.go.th/brc/news.php?news=45806&deptcode=brc",
+     "linkOk": false,
+     "th": {
+      "name": "ศูนย์ปรึกษาเพื่อการเลิกสุราและการเสพติด 1413",
+      "desc": "สายด่วนเลิกสุราที่กรมควบคุมโรคแนะนำ สำหรับขอคำปรึกษาและคำแนะนำเรื่องการเลิกดื่มสุรา",
+      "hours": "",
+      "src": {
+       "org": "กรมควบคุมโรค",
+       "title": "สธ. ห่วงประชาชน พร้อมเตือน พิษจากเมทานอลในสุราปลอม อาจก่อให้เกิดอันตรายถึงชีวิตได้",
+       "url": "https://ddc.moph.go.th/brc/news.php?news=45806&deptcode=brc",
+       "kind": "fact",
+       "upd": "2024-08-27"
+      }
+     },
+     "en": {
+      "name": "Quit-alcohol hotline 1413",
+      "desc": "A hotline for quitting alcohol, listed by Thailand's disease control department, for advice about stopping drinking.",
+      "hours": "",
+      "src": {
+       "org": "กรมควบคุมโรค",
+       "title": "สธ. ห่วงประชาชน พร้อมเตือน พิษจากเมทานอลในสุราปลอม อาจก่อให้เกิดอันตรายถึงชีวิตได้",
+       "url": "https://ddc.moph.go.th/brc/news.php?news=45806&deptcode=brc",
+       "kind": "fact",
+       "upd": "2024-08-27"
+      }
+     },
+     "src": {
+      "org": "กรมควบคุมโรค",
+      "title": "สธ. ห่วงประชาชน พร้อมเตือน พิษจากเมทานอลในสุราปลอม อาจก่อให้เกิดอันตรายถึงชีวิตได้",
+      "url": "https://ddc.moph.go.th/brc/news.php?news=45806&deptcode=brc",
+      "kind": "fact",
+      "upd": "2024-08-27"
+     }
+    },
+    {
+     "id": "thsso",
+     "band": "day",
+     "tel": "1506",
+     "tel2": "",
+     "url": "https://www.sso.go.th/wpr/main/",
+     "linkOk": false,
+     "th": {
+      "name": "สำนักงานประกันสังคม 1506",
+      "desc": "สายด่วนของสำนักงานประกันสังคม กระทรวงแรงงาน สำหรับเรื่องประกันสังคมของคนทำงาน",
+      "hours": "",
+      "src": {
+       "org": "สำนักงานประกันสังคม",
+       "title": "สำนักงานประกันสังคม",
+       "url": "https://www.sso.go.th/wpr/main/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Social Security Office 1506",
+      "desc": "The hotline of the Social Security Office, for social security matters of working people.",
+      "hours": "",
+      "src": {
+       "org": "Social Security Office",
+       "title": "สำนักงานประกันสังคม",
+       "url": "https://www.sso.go.th/wpr/main/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "สำนักงานประกันสังคม",
+      "title": "สำนักงานประกันสังคม",
+      "url": "https://www.sso.go.th/wpr/main/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    }
+   ],
+   "th": {
+    "groups": {
+     "mood": {
+      "label": "รู้สึกหดหู่ ไม่มีแรง",
+      "lead": "เมื่อยังรู้สึกหดหู่อยู่ และหาแรงทำอะไรไม่ค่อยได้",
+      "scenes": [
+       "รู้สึกหดหู่ตั้งแต่เช้าจนค่ำ",
+       "สิ่งที่เคยชอบทำ ตอนนี้ไม่รู้สึกสนุกเหมือนเดิม",
+       "ไม่มีแรงและไม่มีสมาธิ งานและงานบ้านเลยค้างอยู่",
+       "โทษตัวเองทุกเรื่อง และคิดไปในทางร้ายที่สุดเสมอ",
+       "กลางคืนนอนไม่หลับ หรือไม่ก็นอนมากเกินไป เบื่ออาหาร และรู้สึกว่าตัวหนัก",
+       "บางครั้งอยากหายไป หรืออยากไม่อยู่ตรงนี้แล้ว"
+      ],
+      "asks": [
+       "ถ้าอธิบายสิ่งที่ต้องทำให้ทีละอย่าง จะช่วยได้มาก",
+       "ต้องการเวลาคิด ถ้าไม่ถูกเร่งให้ตอบหรือให้ตัดสินใจ จะช่วยได้มาก",
+       "ถ้าได้รับเรื่องสำคัญเป็นลายลักษณ์อักษร จะช่วยได้มาก",
+       "ก่อนจะมีใครบอกว่า “สู้ ๆ” หรือ “อย่าคิดมาก” ถ้าได้รับฟังก่อน จะช่วยได้มาก",
+       "ถ้าเวลาพักไม่ถูกมองว่าขี้เกียจ จะช่วยได้มาก",
+       "ถ้าช่วยดูด้วยกันว่าโรคทางกายหรือยาที่ใช้อยู่อาจเกี่ยวข้องหรือไม่ จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "โรคซึมเศร้า ( Major depressive disorder: MDD )",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์เศร้าหรือเบื่อหน่ายไปหมด มาพร้อมกับความอ่อนเพลีย และการมองชีวิตของตัวเองในแง่ลบ",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "ภาวะหมดไฟในการทำงาน (burnout syndrome)",
+        "why": "ชื่อที่ใช้เรียกการเปลี่ยนแปลงทางจิตใจที่เกิดจากความเครียดเรื้อรังในการทำงาน",
+        "src": {
+         "org": "ศูนย์สุขภาพจิตที่ 7 กรมสุขภาพจิต",
+         "title": "ภาวะหมดไฟในการทำงาน (burnout syndrome) ไม่ใช่โรคซึมเศร้าแต่เกิดจากการเปลี่ยนแปลงด้านจิตใจที่เกิดจากความเครียดเรื้อรังในการทำงาน",
+         "url": "https://mhc7.dmh.go.th/30/05/2024/18076/",
+         "kind": "fact",
+         "upd": "2024-05-30"
+        }
+       },
+       {
+        "name": "โรคอารมณ์สองขั้ว (ไบโพลาร์)",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์ขึ้นและลงอย่างรุนแรง ความเครียดสะสมหรือการอดนอนบ่อย ๆ อาจเกี่ยวข้องด้วย",
+        "src": {
+         "org": "ศูนย์สุขภาพจิตที่ 7 กรมสุขภาพจิต",
+         "title": "30 มีนาคม วันไบโพลาร์โลก World bipolar day",
+         "url": "https://mhc7.dmh.go.th/30/03/2024/17645/",
+         "kind": "fact",
+         "upd": "2024-03-30"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "กังวลหรือตึงเครียดมาก",
+      "lead": "ความกังวลที่ไม่หายไป ใจสั่นและกระสับกระส่าย ความลำบากต่อหน้าคนอื่นหรือเวลาออกไปข้างนอก และเรื่องคล้ายกัน",
+      "scenes": [
+       "เวลาต้องพูดต่อหน้าคนอื่นหรือมีคนมอง จะประหม่ามากจนคิดอะไรไม่ออก",
+       "ใจเต้นเร็วขึ้นมาทันที หายใจไม่ทัน และกังวลว่าจะเป็นอีก เลยออกจากบ้านได้ยาก",
+       "กังวลเรื่องหนึ่งต่อเรื่องหนึ่งโดยไม่มีเหตุชัดเจน กระสับกระส่ายมาก และหมดแรง",
+       "ลำบากในที่ที่ออกมาได้ยาก เช่น รถเมล์ ห้างสรรพสินค้า หรือที่ที่คนแน่น และเวลาออกจากบ้านโดยไม่มีใครไปด้วย จึงพยายามเลี่ยง",
+       "เพราะเลี่ยงสิ่งที่กลัว จึงไปไหนน้อยลงและพบคนน้อยลง ชีวิตแคบลงเรื่อย ๆ",
+       "ความกังวลไม่ยอมหายไปจากหัว กลางคืนจึงหลับยาก"
+      ],
+      "asks": [
+       "เวลาพูด ถ้าได้รับเวลาและไม่ถูกเร่ง จะช่วยได้มาก",
+       "ถ้าได้รับคำอธิบายล่วงหน้าว่าทุกอย่างจะดำเนินไปอย่างไร จะช่วยได้มาก",
+       "ถ้าไม่ถูกถามความเห็นกะทันหันต่อหน้าคนอื่น และตอบเป็นลายลักษณ์อักษรได้ด้วย จะช่วยได้มาก",
+       "ถ้ารู้สึกไม่สบาย แล้วได้ออกไปพักสักครู่ จะช่วยได้มาก",
+       "ถ้าได้คุยในที่เงียบ ๆ ที่มีคนไม่มาก จะช่วยได้มาก",
+       "ก่อนมีใครบอกว่ากังวลมากเกินไป ถ้าได้รับฟังก่อนว่าอะไรที่ยากสำหรับตัวเอง จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "กลุ่มอาการไฮเปอร์เวนติเลชั่น (Hyperventilation Syndrome)",
+        "why": "ชื่อที่ใช้เมื่อความเครียด ความกังวล หรือความกดดันที่หนักเกินไป ทำให้หายใจเร็วเกินไป",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "กรมการแพทย์เตือน ความเครียด และสภาวะกดดันหนัก เป็นเหตุให้เกิดอาการไฮเปอร์เวนติเลชัน",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=28461",
+         "kind": "fact",
+         "upd": "2021-08-16"
+        }
+       },
+       {
+        "name": "โรคแพนิค (panic disorder)",
+        "why": "ชื่อที่ใช้เมื่ออาการตื่นตระหนกเกิดขึ้นซ้ำบ่อย ๆ โดยไม่มีสิ่งใดมากระตุ้น และกังวลว่าจะเกิดขึ้นอีก",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคแพนิค และ agoraphobia (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag9.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD)",
+        "why": "ชื่อที่ใช้เมื่อกังวลเกินกว่าเหตุในหลายเรื่องพร้อมกัน ร่วมกับอาการทางกาย",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "โรคกลัว (phobia)",
+        "why": "ชื่อที่ใช้เมื่อกลัวสิ่งใดสิ่งหนึ่งอย่างรุนแรง แม้สิ่งนั้นจะไม่มีอันตราย จนต้องคอยหลีกเลี่ยง",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "รู้จัก Phobia โรคกลัว ที่ส่งผลกระทบต่อชีวิตประจำวัน",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3558",
+         "kind": "fact",
+         "upd": "2025-07-23"
+        }
+       },
+       {
+        "name": "โรคกลัวสังคม",
+        "why": "ชื่อที่ใช้เมื่อกังวลมากเวลาต้องพบปะผู้คน กลัวว่าคนอื่นจะมองหรือตัดสินในทางลบ จนต้องหลีกเลี่ยงสถานการณ์ต่าง ๆ",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคกลัวสังคม คืออะไร ?",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3559",
+         "kind": "fact",
+         "upd": "2025-07-22"
+        }
+       },
+       {
+        "name": "PTSD (Posttraumatic Stress Disorder)",
+        "why": "ชื่อที่ใช้เมื่อความกังวลเกิดขึ้นหลังจากเผชิญกับเหตุการณ์ที่รุนแรง",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "หยุดเช็กหรือทำซ้ำได้ยาก",
+      "lead": "เมื่อต้องเช็กประตูหรือแก๊สซ้ำแล้วซ้ำเล่า ล้างมือ หรือทำสิ่งอื่นซ้ำ และหยุดได้ยากแม้อยากหยุด",
+      "scenes": [
+       "เวลาออกจากบ้านต้องเช็กซ้ำแล้วซ้ำเล่าว่าปิดประตูหรือวาล์วแก๊สเรียบร้อยหรือยัง ไม่อย่างนั้นออกไปแล้วไม่สบายใจ",
+       "ล้างมือหรืออาบน้ำบ่อยขึ้นเรื่อย ๆ และแม้อยากหยุดก็หยุดไม่ได้",
+       "ความคิดเดิมผุดเข้ามาในหัวซ้ำ ๆ และหยุดคิดไม่ได้ ทั้งที่อยากหยุด",
+       "ถ้าของไม่เป็นระเบียบ หรือไม่ได้ทำตามลำดับที่กำหนดไว้ จะไม่สบายใจ แล้วต้องจัดใหม่หรือเริ่มใหม่",
+       "การเช็กของใช้เวลานาน จนออกจากบ้านช้ากว่าที่วางไว้ หรือไปถึงนัดและที่ทำงานสาย",
+       "ความกังวลวนอยู่ในหลายเรื่องพร้อมกัน และหยุดวนคิดได้ยาก"
+      ],
+      "asks": [
+       "ถ้าไม่ถูกบอกว่าพูดเกินจริง แต่ได้รับฟังก่อน จะช่วยได้มาก",
+       "การเช็กของใช้เวลา ถ้ามีเวลาเผื่อให้เพิ่ม จะช่วยได้มาก",
+       "เมื่อแผนหรือขั้นตอนเปลี่ยน ถ้าได้รับแจ้งล่วงหน้า จะช่วยได้มาก",
+       "ถ้าไม่ถูกชี้หรือหัวเราะต่อหน้าคนอื่นเวลากำลังเช็กของหรือล้างมือ จะช่วยได้มาก",
+       "ถ้าคำอธิบายและคำแนะนำมาทีละเรื่องและเป็นลายลักษณ์อักษร จะช่วยได้มาก",
+       "ก่อนตัดสินใจว่าจะไปต่ออย่างไร ถ้าได้รับฟังความกังวลก่อน แล้วตัดสินใจร่วมกันอย่างใจเย็น จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "โรคย้ำคิดย้ำทำ (OCD)",
+        "why": "ชื่อที่ใช้เมื่อความคิดเดิมผุดขึ้นซ้ำ ๆ จนไม่สบายใจมาก และต้องทำบางอย่างซ้ำ ๆ เช่น เช็กลูกบิดประตูหรือล้างมือ เพื่อให้ความไม่สบายใจนั้นลดลง",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคย้ำคิดย้ำทำ (Obsessive-Compulsive Disorder : OCD) (สำเนาใน Internet Archive 2019)",
+         "url": "https://web.archive.org/web/20190731/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag12.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD)",
+        "why": "ชื่อที่ใช้เมื่อความกังวลวนอยู่ในหลายเรื่องพร้อมกัน เกินกว่าเหตุ",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "เรื่องที่เจอมายังส่งผลอยู่",
+      "lead": "ความทรงจำที่ย้อนกลับมา การนอนไม่ดี หรือความตึงเครียดที่ไม่หายไป หลังจากเจอเรื่องที่ยากมาก",
+      "scenes": [
+       "เรื่องเล็ก ๆ อย่างเดียวก็ทำให้ภาพเหตุการณ์และความรู้สึกในช่วงที่ยากที่สุดย้อนกลับมาทันที",
+       "ฝันร้ายคล้ายเดิมซ้ำ ๆ และหลายคืนหลับไม่ลึก",
+       "ตึงเครียดอยู่ตลอด แค่เสียงเบา ๆ หรือเรื่องที่ไม่คาดคิดก็สะดุ้ง",
+       "ถ้าทำได้จะเลี่ยงสถานที่ ผู้คน และเรื่องที่ทำให้นึกถึง ชีวิตประจำวันเลยแคบลงเรื่อย ๆ",
+       "เหมือนมีบางอย่างข้างในปิดสวิตช์ไป รู้สึกต่อครอบครัวและเพื่อนไม่เหมือนเมื่อก่อน",
+       "โทษตัวเองมากขึ้นเรื่อย ๆ หรือไว้ใจคนรอบข้างได้ยากขึ้น"
+      ],
+      "asks": [
+       "ถ้าไม่ถูกถามรายละเอียดทุกอย่างของเหตุการณ์ และเล่าได้ตามจังหวะของตัวเองเท่าที่ไหว จะช่วยได้มาก",
+       "เสียง สถานที่ และเรื่องบางอย่างทำให้ทุกอย่างย้อนกลับมา ถ้าเข้าใจว่าขอเลี่ยงไว้ก่อน จะช่วยได้มาก",
+       "ถ้าไม่มีใครเรียกจากข้างหลังกะทันหัน หรือส่งเสียงดังใกล้ตัว จะช่วยได้มาก",
+       "เมื่อพูดยากเกินไป ถ้าส่งเป็นข้อความที่เขียนไว้ให้ได้ จะช่วยได้มาก",
+       "บางวันนอนไม่หลับ หรือเหนื่อยไม่หาย ถ้าไม่ถูกมองว่าขี้เกียจ จะช่วยได้มาก",
+       "ถ้าไม่ถูกเร่งด้วยคำว่า “ลืมมันไปเถอะ” หรือ “ทำใจให้ได้” และมีที่ให้พูดคุยอย่างใจเย็น จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "PTSD (Posttraumatic Stress Disorder)",
+        "why": "ชื่อที่ใช้เมื่อหลังเผชิญเหตุการณ์ที่รุนแรง เช่น ภัยพิบัติ การถูกทำร้ายร่างกาย หรืออุบัติเหตุร้ายแรง แล้วคิดและฝันถึงเหตุการณ์นั้นซ้ำ ๆ หรือรู้สึกกลัวมาก",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Acute Stress Disorder",
+        "why": "ชื่อที่ใช้เมื่อหลังเผชิญเหตุการณ์ที่รุนแรง มีปัญหาเรื่องการนอน อารมณ์แปรปรวน ตกใจง่าย หรือสมาธิและความจำแย่ลง",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "th1300",
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "ปัญหาเรื่องการนอน",
+      "lead": "หลับยาก ตื่นกลางดึก ตื่นเช้าไม่ไหว หรือง่วงมากตอนกลางวัน",
+      "scenes": [
+       "ขึ้นเตียงแล้ว ก็ยังใช้เวลานานกว่าจะหลับ",
+       "ตื่นกลางดึกหลายครั้ง และหลับต่อจนเช้าไม่ได้",
+       "ถึงเวลาตื่นแล้วลุกไม่ไหว ไปทำงานหรือไปเรียนสายซ้ำ ๆ",
+       "ตอนกลางวันง่วงมากจนเกือบหลับระหว่างประชุม หรือระหว่างขับรถหรือขี่มอเตอร์ไซค์",
+       "คนในบ้านบอกว่ากรนเสียงดังมาก และดูเหมือนหยุดหายใจเป็นช่วง ๆ ตอนหลับ",
+       "ตื่นเช้ากว่าที่ตั้งใจแล้วหลับต่อไม่ได้ พร้อมกับรู้สึกเบื่อไปหมด"
+      ],
+      "asks": [
+       "ถ้ามีคนใช้เวลาถามเรื่องการนอน เช่น ใช้เวลานานแค่ไหนกว่าจะหลับ ตื่นกลางคืนหรือไม่ ลุกยากแค่ไหน และกลางวันง่วงแค่ไหน จะช่วยได้มาก",
+       "ถ้าได้ดูด้วยกันว่ายาที่ใช้อยู่ และนิสัยการดื่มกาแฟ สุรา และสูบบุหรี่ มีส่วนเกี่ยวหรือไม่ จะช่วยได้มาก",
+       "ถ้าไม่ถูกมองว่าเป็นเรื่องทัศนคติ และมีการดูสุขภาพกายและอารมณ์ด้วย จะช่วยได้มาก",
+       "อยากอธิบายเวลานอนด้วยบันทึกที่เขียนไว้ว่าเข้านอนและตื่นกี่โมง ถ้ามีคนดูอย่างใจเย็น จะช่วยได้มาก",
+       "ถ้าต้องใช้ยา และมีคนอธิบายด้วยคำง่าย ๆ ว่ายาออกฤทธิ์อย่างไรและต้องระวังอะไร จะช่วยได้มาก",
+       "ช่วงเช้าลำบากมาก ถ้านัดช่วงบ่ายได้ จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "ภาวะหยุดหายใจขณะหลับจากการอุดกั้น (Obstructive Sleep Apnea, OSA)",
+        "why": "ชื่อที่ใช้เมื่อทางเดินหายใจยุบตัวระหว่างหลับ การนอนหลับจึงขาดเป็นช่วง ๆ และง่วงนอนมากในเวลากลางวัน มักมีเสียงกรนดังร่วมด้วย",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "แพทย์เตือนให้ประชาชนตระหนักถึงความสำคัญของการนอนหลับ หากพบสัญญาณเตือนที่เสี่ยงอาจทำให้เกิดภาวะหยุดหายใจขณะหลับจากการอุดกั้น",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=20751",
+         "kind": "fact",
+         "upd": "2020-03-16"
+        }
+       },
+       {
+        "name": "โรคซึมเศร้า ( Major depressive disorder: MDD )",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์เศร้าหรือเบื่อหน่ายไปหมด มาพร้อมกับการนอนไม่หลับ ทั้งหลับยาก ตื่นกลางดึก หรือตื่นเช้ากว่าที่ตั้งใจ",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "ปัญหาเรื่องการกิน",
+      "lead": "เมื่อการกินกลายเป็นเรื่องยาก เช่น กินไม่ค่อยได้ หยุดกินไม่ได้ หรือกลัวการกิน",
+      "scenes": [
+       "ไม่อยากกินอาหาร และหลายวันอาหารแทบกลืนไม่ลง",
+       "พอเริ่มกินแล้วหยุดไม่ได้ บางครั้งกินมากจนรู้สึกไม่สบาย",
+       "คิดถึงแต่เรื่องอาหารโดยไม่รู้ตัว และจดจ่อกับเรื่องอื่นได้ยาก",
+       "กินได้น้อยอย่างมาก และเลี่ยงอาหารหลายอย่าง เพราะรสชาติ กลิ่น หรือสัมผัสไม่สบายมาก",
+       "ตั้งแต่สำลักอาหารหรืออาเจียน ก็กลัวการกิน",
+       "กลางคืนกินทั้งที่ยังงัวเงีย และตอนเช้าบางครั้งจำอะไรไม่ได้เลย"
+      ],
+      "asks": [
+       "ถ้าไม่มีใครวิจารณ์รูปร่างหรือหน้าตา จะช่วยได้มาก",
+       "ถ้าไม่ถูกบังคับหรือเร่งให้กิน จะช่วยได้มาก",
+       "เวลากินกันเป็นกลุ่ม ถ้าเลือกที่หรือเวลาอื่นได้ จะช่วยได้มาก",
+       "ถ้าได้รับการถามล่วงหน้าว่ากินอะไรได้ และกลิ่นหรือสัมผัสแบบไหนที่ยาก จะช่วยได้มาก",
+       "ถ้ามีคนอธิบายล่วงหน้าว่านัดครั้งนั้นจะดำเนินไปอย่างไร และจะมีขั้นตอนอะไรบ้าง จะช่วยได้มาก",
+       "ถ้าเรื่องที่พูดออกมาเสียงดังได้ยาก ส่งเป็นข้อความที่เขียนไว้ให้ได้ จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "เลิกดื่ม เล่นพนัน หรือเล่นเกมได้ยาก",
+      "lead": "เมื่ออยากเลิกหรือลดลง แต่ก็ยังทำต่อไป",
+      "scenes": [
+       "ตั้งใจว่าจะเลิกหรือลดลง แต่พอรู้ตัวอีกที ก็ยังทำเหมือนเดิม",
+       "คุมเวลา ปริมาณ หรือเงินที่ตั้งไว้สำหรับวันนี้ไม่ได้",
+       "ปิดบังคนใกล้ตัวว่าดื่มเหล้า เล่นพนัน หรือเล่นเกม หรือหาข้ออ้างมาบังไว้",
+       "อดหลับอดนอนเล่นเกม ตอนเช้าลุกไม่ไหว และไปทำงานหรือไปเรียนสายหรือขาดบ่อยขึ้นเรื่อย ๆ",
+       "พอเสียเงินจากการเล่นพนัน ก็อยากเอาคืน แล้วเล่นต่ออีก",
+       "รู้ว่าร่างกายเริ่มรับไม่ไหว แต่ก็ยังดื่มให้น้อยลงไม่ได้"
+      ],
+      "asks": [
+       "ถ้าได้เล่าและมีคนฟังก่อน โดยไม่ตำหนิและไม่ด่วนสรุป จะช่วยได้มาก",
+       "ถ้าได้ค่อย ๆ ไล่ดูไปด้วยกันทีละขั้นว่าชีวิตประจำวันเป็นอย่างไร และเรื่องนี้ทำให้ลำบากตรงไหน จะช่วยได้มาก",
+       "อยากให้ดูเรื่องการนอนและสุขภาพทางกายด้วย",
+       "ถ้าบอกให้ชัดว่าขอความช่วยเหลือได้ที่ไหน และไปที่ไหนได้บ้าง จะช่วยได้มาก",
+       "อยากรู้ว่าคนในครอบครัวหรือคนใกล้ตัวไปด้วยกันได้ไหม",
+       "อยากให้บอกก่อนว่าเรื่องที่เล่าจะถูกบอกต่อให้ใคร และมากน้อยแค่ไหน"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "พิษสุราเรื้อรัง",
+        "why": "ชื่อที่ใช้กับการดื่มสุราอย่างหนักมาเป็นเวลานาน การหยุดดื่มทันทีด้วยตัวเองอาจเป็นอันตราย จึงแนะนำให้หยุดดื่มภายใต้การดูแลของแพทย์",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "สบยช. ชวนคนไทย ลด ละ เลิก ดื่มสุราในช่วงเข้าพรรษาเพื่อสุขภาพที่ดีของตนเอง",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=49895",
+         "kind": "fact",
+         "upd": "2024-07-20"
+        }
+       },
+       {
+        "name": "ภาวะถอนแอลกอฮอล์",
+        "why": "ชื่อที่ใช้เมื่อคนที่ดื่มสุราหนักเป็นประจำหยุดหรือลดการดื่มอย่างกะทันหัน แล้วเกิดอาการขึ้น บางครั้งอาการรุนแรงจนเป็นอันตรายถึงชีวิต",
+        "src": {
+         "org": "ศูนย์สุขภาพจิตที่ 7 กรมสุขภาพจิต",
+         "title": "เฝ้าระวัง! ภาวะถอนแอลกอฮอล์ในช่วงสถานการณ์น้ำท่วม",
+         "url": "https://mhc7.dmh.go.th/27/09/2026/26094/",
+         "kind": "fact",
+         "upd": "2026-09-27"
+        }
+       },
+       {
+        "name": "การเสพติดการพนัน (Pathological Gambling)",
+        "why": "ชื่อที่ใช้เมื่อควบคุมตัวเองไม่ได้ และต้านความอยากเล่นการพนันไม่ได้",
+        "src": {
+         "org": "ศูนย์สุขภาพจิตที่ 7 กรมสุขภาพจิต",
+         "title": "กรมสุขภาพจิตและศูนย์สุขภาพจิตที่ 7 ขอเชิญชวนสังคมร่วมสังเกตคนใกล้ชิด 10 วิธีเช็คโรคเสพติดการพนัน หากพบลักษณะเป็นผู้ติดพนันรู้เท่าทันป้องกันได้",
+         "url": "https://mhc7.dmh.go.th/03/07/2024/18461/",
+         "kind": "fact",
+         "upd": "2024-07-03"
+        }
+       }
+      ],
+      "windows": [
+       "th1165",
+       "th1413",
+       "thhosp"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "ปัญหาเรื่องสมาธิหรือการวางแผน",
+      "lead": "เมื่อจดจ่อ ทำงานทีละขั้น หรือจำเรื่องต่าง ๆ ได้ยาก",
+      "scenes": [
+       "แม้มีคนพูดอยู่ ใจก็ลอยไปที่อื่นโดยไม่รู้ตัว",
+       "ทำงานหรืองานบ้านให้เป็นลำดับไม่ได้ และเลยกำหนดส่งบ่อย",
+       "มักจำไม่ได้ว่าถูกขอให้ทำอะไรหรือรับปากอะไรไว้ หรือของหายบ่อย",
+       "ถ้าทำงานเดิมนานติดต่อกัน ความผิดพลาดเล็ก ๆ น้อย ๆ จะสะสมมากขึ้น",
+       "นั่งนิ่ง ๆ นาน ๆ ได้ยาก และรู้สึกกระวนกระวายจนหยุดไม่ได้",
+       "คนรอบตัวบอกว่าลืมบ่อย หรือมาสายบ่อย"
+      ],
+      "asks": [
+       "ถ้าบอกคำแนะนำทีละอย่าง จะช่วยได้มาก",
+       "อยากให้เรื่องสำคัญเขียนให้เป็นลายลักษณ์อักษร",
+       "ถ้าแจ้งกำหนดส่งและนัดหมายล่วงหน้า จะช่วยได้มาก",
+       "ถ้าไม่ขอหลายเรื่องพร้อมกัน แต่แบ่งเป็นส่วนเล็ก ๆ จะช่วยได้มาก",
+       "อยากคุยในที่เงียบ ที่มีอะไรมาดึงความสนใจน้อยกว่า",
+       "ถ้าเห็นสิ่งที่ทำได้แล้ว แทนที่จะตำหนิสิ่งที่ยังทำไม่ได้ จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "ภาวะสมองล้า (Brain fog)",
+        "why": "ชื่อที่ใช้เมื่อความจำระยะสั้นแย่ลง สมาธิถดถอย จดจ่อกับสิ่งใดได้ไม่นาน จนการทำงานและการวางแผนทำได้ยากขึ้น",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "กรมการแพทย์เตือน “ภาวะสมองล้า” Brain fog ปัจจัยเสี่ยงวัยทำงาน ส่งผลให้การทำงานของสมองลดลง",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=44703",
+         "kind": "fact",
+         "upd": "2023-11-17"
+        }
+       },
+       {
+        "name": "โรคซึมเศร้า ( Major depressive disorder: MDD )",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์เศร้าหรือเบื่อหน่ายไปหมด มาพร้อมกับสมาธิที่ลดลง เหม่อลอย ลืมง่าย หรือตัดสินใจได้ยาก",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "โรคอารมณ์สองขั้ว (Bipolar Disorder)",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์ขึ้นลงมาก ในบางช่วงวอกแวกง่ายหรือความคิดแล่นเร็ว และต้องการนอนน้อยลง",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคอารมณ์สองขั้ว (Bipolar Disorder) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag7.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD)",
+        "why": "ชื่อที่ใช้เมื่อกังวลในหลายเรื่องพร้อมกันเกินกว่าเหตุ ร่วมกับรู้สึกตื่นตัว ตกใจง่าย และวอกแวก",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (สำเนาใน Internet Archive 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "ปัญหาเรื่องการเข้าสังคม กิจวัตร หรือประสาทสัมผัส",
+      "lead": "เมื่อพูดคุยหรือเข้าหาคนอื่นได้ยาก ยึดวิธีเดิมอย่างมาก หรือทนเสียง แสง และกลิ่นไม่ไหว",
+      "scenes": [
+       "เวลาคุย จับความรู้สึกของอีกฝ่ายหรือบรรยากาศตอนนั้นได้ยาก และมักรู้สึกว่าเข้าใจกันไม่ตรง",
+       "ต้องพูดต่อหน้าคนอื่นหรือถูกทุกสายตามอง จะเกร็งมาก จนต้องหลีกเลี่ยง",
+       "คุยกับคนใกล้ตัวได้ แต่ต่อหน้าคนอื่น เสียงจะไม่ออก",
+       "ถ้าวิธีที่ทำเป็นประจำ ลำดับขั้นตอน หรือที่เก็บของเปลี่ยนไป จะรู้สึกอึดอัดมาก",
+       "เสียง แสง และกลิ่นรู้สึกแรงเกินไป และที่ที่มีคนเยอะลำบากมาก",
+       "ฟังสิ่งที่คนอื่นพูดได้ยาก หรืออารมณ์ตกต่ำ จนการพบปะหรือพูดคุยกับคนอื่นกลายเป็นเรื่องยากมาก"
+      ],
+      "asks": [
+       "ถ้าพูดช้า ๆ และชัดเจน จะช่วยได้มาก",
+       "ถ้าเรื่องสำคัญเขียนไว้ให้ จะช่วยได้มาก",
+       "อยากคุยในที่เงียบ",
+       "ถ้าบอกล่วงหน้าเมื่อแผนหรือวิธีทำเปลี่ยน จะช่วยได้มาก",
+       "อยากให้ไม่เร่ง และมีเวลาตอบ",
+       "อยากตอบเป็นลายลักษณ์อักษรหรือด้วยโน้ตสั้น ๆ แทนการพูด"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "โรคกลัวสังคม",
+        "why": "ชื่อที่ใช้เมื่อกังวลมากเวลาต้องพบปะผู้คน กลัวว่าคนอื่นจะมองหรือตัดสินในทางลบ จนต้องหลีกเลี่ยงสถานการณ์ต่าง ๆ และกระทบชีวิตประจำวัน",
+        "src": {
+         "org": "กรมสุขภาพจิต",
+         "title": "โรคกลัวสังคม คืออะไร ?",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3559",
+         "kind": "fact",
+         "upd": "2025-07-22"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "reading": {
+      "label": "ปัญหาเรื่องการอ่าน การเขียน หรือตัวเลข",
+      "lead": "เมื่อพยายามแล้ว การอ่าน การเขียน หรือการใช้ตัวเลขก็ยังยาก",
+      "scenes": [
+       "อ่านข้อความใช้เวลานานกว่าคนอื่น และมักต้องอ่านซ้ำ",
+       "แม้อ่านแล้ว เนื้อหาก็ไม่ค้างอยู่ในหัว และเข้าใจเอกสารหรือจดหมายได้ยาก",
+       "สะกดคำยาก ผิดบ่อย หรือตัวอักษรกับคำตกหล่นเวลาเขียน",
+       "ลายมือไม่สม่ำเสมอ และการเขียนใช้เวลากับแรงมาก",
+       "ติดกับการคิดเลขง่าย ๆ และโจทย์ที่เขียนเป็นข้อความ",
+       "พูดและฟังได้ราบรื่น แต่การอ่าน การเขียน หรือการคิดเลขไม่ก้าวหน้าอย่างที่อยากให้เป็น แม้ใช้เวลามาก"
+      ],
+      "asks": [
+       "ถ้าให้ข้อความตัวใหญ่ มีช่องไฟระหว่างบรรทัดมากขึ้น หรือเป็นฉบับอ่านง่าย จะช่วยได้มาก",
+       "อยากให้อ่านเรื่องสำคัญให้ฟัง หรืออธิบายให้ต่อหน้า",
+       "ถ้าได้พิมพ์ในคอมพิวเตอร์หรือโทรศัพท์ หรือบันทึกด้วยรูปถ่ายหรือเสียง แทนการเขียนด้วยมือ จะช่วยได้มาก",
+       "ถ้าใช้เครื่องคิดเลขได้ จะช่วยได้มาก",
+       "ถ้ามีเวลาอ่าน เขียน และคิดเลขมากขึ้น จะช่วยได้มาก",
+       "อยากให้ทีละเรื่อง ไม่ใช่ทั้งหมดพร้อมกัน"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "ความบกพร่องในการเรียนรู้ (LD)",
+        "why": "ชื่อที่ใช้เมื่อทักษะการอ่าน การเขียน หรือการคำนวณ ไม่เข้ากับอายุ ระดับสติปัญญา และระดับการศึกษา",
+        "src": {
+         "org": "สถาบันราชานุกูล กรมสุขภาพจิต",
+         "title": "แอลดี...ความบกพร่องในการเรียนรู้",
+         "url": "https://th.rajanukul.go.th/preview-3590.html",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "อารมณ์ขึ้นลงมาก",
+      "lead": "เมื่ออารมณ์ขึ้นลงมาก และตามอารมณ์ของตัวเองไม่ทัน",
+      "scenes": [
+       "บางช่วงมีพลังล้นเกิน สลับกับบางช่วงที่อารมณ์ดิ่งจนแทบขยับไม่ได้",
+       "บางช่วงนอนน้อยมากแต่ยังมีแรงเต็มที่ หยุดนิ่งไม่ได้",
+       "ความคิดเกิดขึ้นทีละอย่างไม่หยุด และทุกอย่างค้างอยู่ครึ่ง ๆ กลาง ๆ",
+       "ช่วงที่อารมณ์พุ่งสูงมาก ใช้เงินมากจนเกิดปัญหาตามมา",
+       "หงุดหงิดกับเรื่องเล็ก ๆ น้อย ๆ และควบคุมอารมณ์ได้ยาก",
+       "สิ่งที่ทำตอนอารมณ์สูงมาก ส่งผลต่อความสัมพันธ์หรือการทำงาน"
+      ],
+      "asks": [
+       "ถ้าถามถึงช่วงที่รู้สึกมีพลังมากกว่าที่เคยด้วย จะช่วยได้มาก",
+       "ถ้าใช้เวลาไล่ดูการขึ้นลงของอารมณ์ไปด้วยกัน จะช่วยได้มาก",
+       "ถ้าก่อนตัดสินใจเรื่องเงินหรืองานสำคัญ มีคนชวนให้หยุดคิดก่อน จะช่วยได้มาก",
+       "อยากให้นึกถึงสาเหตุทางกายด้วย รวมถึงการนอน ยา และแอลกอฮอล์",
+       "ถ้าเห็นว่ามีบางอย่างเปลี่ยนไป อยากให้บอกโดยไม่ตำหนิ",
+       "ถ้าได้ฟังจนจบ ทั้งตอนอารมณ์สูงและตอนอารมณ์ตก จะช่วยได้มาก"
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "โรคอารมณ์สองขั้ว (ไบโพลาร์)",
+        "why": "ชื่อที่ใช้เมื่ออารมณ์ขึ้นและลงอย่างรุนแรง ความเครียดสะสมหรือการอดนอนบ่อย ๆ อาจเกี่ยวข้องด้วย",
+        "src": {
+         "org": "ศูนย์สุขภาพจิตที่ 7 กรมสุขภาพจิต",
+         "title": "30 มีนาคม วันไบโพลาร์โลก World bipolar day",
+         "url": "https://mhc7.dmh.go.th/30/03/2024/17645/",
+         "kind": "fact",
+         "upd": "2024-03-30"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "ชื่อที่รู้จักอาจทำให้เรื่องขึ้นลงในชีวิตประจำวันดูเหมือนอาการ",
+       "body": "เมื่อรู้จักชื่อของโรคหรือภาวะด้านพัฒนาการ ความเหนื่อยที่เกิดชั่วคราวหรือความพลั้งเผลอเล็ก ๆ น้อย ๆ อาจเริ่มดูเหมือนอาการ\n\nความรู้สึกเปลี่ยนความรู้สึกของร่างกายและอารมณ์ได้ และนั่นไม่ใช่การคิดไปเอง แต่เกิดขึ้นจริง ส่วนการนอนน้อย ความเครียด การใช้โทรศัพท์มือถือ หรือเรื่องที่เกิดอยู่รอบตัว ก็ทำให้เกิดสิ่งที่คล้ายกันได้\n\nถ้าอ่านชื่อหนึ่งแล้วคิดว่า “หรือจะเป็นเรื่องนี้” อย่าหยุดอยู่แค่นั้น ลองนึกถึงสาเหตุอื่นด้วย และถ้าเรื่องที่ลำบากยังอยู่ต่อไป คุณเล่าตามที่เป็นอยู่ได้ แม้จะยังไม่มีชื่อเรียก",
+       "srcs": []
+      },
+      {
+       "h": "อารมณ์ขึ้นลงเกิดขึ้นได้กับทุกคน",
+       "body": "อารมณ์ที่ขึ้น ๆ ลง ๆ เกิดขึ้นได้กับทุกคน ความเครียด ความกังวล หรือความเศร้า ก็เป็นเรื่องที่ใครก็เจอได้\n\nกฎหมายสุขภาพจิตของไทยอธิบายว่า สุขภาพจิตคือสุขภาวะทางจิตใจ ที่เชื่อมโยงอย่างสมดุลกับสุขภาวะทางกาย ทางปัญญา และทางสังคม\n\nถ้าเรื่องที่หนักใจยังอยู่ต่อไป คุณปรึกษาได้เลย ไม่ว่าจะมีชื่อเรียกหรือไม่",
+       "srcs": []
+      },
+      {
+       "h": "ปรึกษาได้ แม้ยังไม่มีชื่อเรียก",
+       "body": "เรื่องที่หนักใจ คุณเล่าด้วยคำพูดของตัวเองได้เลย สปสช. แนะนำสายด่วนสุขภาพจิต 1323 ว่าเป็นบริการสำหรับทุกกลุ่มวัย\n\nถ้าต้องการให้ที่เรียนหรือที่ทำงานช่วยปรับวิธีการ ลองบอกว่าลำบากตอนไหน และอยากให้ช่วยอย่างไร กฎหมายคนพิการของไทยเขียนว่า คนพิการร้องขอให้หน่วยงานของรัฐหรือเอกชนจัดให้มีหรืออำนวยความสะดวก เพื่อใช้สิทธิได้ แต่สิ่งที่ทำได้ขึ้นอยู่กับสถานการณ์และอีกฝ่าย จึงค่อย ๆ คุยกันไป",
+       "srcs": [
+        {
+         "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+         "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+         "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+         "kind": "fact",
+         "upd": "2026"
+        }
+       ]
+      },
+      {
+       "h": "บางเรื่องต้องใช้เอกสารจากแพทย์",
+       "body": "บางเรื่องต้องใช้เอกสารจากแพทย์ ถ้าลาป่วยหลายวันทำงาน กฎหมายคุ้มครองแรงงานเขียนว่า นายจ้างอาจขอให้แสดงใบรับรองแพทย์ ถ้าแสดงไม่ได้ ให้ชี้แจงกับนายจ้าง\n\nบัตรประจำตัวคนพิการเป็นสิ่งที่ยื่นขอได้ถ้าต้องการ และโดยทั่วไปใช้เอกสารรับรองความพิการที่แพทย์ออกให้ ส่วนค่ารักษาพยาบาลขึ้นอยู่กับสิทธิของคุณ สอบถามได้ที่หน่วยบริการหรือสายด่วน สปสช. 1330\n\nก่อนเริ่มขั้นตอนใด ๆ ลองถามที่หน่วยงานนั้นก่อน",
+       "srcs": [
+        {
+         "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+         "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+         "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+         "kind": "fact",
+         "upd": "2026"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "ชื่อของโรคไม่ใช่เครื่องมือเอาไว้ยกตัวเองให้สูงกว่าใคร",
+       "body": "ชื่อของโรคไม่ใช่เครื่องมือเอาไว้ยกตัวเองให้สูงกว่าใคร หรือมองคนอื่นต่ำลง\nบางคนรู้สึกโล่งใจเมื่อได้พบชื่อของสิ่งที่กำลังเจออยู่ นั่นสำคัญ\nคนเราย่อมอยากให้คนรอบตัวเข้าใจ หรือเมตตาต่อกัน\n\nเมื่ออยากให้คนอื่นใจดีด้วย ขอได้ตรง ๆ ด้วยคำพูดของตัวเอง\nถ้าบอกสองอย่างพร้อมกัน คือสิ่งที่ลำบาก และสิ่งที่อยากให้อีกฝ่ายทำ จะเข้าใจกันได้ดีขึ้น\n\nตัวอย่างเช่น\n“วันนี้ไม่มีแรง ถ้าพูดช้า ๆ จะช่วยได้มาก”\n“ถ้าบอกหลายเรื่องพร้อมกันจะสับสน ถ้าอธิบายทีละเรื่อง จะช่วยได้มาก”\n“จำสิ่งที่พูดด้วยปากเปล่าได้ยาก อยากได้เรื่องสำคัญเป็นลายลักษณ์อักษร ทั้งบนกระดาษหรืออีเมล”\n“ที่ที่คนเยอะลำบากมาก อยากคุยในที่เงียบ”\n“ต้องใช้เวลาสักพักกว่าจะตอบ ถ้ารอสักครู่ จะช่วยได้มาก”\n“ตอนนี้มีความรู้สึกหลายอย่างปนกัน ถ้าได้ฟังก่อน จะช่วยได้มาก คำแนะนำไว้ทีหลังได้”\n“วันนี้ไม่ค่อยสบาย ถ้าได้พักสักหน่อย จะช่วยได้มาก”\n“เปลี่ยนแผนกะทันหันแล้วเสียจังหวะ ถ้าบอกล่วงหน้า จะช่วยได้มาก”\n“ถ้าถูกพูดเสียงดังจะตกใจ ถ้าพูดอย่างใจเย็น จะช่วยได้มาก”\n\nถ้าพูดให้ดีได้ยาก เขียนใส่กระดาษแล้วยื่นให้ก็ได้ หรือเปิดหน้าจอ “เรื่องที่หนักใจ” ด้วยปุ่ม “แสดงตัวใหญ่” ซึ่งจะปรากฏในแอปนี้เมื่อเลือกเรื่องที่หนักใจและตอบคำถามแล้ว\nถ้าอยากบอกชื่อที่แพทย์ให้ไว้แล้ว ก็บอกได้ ในกรณีนั้นก็เช่นกัน การให้อีกฝ่ายรู้พร้อมกันว่าลำบากเรื่องอะไร และอยากให้ช่วยอย่างไร จะช่วยได้\nบางครั้งอีกฝ่ายทำตามที่ขอไม่ได้เพราะสถานการณ์ของเขา เมื่อเป็นเช่นนั้น ลองหาทางอื่นไปด้วยกัน\n\nที่ทำงานก็ขอด้วยคำพูดเดียวกันได้ เช่น “ทำตามคำสั่งหลายอย่างพร้อมกันได้ยาก อยากได้เป็นลายลักษณ์อักษร”\n\nอย่าใช้รายการชื่อในแอปนี้เพื่อสงสัยคนรอบตัว",
+       "srcs": []
+      },
+      {
+       "h": "เกี่ยวกับแอปนี้",
+       "body": "นี่ไม่ใช่การวินิจฉัย รายการนี้ไม่ได้หมายความว่าคุณได้รับการวินิจฉัยแล้ว แอปนี้ไม่ใช่เครื่องมือแพทย์ และไม่วินิจฉัย บำบัด รักษา หรือป้องกันโรคใด ๆ และไม่ได้ใช้แทนการพบผู้ให้บริการด้านสุขภาพ\n\nคำตอบของคุณไม่ถูกส่งไปที่ใด และไม่ถูกเก็บไว้ในเครื่อง คำตอบจะหายไปเมื่อปิดแอป\n\nแอปอิสระ โซโยกิเป็นกลุ่มอาสาสมัครไม่แสวงหากำไรที่ตั้งอยู่ในประเทศญี่ปุ่น ไม่เกี่ยวข้องกับรัฐบาลไทย กระทรวงสาธารณสุข หรือหน่วยงานด้านสุขภาพใด ๆ และไม่มีหน่วยงานใดแนะนำหรือสนับสนุนแอปนี้ ชื่อหน่วยงานในแอปบอกเพียงว่าข้อมูลมาจากที่ใด\n\nโซโยกิเขียนเนื้อหานี้ด้วยคำพูดของตัวเอง โดยอิงจากหน้าสาธารณะของหน่วยงานรัฐของไทย ไม่ได้คัดลอกข้อความจากหน้าเหล่านั้น แหล่งที่มาแสดงอยู่ในแต่ละหน้าจอ พร้อมวันที่ที่หน้านั้นแสดง (ถ้ามี) ตรวจสอบเมื่อ 2026-12-03 หมายเลขและเวลาอาจเปลี่ยนได้ เวลาเป็นไปตามที่แต่ละบริการระบุ\n\nคุณเป็นคนตัดสินใจเองว่าจะขอความช่วยเหลือหรือไม่ ไม่ใช่แอป",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "ถ้าความเครียด ความกังวล ความเศร้า หรือความสูญเสีย ทำให้คุณหนักใจ คุณโทรปรึกษาสายด่วนสุขภาพจิต 1323 ของกรมสุขภาพจิตได้ กรมสุขภาพจิตระบุว่าบริการนี้ฟรีและเปิดตลอด 24 ชั่วโมง ถ้าเรื่องที่หนักใจเริ่มกระทบการกิน การนอน การเรียน หรือการทำงาน คุณไปปรึกษาที่โรงพยาบาลหรือหน่วยบริการใกล้บ้านได้ด้วย",
+      "src": {
+       "org": "กรมสุขภาพจิต",
+       "title": "1323 สายด่วนสุขภาพจิต",
+       "url": "https://dmh.go.th/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "ถ้ามีเรื่องที่ลำบากในชีวิตประจำวันมานานแล้ว คุณเล่าให้แพทย์ที่โรงพยาบาลหรือหน่วยบริการใกล้บ้านฟังได้ หรือโทรคุยกับสายด่วนสุขภาพจิต 1323 ก่อนก็ได้ การวินิจฉัยเป็นหน้าที่ของแพทย์ ประกาศเรื่องประเภทและหลักเกณฑ์ความพิการของไทยมีทั้งความพิการทางการเรียนรู้และความพิการออทิสติก",
+       "src": {
+        "org": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.)",
+        "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+        "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+        "kind": "fact",
+        "upd": "2026"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "การวินิจฉัย (ชื่อที่ใช้เรียก) เป็นหน้าที่ของแพทย์ หลังจากได้ฟังเรื่องและดูอาการของคุณ กฎหมายสุขภาพจิตของไทยอธิบายว่า ความผิดปกติทางจิตคืออาการผิดปกติของจิตใจที่แสดงออกมาทางพฤติกรรม อารมณ์ ความคิด ความจำ สติปัญญา หรือการรับรู้",
+      "text": "",
+      "src": null
+     },
+     "fewNote": "ยืนยันชื่อได้เพียงไม่กี่ชื่อจากหน้าด้านสุขภาพของหน่วยงานรัฐ",
+     "noNames": "สำหรับกลุ่มนี้ ยืนยันชื่อจากหน้าด้านสุขภาพของหน่วยงานรัฐไม่ได้ จึงไม่แสดงรายการชื่อที่นี่ แต่คุณยังดูที่ที่ขอความช่วยเหลือได้ในแอปนี้"
+    }
+   },
+   "en": {
+    "groups": {
+     "mood": {
+      "label": "Feeling down, no energy",
+      "lead": "For when your mood stays low and it is hard to find the energy to do anything.",
+      "scenes": [
+       "My mood is low from morning to night.",
+       "Things I used to enjoy no longer feel enjoyable.",
+       "I have no energy and cannot concentrate, so work and chores at home do not get done.",
+       "I blame myself for everything and always think the worst.",
+       "At night I cannot sleep, or else I sleep too much. I have lost my appetite and my body feels heavy.",
+       "I sometimes feel like disappearing or not being here anymore."
+      ],
+      "asks": [
+       "It helps me when you explain what needs to be done, one thing at a time.",
+       "I need time to think, and I would rather not be pressured to answer or to decide.",
+       "I would like the important things given to me in writing.",
+       "Before I am told “Cheer up!” or “Don’t think too much!”, it helps me to be listened to first.",
+       "It helps me when people do not assume I am being lazy when I am resting.",
+       "It helps me when we look together at whether a physical illness or a medicine I am taking might be involved."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Major depressive disorder",
+        "why": "A name used when low mood or feeling fed up with everything comes with tiredness and a negative view of one's own life.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Burnout syndrome",
+        "why": "A name for changes in the mind that come from long-lasting stress at work.",
+        "src": {
+         "org": "Department of Mental Health (Mental Health Center 7)",
+         "title": "ภาวะหมดไฟในการทำงาน (burnout syndrome) ไม่ใช่โรคซึมเศร้าแต่เกิดจากการเปลี่ยนแปลงด้านจิตใจที่เกิดจากความเครียดเรื้อรังในการทำงาน",
+         "url": "https://mhc7.dmh.go.th/30/05/2024/18076/",
+         "kind": "fact",
+         "upd": "2024-05-30"
+        }
+       },
+       {
+        "name": "Bipolar disorder",
+        "why": "A name used when mood goes up and down very strongly. Built-up stress or often going without sleep may also play a part.",
+        "src": {
+         "org": "Department of Mental Health (Mental Health Center 7)",
+         "title": "30 มีนาคม วันไบโพลาร์โลก World bipolar day",
+         "url": "https://mhc7.dmh.go.th/30/03/2024/17645/",
+         "kind": "fact",
+         "upd": "2024-03-30"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Strong worry or tension",
+      "lead": "Worries that will not go away, a racing heart and restlessness, difficulties in front of other people or when going out, and similar struggles.",
+      "scenes": [
+       "When I have to speak in front of other people or they are watching me, I feel so anxious that my mind goes blank.",
+       "My heart suddenly beats very fast and I cannot get enough air. I worry that it will happen again, and because of that it is hard for me to leave the house.",
+       "For no clear reason, I worry about one thing after another, feel very restless, and have no strength left.",
+       "I have a hard time in places that are hard to get out of, like buses, shopping malls, or crowded places, and also when I go out of the house without company. So I try to avoid them.",
+       "Because I avoid what frightens me, I go to fewer and fewer places and see fewer and fewer people. My life has become smaller.",
+       "The worries will not leave my head, and at night it is hard for me to fall asleep."
+      ],
+      "asks": [
+       "When I speak, it helps me to be given time and not be rushed.",
+       "I would like it explained to me in advance how everything will go.",
+       "I would rather not be asked for my opinion suddenly in front of other people, and I would like to be able to answer in writing too.",
+       "If I feel unwell, it helps me to be able to step out for a moment and rest.",
+       "I prefer to talk in a quiet place with only a few people.",
+       "Before anyone tells me that I worry too much, it helps me when they listen first to what is hard for me."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Hyperventilation syndrome",
+        "why": "A name used when heavy stress, worry or pressure leads to breathing too fast.",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "กรมการแพทย์เตือน ความเครียด และสภาวะกดดันหนัก เป็นเหตุให้เกิดอาการไฮเปอร์เวนติเลชัน",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=28461",
+         "kind": "fact",
+         "upd": "2021-08-16"
+        }
+       },
+       {
+        "name": "Panic disorder",
+        "why": "A name used when sudden attacks of panic come again and again without anything setting them off, along with worry that they will come back.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคแพนิค และ agoraphobia (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag9.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Generalized anxiety disorder (GAD)",
+        "why": "A name used when worry goes beyond what the situation calls for, about many things at once, together with signs in the body.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Phobia",
+        "why": "A name used when a strong fear of one particular thing, even something that is not dangerous, leads to avoiding it.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "รู้จัก Phobia โรคกลัว ที่ส่งผลกระทบต่อชีวิตประจำวัน",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3558",
+         "kind": "fact",
+         "upd": "2025-07-23"
+        }
+       },
+       {
+        "name": "Social phobia (social anxiety)",
+        "why": "A name used when meeting people brings strong worry that others will look at them or think badly of them, so that many situations get avoided.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคกลัวสังคม คืออะไร ?",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3559",
+         "kind": "fact",
+         "upd": "2025-07-22"
+        }
+       },
+       {
+        "name": "PTSD (post-traumatic stress disorder)",
+        "why": "A name used when strong worry comes after facing a terrible event.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Hard to stop checking or repeating things",
+      "lead": "When you check the door or the gas again and again, wash your hands, or repeat other actions, and find it hard to stop even when you want to.",
+      "scenes": [
+       "When I leave the house I need to check again and again whether I have closed the door or the gas valve properly; otherwise I cannot leave with peace of mind.",
+       "I wash my hands or my body more and more often and, even though I want to stop, I cannot.",
+       "The same thought comes into my head again and again and I cannot stop thinking about it, even though I want to.",
+       "If things are not tidy, or not done in the order I have set, I become uneasy and end up tidying them again or starting over.",
+       "Checking things takes me so long that I leave home later than planned or arrive late for my appointments and for work.",
+       "My worries go round about many things at once, and it is hard for me to stop going over them."
+      ],
+      "asks": [
+       "I would rather not be told that I am exaggerating; it helps me when people listen to me first.",
+       "Checking things takes me time, so it helps me when some extra time is allowed.",
+       "When plans or the steps to follow change, it helps me to be told in advance.",
+       "I would rather not be pointed at or laughed at in front of other people when I am checking something or washing my hands.",
+       "It helps me when explanations and instructions are given to me one at a time and in writing.",
+       "Before we decide how to go on, I would like my worries to be heard, and for us to decide calmly together."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive-compulsive disorder (OCD)",
+        "why": "A name used when the same thoughts keep coming back and cause a lot of distress, and things like checking door knobs or washing hands get repeated to ease that distress.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคย้ำคิดย้ำทำ (Obsessive-Compulsive Disorder : OCD) (Internet Archive copy, 2019)",
+         "url": "https://web.archive.org/web/20190731/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag12.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Generalized anxiety disorder (GAD)",
+        "why": "A name used when worry keeps going round about many things at once, beyond what the situation calls for.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "A hard experience is still affecting me",
+      "lead": "Memories that keep coming back, sleeping badly, or tension that does not go away after a hard experience.",
+      "scenes": [
+       "Any small detail can suddenly bring back the scene and the feelings of that very hard moment.",
+       "I keep having similar nightmares, and on many nights I cannot sleep deeply.",
+       "I am always tense, and even a small noise or something unexpected makes me jump.",
+       "Whenever I can, I avoid the places, people and topics that remind me of it, and my daily life has been getting smaller.",
+       "It is as if something inside me had switched off, and I cannot feel the same toward my family and friends as I did before.",
+       "I blame myself more and more, or it is harder for me to trust the people around me."
+      ],
+      "asks": [
+       "I would rather not be asked for every detail of what happened. I want to tell it at my own pace and only as far as I can.",
+       "Certain sounds, places and topics bring everything back. It helps me when people accept that I prefer to avoid them.",
+       "It helps me when people do not speak to me suddenly from behind or make loud noises near me.",
+       "When talking is too hard, I would like to be able to hand over something written.",
+       "There are days when I do not sleep or when the tiredness does not go away. I would rather that is not taken for laziness.",
+       "I would rather not be rushed with phrases like “Forget it” or “Get over it”, and I would like a place where I can talk calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "PTSD (post-traumatic stress disorder)",
+        "why": "A name used when, after facing a terrible event such as a disaster, a physical attack or a serious accident, the event keeps coming back in thoughts and dreams, or there is strong fear.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Acute stress disorder",
+        "why": "A name used when, after facing a terrible event, there is trouble sleeping, mood swings, being easily startled, or weaker focus and memory.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "Posttraumatic Stress Disorder และ Acute Stress Disorder (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag13.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "th1300",
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Trouble with sleep",
+      "lead": "Trouble falling asleep, waking up in the night, trouble getting up in the morning, or feeling very sleepy during the day.",
+      "scenes": [
+       "Even when I get into bed, it takes me a long time to fall asleep.",
+       "I wake up several times in the night and cannot sleep through until morning.",
+       "When it is time to get up I cannot manage it, and I am late for work or class again and again.",
+       "During the day a very strong sleepiness comes over me, and I almost nod off in a meeting or while driving a car or riding a motorbike.",
+       "My family tells me that I snore very loudly and that my breathing seems to stop in bursts while I sleep.",
+       "I wake up earlier than I meant to and cannot go back to sleep, and I feel fed up with everything."
+      ],
+      "asks": [
+       "It helps me when people take the time to ask me how I sleep: how long it takes me to fall asleep, whether I wake up at night, how hard it is for me to get up, and how sleepy I am during the day.",
+       "It helps me to go over together the medicines I take and my habits with coffee, alcohol and cigarettes, to see what may be having an influence.",
+       "It helps me when people do not assume that it is a matter of attitude, and when my physical health and my mood are looked at as well.",
+       "I would rather explain my sleep times with a written note showing when I go to bed and when I get up, and I would like it looked at calmly.",
+       "If I have to take a medicine, it helps me when someone explains in simple words how it works and what precautions come with it.",
+       "Mornings are very hard for me, so I would prefer an appointment in the afternoon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obstructive sleep apnea (OSA)",
+        "why": "A name used when the airway closes during sleep, so sleep keeps breaking up and there is strong sleepiness in the daytime, often with loud snoring.",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "แพทย์เตือนให้ประชาชนตระหนักถึงความสำคัญของการนอนหลับ หากพบสัญญาณเตือนที่เสี่ยงอาจทำให้เกิดภาวะหยุดหายใจขณะหลับจากการอุดกั้น",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=20751",
+         "kind": "fact",
+         "upd": "2020-03-16"
+        }
+       },
+       {
+        "name": "Major depressive disorder",
+        "why": "A name used when low mood or feeling fed up with everything comes with trouble sleeping: hard to fall asleep, waking in the night, or waking earlier than intended.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Trouble with eating",
+      "lead": "When eating becomes hard: you cannot eat much, you cannot stop, or eating scares you.",
+      "scenes": [
+       "I do not feel like eating, and on many days food hardly goes down my throat.",
+       "When I start eating I cannot stop, and sometimes I eat so much that I feel sick.",
+       "Without realizing it, I keep thinking about food and find it hard to concentrate on other things.",
+       "I can eat very few things, and I avoid many foods because the taste, smell or texture is very unpleasant to me.",
+       "Since I choked on some food or vomited, eating scares me.",
+       "At night I eat half asleep and, in the morning, I sometimes remember nothing."
+      ],
+      "asks": [
+       "I would rather not have comments made about my body or my appearance.",
+       "It helps me when people do not force me to eat or rush me to do it.",
+       "When people eat in a group, it helps me when I am allowed to choose another place or another time.",
+       "I would like to be asked beforehand what I can eat and which smells or textures are hard for me.",
+       "It helps me when people explain beforehand how the appointment will go and what steps there will be.",
+       "I would rather be able to hand over in writing what is hard for me to say out loud."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Hard to give up drinking, gambling or video games",
+      "lead": "When you want to stop or cut down, but keep going anyway.",
+      "scenes": [
+       "I decide to stop or cut down, but then I notice that I am carrying on just as before.",
+       "I cannot keep to the time, the amount or the money I had set for myself for today.",
+       "I hide it from people close to me that I drink, gamble or play video games, or I cover it up with excuses.",
+       "I stay up late playing video games, I cannot get up in the morning, and more and more often I am late for work or school, or miss it.",
+       "When I lose money gambling, I want to get it back and I gamble again.",
+       "Even though I know my body is feeling the strain, I cannot drink less."
+      ],
+      "asks": [
+       "It helps me when people listen to me first, without blaming me or jumping to conclusions.",
+       "It helps me when someone looks with me, step by step, at what my day-to-day life with this is like and what difficulties it brings me.",
+       "I would like my sleep and my physical health to be looked at as well.",
+       "It helps me when I am told in concrete terms where I can get support and which places I can go to.",
+       "I would like to know whether my family or someone close to me can come with me.",
+       "I would rather be told beforehand who will hear about what I share, and how much of it."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Chronic alcohol dependence",
+        "why": "A name used for heavy drinking over a long time. Stopping all at once without a doctor can be dangerous, so stopping under a doctor's care is advised.",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "สบยช. ชวนคนไทย ลด ละ เลิก ดื่มสุราในช่วงเข้าพรรษาเพื่อสุขภาพที่ดีของตนเอง",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=49895",
+         "kind": "fact",
+         "upd": "2024-07-20"
+        }
+       },
+       {
+        "name": "Alcohol withdrawal",
+        "why": "A name used when someone who drinks heavily and regularly stops or cuts down suddenly and has symptoms. Sometimes the symptoms are severe enough to be life-threatening.",
+        "src": {
+         "org": "Department of Mental Health (Mental Health Center 7)",
+         "title": "เฝ้าระวัง! ภาวะถอนแอลกอฮอล์ในช่วงสถานการณ์น้ำท่วม",
+         "url": "https://mhc7.dmh.go.th/27/09/2026/26094/",
+         "kind": "fact",
+         "upd": "2026-09-27"
+        }
+       },
+       {
+        "name": "Gambling addiction (pathological gambling)",
+        "why": "A name used when a person cannot control themselves or resist the urge to gamble.",
+        "src": {
+         "org": "Department of Mental Health (Mental Health Center 7)",
+         "title": "กรมสุขภาพจิตและศูนย์สุขภาพจิตที่ 7 ขอเชิญชวนสังคมร่วมสังเกตคนใกล้ชิด 10 วิธีเช็คโรคเสพติดการพนัน หากพบลักษณะเป็นผู้ติดพนันรู้เท่าทันป้องกันได้",
+         "url": "https://mhc7.dmh.go.th/03/07/2024/18461/",
+         "kind": "fact",
+         "upd": "2024-07-03"
+        }
+       }
+      ],
+      "windows": [
+       "th1165",
+       "th1413",
+       "thhosp"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trouble with attention or getting organized",
+      "lead": "Trouble concentrating, taking things step by step, or remembering them.",
+      "scenes": [
+       "Even when someone is talking to me, my mind drifts somewhere else without my noticing.",
+       "I cannot get my work or my housework done in order, and I often miss deadlines.",
+       "I often do not remember what I was asked to do or what I promised, or I lose things.",
+       "If I stay on the same task for a long time, small mistakes pile up.",
+       "It is hard for me to sit still for long, and I feel a restlessness that will not let me stop.",
+       "People around me tell me that I forget things often, or that I often arrive late."
+      ],
+      "asks": [
+       "It helps me when I am given instructions one at a time.",
+       "I would rather be given the important things in writing.",
+       "It helps me when I am told about deadlines and appointments in good time.",
+       "It helps me when people do not ask me for many things at once, but split them into small parts.",
+       "I would like to talk in a quiet place, where I am less distracted.",
+       "It helps me when people notice what I have managed to do, instead of blaming me for what I have not."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Brain fog",
+        "why": "A name used when short-term memory gets worse and focus fades, so it is hard to stay on one thing for long, and work and planning become harder.",
+        "src": {
+         "org": "กรมการแพทย์",
+         "title": "กรมการแพทย์เตือน “ภาวะสมองล้า” Brain fog ปัจจัยเสี่ยงวัยทำงาน ส่งผลให้การทำงานของสมองลดลง",
+         "url": "https://www.dms.go.th/Content/Select_Landding_page?contentId=44703",
+         "kind": "fact",
+         "upd": "2023-11-17"
+        }
+       },
+       {
+        "name": "Major depressive disorder",
+        "why": "A name used when low mood or feeling fed up with everything comes with weaker focus, drifting off, forgetting easily, or trouble making decisions.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคซึมเศร้า (Major depressive disorder) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180702/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag5.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Bipolar disorder",
+        "why": "A name used when mood goes up and down a lot. At some times attention is easily pulled away or thoughts race, and less sleep is needed.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคอารมณ์สองขั้ว (Bipolar Disorder) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag7.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Generalized anxiety disorder (GAD)",
+        "why": "A name used when worry about many things at once goes beyond what the situation calls for, with feeling on edge, being easily startled and easily distracted.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคกังวลทั่วไป (Generalized Anxiety Disorder : GAD) (Internet Archive copy, 2018)",
+         "url": "https://web.archive.org/web/20180827/http://www.dmhweb.dmh.go.th/jvsk/cpsy2/Diag11.htm",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Trouble with people, set routines and sensory issues",
+      "lead": "Trouble talking or dealing with people, a strong need to do things a set way, or sounds, lights and smells that are hard to bear.",
+      "scenes": [
+       "In a conversation I find it hard to pick up what the other person feels or the mood of the moment, and I often have the impression that we do not understand each other.",
+       "When I have to speak in front of other people or all eyes turn to me, I feel a lot of tension and end up avoiding it.",
+       "I can talk with people close to me, but in front of others my voice will not come out.",
+       "If my usual way of doing things, the order of the steps or the place where I keep my things changes, I feel a very strong unease.",
+       "Noises, lights and smells feel too intense to me, and places with lots of people are very hard for me.",
+       "I find it hard to make out what others say, or my mood is low, and meeting people or talking with them has become very difficult."
+      ],
+      "asks": [
+       "It helps me when people speak to me slowly and clearly.",
+       "It helps me when the important things are written down for me.",
+       "I would like to talk in a quiet place.",
+       "It helps me when I am told in advance if plans or ways of doing things change.",
+       "I would rather not be rushed, and be given time to answer.",
+       "I would like to be able to answer in writing or with a short note, instead of speaking."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Social phobia (social anxiety)",
+        "why": "A name used when meeting people brings strong worry that others will look at them or think badly of them, so that many situations get avoided and daily life is affected.",
+        "src": {
+         "org": "Department of Mental Health",
+         "title": "โรคกลัวสังคม คืออะไร ?",
+         "url": "https://dmh.go.th/WebDMH/ViewAllDMH.aspx?indoid=3559",
+         "kind": "fact",
+         "upd": "2025-07-22"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "reading": {
+      "label": "Trouble with reading, writing or calculating",
+      "lead": "For when reading, writing or working with numbers is still hard even when you make an effort.",
+      "scenes": [
+       "It takes me longer than other people to read a text, and I often have to read it again.",
+       "Even when I read, the content does not stay with me, and I find it hard to understand what documents or letters say.",
+       "I have trouble with spelling: I make many mistakes, or letters or words go missing when I write.",
+       "My handwriting comes out uneven, and writing takes me a lot of time and a lot of effort.",
+       "I get stuck on simple calculations and on problems that are set out in a text.",
+       "I can speak and listen without difficulty, but with reading, writing or calculating I do not make the progress I would like, even when I take a lot of time."
+      ],
+      "asks": [
+       "It helps me when texts are given to me in large print with more space between the lines, or in an easy-to-read version.",
+       "I would rather have the important things read aloud to me or explained to me in person.",
+       "It helps me to be able to write on a computer or a mobile phone, or to keep a record with photos or voice recordings, instead of writing by hand.",
+       "It helps me to be able to use a calculator for calculations.",
+       "It helps me when I am given more time to read, write and do calculations.",
+       "I would rather be given things one at a time and not all at once."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Learning disability (LD)",
+        "why": "A name used when skills in reading, writing or arithmetic do not match a person's age, intelligence and level of education.",
+        "src": {
+         "org": "สถาบันราชานุกูล, Department of Mental Health",
+         "title": "แอลดี...ความบกพร่องในการเรียนรู้",
+         "url": "https://th.rajanukul.go.th/preview-3590.html",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "Big mood swings",
+      "lead": "For times when your mood goes up and down a lot and it is hard to keep up with your own emotions.",
+      "scenes": [
+       "Periods of too much energy alternate with periods when my mood is so low that I can hardly move.",
+       "There are periods when I sleep very little and still have a lot of energy and cannot stop moving.",
+       "One idea after another comes to me and everything is left half done.",
+       "During periods when my mood is very high I spend so much money that I have problems afterwards.",
+       "I get irritated over any little thing, and I find it hard to hold back my emotions.",
+       "What I did when my mood was very high has affected my relationships or my work."
+      ],
+      "asks": [
+       "It helps me when people also ask me about the periods when I felt an unusual amount of energy.",
+       "It helps me when people take the time to go over my ups and downs in mood with me.",
+       "It helps me when, before important decisions about money or work, people encourage me to stop and think first.",
+       "I would rather have physical causes taken into account too, including sleep, medicines and alcohol.",
+       "If people notice that something in me has changed, I would rather they tell me without blaming me.",
+       "It helps me when people hear me out, both when I am up and when I am down."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Bipolar disorder",
+        "why": "A name used when mood goes up and down very strongly. Built-up stress or often going without sleep may also play a part.",
+        "src": {
+         "org": "Department of Mental Health (Mental Health Center 7)",
+         "title": "30 มีนาคม วันไบโพลาร์โลก World bipolar day",
+         "url": "https://mhc7.dmh.go.th/30/03/2024/17645/",
+         "kind": "fact",
+         "upd": "2024-03-30"
+        }
+       }
+      ],
+      "windows": [
+       "thhosp",
+       "th1330"
+      ],
+      "crisis": [],
+      "fewNote": true
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Knowing a name can make everyday ups and downs look like symptoms",
+       "body": "When you know the name of an illness or of a developmental condition, a passing tiredness or an everyday slip can start to look like a symptom to you.\n\nFeelings can change how your body and your mood feel, and that is not imagination: it really happens. But sleeping little, stress, mobile phone use or what is going on around you can also produce something similar.\n\nIf, when you read a name, you think “maybe it is this,” do not stop there: think of other reasons too. And if what is hard for you continues, you can talk about it as it is, even without a name for it.",
+       "srcs": []
+      },
+      {
+       "h": "Ups and downs in mood can happen to anyone",
+       "body": "Mood that goes up and down can happen to anyone. Stress, worry and sadness are things anyone can meet.\n\nThailand's mental health law describes mental health as well-being of the mind, linked in balance with well-being of the body, the intellect and social life.\n\nIf what weighs on you stays, you can ask for help, whether or not it has a name.",
+       "srcs": []
+      },
+      {
+       "h": "You can ask for help even without a name",
+       "body": "You can talk about what weighs on you in your own words. The National Health Security Office lists the mental health hotline 1323 as a service for all ages.\n\nIf you would like your place of study or work to change how things are done, try saying when it is hard and how you would like help. Thailand's disability law says that persons with disabilities can ask public or private bodies to provide or make arrangements so that they can use their rights. What can be done depends on the situation and the other side, so talk it through step by step.",
+       "srcs": [
+        {
+         "org": "National Health Security Office (NHSO)",
+         "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+         "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+         "kind": "fact",
+         "upd": "2026"
+        }
+       ]
+      },
+      {
+       "h": "Some things need a paper from a doctor",
+       "body": "Some things need a paper from a doctor. If you take sick leave for several working days, Thailand's labour protection law says the employer may ask for a medical certificate, and if you cannot show one, you explain to the employer.\n\nA disability ID card is something you can apply for if you want, and it usually needs a disability certificate issued by a doctor. Medical costs depend on your coverage. You can ask at a health service unit or the NHSO hotline 1330.\n\nBefore starting any step, ask the office in charge first.",
+       "srcs": [
+        {
+         "org": "National Health Security Office (NHSO)",
+         "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+         "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+         "kind": "fact",
+         "upd": "2026"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "The name of an illness is not a tool for putting yourself above anyone",
+       "body": "The name of an illness is not a tool for putting yourself above anyone or for looking down on other people.\nSome people feel comforted when they find a name for what they are living through. That matters.\nIt is also natural to want the people around us to understand us or to be kind to us.\n\nWhen you want people to be kind to you, you can ask for it directly, in your own words.\nIt is understood better if you say two things together: what you have difficulty with and what you would like the other person to do.\n\nFor example:\n“I have no energy today, so it helps me when people speak slowly.”\n“If I am told many things at once, I get lost; it helps me when things are explained to me one at a time.”\n“I find it hard to remember what I am told in words; I would rather have the important things in writing, on paper or by email.”\n“Places with a lot of people are hard for me; I would like to talk in a quiet place.”\n“I need a little time to answer; it helps me when people wait a moment.”\n“Right now I have many emotions at once; it helps me when people listen to me first. Advice can come later.”\n“I am not feeling well today; it helps me when I am allowed to rest a little.”\n“Sudden changes of plan throw me off; it helps me when I am told in advance.”\n“When people speak to me loudly I get scared; it helps me when they speak calmly.”\n\nIf it is hard to say it well, you can write it on a piece of paper and hand it over. You can also show the “My worries” screen with the “Show it large” button; it appears in this app when you choose a worry and answer the questions.\nIf you want to say the name a doctor has already given you, you can. Then too, it helps the other person to know at the same time what you have difficulty with and what you would like them to do.\nSometimes the other person cannot do what you ask because of their own situation. Then the two of you can look for another way together.\n\nAt work you can ask in the same words: “I find it hard to follow several instructions at once; I would rather have them in writing.”\n\nPlease do not use the list of names in this app to doubt the people around you.",
+       "srcs": []
+      },
+      {
+       "h": "About this app",
+       "body": "This is not a diagnosis. This list does not mean you have been diagnosed. This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace seeing a health professional.\n\nYour answers are not sent anywhere or saved on this device. They are gone when you close the app.\n\nAn independent app. SOYOGI is a nonprofit volunteer group based in Japan. It has no connection with the Thai government, Thailand's public health ministry or any health agency, and no agency has recommended or supported this app. The names of agencies in this app only show where the information comes from.\n\nSOYOGI wrote this content in its own words, drawing on public pages of Thai government agencies. It does not copy text from those pages. Sources are shown on each screen, with the date the page shows, when it shows one. Checked on 3 December 2026. Numbers and hours may change. Hours are those given by each service.\n\nIt is you, not the app, who decides whether to ask for help.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "If stress, worry, sadness or loss weighs on you, you can call the mental health hotline 1323 of the Department of Mental Health. The Department says the service is free and open 24 hours. If what weighs on you starts to affect eating, sleeping, study or work, you can also ask at a hospital or health service unit near you.",
+      "src": {
+       "org": "Department of Mental Health",
+       "title": "1323 สายด่วนสุขภาพจิต",
+       "url": "https://dmh.go.th/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "If something in daily life has been hard for a long time, you can tell a doctor at a hospital or health service unit near you, or first call the mental health hotline 1323. A diagnosis is made by a doctor. Thailand's notice on the kinds of disability and their criteria includes both learning disability and autism.",
+       "src": {
+        "org": "National Health Security Office (NHSO)",
+        "title": "คู่มือสิทธิหลักประกันสุขภาพแห่งชาติ (บัตรทอง 30 บาท)",
+        "url": "https://media.nhso.go.th/assets/portals/1/files/UC_69_final.pdf",
+        "kind": "fact",
+        "upd": "2026"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "A name (a diagnosis) is given by a doctor, after hearing your story and looking at what you are going through. Thailand's mental health law describes a mental disorder as a disturbance of the mind that shows in behaviour, emotions, thinking, memory, intelligence or perception.",
+      "text": "",
+      "src": null
+     },
+     "fewNote": "Only a few names could be confirmed on public health pages.",
+     "noNames": "We could not confirm names for this group on public health pages, so no list of names is shown here. You can still find places to get help in this app."
+    }
+   }
+  },
+  "pl": {
+   "id": "pl",
+   "name": {
+    "ja": "ポーランド",
+    "en": "Poland",
+    "fr": "Pologne",
+    "de": "Polen",
+    "dech": "Polen",
+    "es": "Polonia",
+    "esmx": "Polonia",
+    "escl": "Polonia",
+    "esar": "Polonia",
+    "esuy": "Polonia",
+    "esco": "Polonia",
+    "nl": "Polen",
+    "ko": "폴란드",
+    "zh": "波蘭",
+    "zhhk": "波蘭",
+    "it": "Polonia",
+    "sv": "Polen",
+    "pt": "Polônia",
+    "ptpt": "Polónia",
+    "ar": "بولندا",
+    "hi": "पोलैंड",
+    "th": "โปแลนด์",
+    "pl": "Polska",
+    "fil": "Poland"
+   },
+   "langs": [
+    "pl",
+    "en"
+   ],
+   "main": "pl",
+   "fallback": "pl",
+   "srcLang": "pl",
+   "freeHosts": [],
+   "adaptHosts": [
+    "pacjent.gov.pl"
+   ],
+   "srcNote": {
+    "pacjent.gov.pl": "CC BY 3.0 PL: https://creativecommons.org/licenses/by/3.0/pl/"
+   },
+   "factRef": true,
+   "ver": "2026-12-03",
+   "order": [
+    "mood",
+    "anxiety",
+    "repeat",
+    "after",
+    "sleep",
+    "eating",
+    "habit",
+    "attention",
+    "social",
+    "reading",
+    "wave"
+   ],
+   "links": {
+    "junbi": ""
+   },
+   "windows": [
+    {
+     "id": "pl112",
+     "band": "now",
+     "tel": "112",
+     "tel2": "999",
+     "url": "https://www.gov.pl/web/numer-alarmowy-112/numeralarmowy112",
+     "linkOk": false,
+     "pl": {
+      "name": "Numer alarmowy 112",
+      "desc": "Gdy zagrożone jest życie lub zdrowie, zadzwoń pod 112 (pogotowie ratunkowe: 999). Połączenie jest bezpłatne i można je wykonać także z telefonu bez karty SIM.",
+      "hours": "W nagłych wypadkach.",
+      "src": {
+       "org": "Numer alarmowy 112 (gov.pl)",
+       "title": "Numer alarmowy 112",
+       "url": "https://www.gov.pl/web/numer-alarmowy-112/numeralarmowy112",
+       "kind": "fact",
+       "upd": "2022-02-22"
+      }
+     },
+     "en": {
+      "name": "Emergency number 112",
+      "desc": "Call 112 when life or health is in danger (ambulance: 999). The call is free of charge and can also be made from a phone without a SIM card.",
+      "hours": "For emergencies.",
+      "src": {
+       "org": "Numer alarmowy 112 (gov.pl)",
+       "title": "Numer alarmowy 112",
+       "url": "https://www.gov.pl/web/numer-alarmowy-112/numeralarmowy112",
+       "kind": "fact",
+       "upd": "2022-02-22"
+      }
+     },
+     "src": {
+      "org": "Numer alarmowy 112 (gov.pl)",
+      "title": "Numer alarmowy 112",
+      "url": "https://www.gov.pl/web/numer-alarmowy-112/numeralarmowy112",
+      "kind": "fact",
+      "upd": "2022-02-22"
+     }
+    },
+    {
+     "id": "plcentrum",
+     "band": "now",
+     "tel": "800 70 2222",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+     "linkOk": false,
+     "pl": {
+      "name": "Centrum Wsparcia dla Osób Dorosłych w Kryzysie Psychicznym",
+      "desc": "Telefon, czat i wideorozmowa dla osób dorosłych w kryzysie psychicznym. Według Ministerstwa Zdrowia: całodobowo i bezpłatnie. Prowadzi Fundacja Itaka.",
+      "hours": "Całą dobę, 7 dni w tygodniu.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+       "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+       "kind": "fact",
+       "upd": "2024-12-05"
+      }
+     },
+     "en": {
+      "name": "Centrum Wsparcia dla Osób Dorosłych w Kryzysie Psychicznym",
+      "desc": "A phone, chat and video service for adults in a mental health crisis. According to the Ministry of Health, it is free and open 24 hours a day. Run by Fundacja Itaka.",
+      "hours": "24 hours a day, 7 days a week.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+       "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+       "kind": "fact",
+       "upd": "2024-12-05"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Zdrowia (gov.pl)",
+      "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+      "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+      "kind": "fact",
+      "upd": "2024-12-05"
+     }
+    },
+    {
+     "id": "pl116123",
+     "band": "now",
+     "tel": "116 123",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/cyfryzacja/infolinia-116-123--pierwsza-pomoc-psychologiczna-w-zasiegu-telefonu-i-internetu2",
+     "linkOk": false,
+     "pl": {
+      "name": "116 123: infolinia dla osób dorosłych",
+      "desc": "Poradnia telefoniczna i czat dla osób dorosłych (18 lat i więcej). Według Ministerstwa Cyfryzacji: anonimowo, bezpłatnie i o każdej porze. Dyżurują konsultanci Niebieskiej Linii Instytutu Psychologii Zdrowia Polskiego Towarzystwa Psychologicznego.",
+      "hours": "O każdej porze.",
+      "src": {
+       "org": "Ministerstwo Cyfryzacji (gov.pl)",
+       "title": "Infolinia 116 123 - pierwsza pomoc psychologiczna w zasięgu telefonu i internetu",
+       "url": "https://www.gov.pl/web/cyfryzacja/infolinia-116-123--pierwsza-pomoc-psychologiczna-w-zasiegu-telefonu-i-internetu2",
+       "kind": "fact",
+       "upd": "2025-07-29"
+      }
+     },
+     "en": {
+      "name": "116 123: helpline for adults",
+      "desc": "A phone advice line and online chat for adults (18 and over). According to the Ministry of Digital Affairs, it is anonymous, free and open at any time. The consultants on duty are from Niebieska Linia of the Instytut Psychologii Zdrowia of the Polish Psychological Association.",
+      "hours": "At any time.",
+      "src": {
+       "org": "Ministerstwo Cyfryzacji (gov.pl)",
+       "title": "Infolinia 116 123 - pierwsza pomoc psychologiczna w zasięgu telefonu i internetu",
+       "url": "https://www.gov.pl/web/cyfryzacja/infolinia-116-123--pierwsza-pomoc-psychologiczna-w-zasiegu-telefonu-i-internetu2",
+       "kind": "fact",
+       "upd": "2025-07-29"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Cyfryzacji (gov.pl)",
+      "title": "Infolinia 116 123 - pierwsza pomoc psychologiczna w zasięgu telefonu i internetu",
+      "url": "https://www.gov.pl/web/cyfryzacja/infolinia-116-123--pierwsza-pomoc-psychologiczna-w-zasiegu-telefonu-i-internetu2",
+      "kind": "fact",
+      "upd": "2025-07-29"
+     }
+    },
+    {
+     "id": "plniebieska",
+     "band": "now",
+     "tel": "800 12 00 02",
+     "tel2": "",
+     "url": "https://kcpu.gov.pl/wp-content/uploads/2026/01/Ulotka-Pogotowia-Niebieska-Linia.pdf",
+     "linkOk": false,
+     "pl": {
+      "name": "„Niebieska Linia”: przemoc domowa",
+      "desc": "Ogólnopolskie Pogotowie dla Osób Doznających Przemocy Domowej „Niebieska Linia” (na zlecenie Krajowego Centrum Przeciwdziałania Uzależnieniom). Bezpłatny numer czynny całą dobę, dla osób doznających przemocy domowej.",
+      "hours": "Całą dobę.",
+      "src": {
+       "org": "Krajowe Centrum Przeciwdziałania Uzależnieniom",
+       "title": "Zmień swoje życie! Pomożemy Ci w tym jeśli doznajesz przemocy lub jesteś jej świadkiem",
+       "url": "https://kcpu.gov.pl/wp-content/uploads/2026/01/Ulotka-Pogotowia-Niebieska-Linia.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "“Niebieska Linia”: domestic violence",
+      "desc": "Ogólnopolskie Pogotowie dla Osób Doznających Przemocy Domowej “Niebieska Linia” (on behalf of the National Centre for the Prevention of Addictions, KCPU). A free number, open 24 hours a day, for people who experience domestic violence.",
+      "hours": "24 hours a day.",
+      "src": {
+       "org": "National Centre for the Prevention of Addictions (KCPU)",
+       "title": "Zmień swoje życie! Pomożemy Ci w tym jeśli doznajesz przemocy lub jesteś jej świadkiem",
+       "url": "https://kcpu.gov.pl/wp-content/uploads/2026/01/Ulotka-Pogotowia-Niebieska-Linia.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Krajowe Centrum Przeciwdziałania Uzależnieniom",
+      "title": "Zmień swoje życie! Pomożemy Ci w tym jeśli doznajesz przemocy lub jesteś jej świadkiem",
+      "url": "https://kcpu.gov.pl/wp-content/uploads/2026/01/Ulotka-Pogotowia-Niebieska-Linia.pdf",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "pltip",
+     "band": "now",
+     "tel": "800 190 590",
+     "tel2": "",
+     "url": "https://www.nfz.gov.pl/kontakt/telefoniczna-informacja-pacjenta/",
+     "linkOk": false,
+     "pl": {
+      "name": "Telefoniczna Informacja Pacjenta (TIP)",
+      "desc": "Infolinia NFZ: informacje o nocnej i świątecznej opiece lekarskiej, najbliższym SOR i dyżurującej aptece. Numer jest bezpłatny i całodobowy. Można rozmawiać także po angielsku, ukraińsku i rosyjsku.",
+      "hours": "Całą dobę, 7 dni w tygodniu.",
+      "src": {
+       "org": "Narodowy Fundusz Zdrowia",
+       "title": "Telefoniczna Informacja Pacjenta",
+       "url": "https://www.nfz.gov.pl/kontakt/telefoniczna-informacja-pacjenta/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Telefoniczna Informacja Pacjenta (TIP)",
+      "desc": "The NFZ helpline: information about night and holiday medical care, the nearest emergency department and the pharmacy on duty. The number is free and open 24 hours a day. You can also talk in English, Ukrainian or Russian.",
+      "hours": "24 hours a day, 7 days a week.",
+      "src": {
+       "org": "National Health Fund (NFZ)",
+       "title": "Telefoniczna Informacja Pacjenta",
+       "url": "https://www.nfz.gov.pl/kontakt/telefoniczna-informacja-pacjenta/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Narodowy Fundusz Zdrowia",
+      "title": "Telefoniczna Informacja Pacjenta",
+      "url": "https://www.nfz.gov.pl/kontakt/telefoniczna-informacja-pacjenta/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "plkcpu",
+     "band": "day",
+     "tel": "800 199 990",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+     "linkOk": false,
+     "pl": {
+      "name": "Ogólnopolski Telefon Zaufania Uzależnienia",
+      "desc": "Prowadzi Krajowe Centrum Przeciwdziałania Uzależnieniom. Dla osób z problemami związanymi z uzależnieniem i ich bliskich. Codziennie 16.00-21.00, anonimowo.",
+      "hours": "Codziennie 16.00-21.00.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+       "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+       "kind": "fact",
+       "upd": "2024-12-05"
+      }
+     },
+     "en": {
+      "name": "Ogólnopolski Telefon Zaufania Uzależnienia",
+      "desc": "Run by the National Centre for the Prevention of Addictions (KCPU), for people with addiction problems and their relatives. Every day 16.00 to 21.00. You do not need to give your name.",
+      "hours": "Every day, 16.00 to 21.00.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+       "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+       "kind": "fact",
+       "upd": "2024-12-05"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Zdrowia (gov.pl)",
+      "title": "Gdzie uzyskać pomoc psychologiczną i psychiatryczną?",
+      "url": "https://www.gov.pl/web/zdrowie/gdzie-uzyskac-pomoc-psychologiczna-i-psychiatryczna",
+      "kind": "fact",
+      "upd": "2024-12-05"
+     }
+    },
+    {
+     "id": "pluzalporadnia",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+     "linkOk": false,
+     "pl": {
+      "name": "Poradnia leczenia uzależnień (NFZ)",
+      "desc": "Poradnia leczenia uzależnień w ramach NFZ. Skierowanie nie jest potrzebne. Dotyczy to także osób współuzależnionych, na przykład mieszkających i prowadzących wspólne gospodarstwo domowe z osobą uzależnioną.",
+      "hours": "Zależy od miejsca.",
+      "src": {
+       "org": "Sejm RP (ELI, Dziennik Ustaw)",
+       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+       "kind": "fact",
+       "upd": "2025-10-27"
+      }
+     },
+     "en": {
+      "name": "Poradnia leczenia uzależnień (addiction clinic, NFZ)",
+      "desc": "Poradnia leczenia uzależnień (addiction clinic) under the NFZ. No referral needed. This also applies to people affected by co-dependency, for example those who live and share a household with someone with an addiction.",
+      "hours": "It depends on each place.",
+      "src": {
+       "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+       "kind": "fact",
+       "upd": "2025-10-27"
+      }
+     },
+     "src": {
+      "org": "Sejm RP (ELI, Dziennik Ustaw)",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+      "kind": "fact",
+      "upd": "2025-10-27"
+     }
+    },
+    {
+     "id": "plpoz",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/zdrowie/podstawowa-opieka-zdrowotna",
+     "linkOk": false,
+     "pl": {
+      "name": "Lekarz rodzinny (POZ)",
+      "desc": "Lekarz rodzinny (lekarz podstawowej opieki zdrowotnej, POZ) przyjmuje w twojej przychodni w tygodniu od 8.00 do 18.00. Gdy nagle zachorujesz albo twój stan zdrowia nagle się pogorszy, w tygodniu od 18.00 do 8.00 oraz w soboty, niedziele i święta działa nocna i świąteczna opieka zdrowotna, bezpłatnie i bez skierowania.",
+      "hours": "W dni powszednie 8.00-18.00.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Podstawowa opieka zdrowotna",
+       "url": "https://www.gov.pl/web/zdrowie/podstawowa-opieka-zdrowotna",
+       "kind": "fact",
+       "upd": "2023-08-22"
+      }
+     },
+     "en": {
+      "name": "Family doctor (lekarz POZ)",
+      "desc": "A family doctor (primary care doctor, POZ) sees people at your clinic on weekdays from 8.00 to 18.00. If you suddenly fall ill or your health suddenly gets worse, nocna i świąteczna opieka zdrowotna (night and holiday care) is available on weekdays from 18.00 to 8.00 and on Saturdays, Sundays and public holidays, free of charge and without a referral.",
+      "hours": "Weekdays 8.00 to 18.00.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Podstawowa opieka zdrowotna",
+       "url": "https://www.gov.pl/web/zdrowie/podstawowa-opieka-zdrowotna",
+       "kind": "fact",
+       "upd": "2023-08-22"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Zdrowia (gov.pl)",
+      "title": "Podstawowa opieka zdrowotna",
+      "url": "https://www.gov.pl/web/zdrowie/podstawowa-opieka-zdrowotna",
+      "kind": "fact",
+      "upd": "2023-08-22"
+     }
+    },
+    {
+     "id": "plczp",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+     "linkOk": false,
+     "pl": {
+      "name": "Centrum zdrowia psychicznego",
+      "desc": "Centrum zdrowia psychicznego dla osób dorosłych, jeśli działa w twojej okolicy. Bez skierowania i bez wcześniejszego umawiania wizyty, bezpłatnie.",
+      "hours": "Zależy od miejsca.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Centra Zdrowia Psychicznego",
+       "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Centrum zdrowia psychicznego (community mental health centre)",
+      "desc": "A centrum zdrowia psychicznego (community mental health centre) for adults, where one exists near you. No referral or appointment needed; free of charge.",
+      "hours": "It depends on each place.",
+      "src": {
+       "org": "Ministerstwo Zdrowia (gov.pl)",
+       "title": "Centra Zdrowia Psychicznego",
+       "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Zdrowia (gov.pl)",
+      "title": "Centra Zdrowia Psychicznego",
+      "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "plpsychporadnia",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+     "linkOk": false,
+     "pl": {
+      "name": "Poradnia zdrowia psychicznego",
+      "desc": "Do psychiatry i do psychologa w ramach NFZ nie potrzebujesz skierowania.",
+      "hours": "Zależy od miejsca.",
+      "src": {
+       "org": "Sejm RP (ELI, Dziennik Ustaw)",
+       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+       "kind": "fact",
+       "upd": "2025-10-27"
+      }
+     },
+     "en": {
+      "name": "Poradnia zdrowia psychicznego (outpatient mental health clinic)",
+      "desc": "Under the NFZ you do not need a referral to see a psychiatrist or a psychologist.",
+      "hours": "It depends on each place.",
+      "src": {
+       "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+       "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+       "kind": "fact",
+       "upd": "2025-10-27"
+      }
+     },
+     "src": {
+      "org": "Sejm RP (ELI, Dziennik Ustaw)",
+      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+      "kind": "fact",
+      "upd": "2025-10-27"
+     }
+    },
+    {
+     "id": "plzus",
+     "band": "day",
+     "tel": "22 560 16 00",
+     "tel2": "",
+     "url": "https://www.zus.pl/o-zus/kontakt/centrum-kontaktu-klient%C3%B3w-ckk-",
+     "linkOk": false,
+     "pl": {
+      "name": "Centrum Kontaktu Klientów ZUS",
+      "desc": "Informacje o zasiłkach oraz pomoc techniczna dotycząca elektronicznych zwolnień lekarskich (e-ZLA). Koszt połączenia według umowy z operatorem telekomunikacyjnym.",
+      "hours": "Od poniedziałku do piątku 7.00-18.00.",
+      "src": {
+       "org": "Zakład Ubezpieczeń Społecznych (ZUS)",
+       "title": "Centrum Kontaktu Klientów (CKK)",
+       "url": "https://www.zus.pl/o-zus/kontakt/centrum-kontaktu-klient%C3%B3w-ckk-",
+       "kind": "fact",
+       "upd": "2026-08-28"
+      }
+     },
+     "en": {
+      "name": "ZUS Centrum Kontaktu Klientów",
+      "desc": "Information about benefits, and technical help with electronic sick leave certificates (e-ZLA), from ZUS (Social Insurance Institution). The cost of the call depends on your agreement with your telecom operator.",
+      "hours": "Monday to Friday, 7.00 to 18.00.",
+      "src": {
+       "org": "Social Insurance Institution (ZUS)",
+       "title": "Centrum Kontaktu Klientów (CKK)",
+       "url": "https://www.zus.pl/o-zus/kontakt/centrum-kontaktu-klient%C3%B3w-ckk-",
+       "kind": "fact",
+       "upd": "2026-08-28"
+      }
+     },
+     "src": {
+      "org": "Zakład Ubezpieczeń Społecznych (ZUS)",
+      "title": "Centrum Kontaktu Klientów (CKK)",
+      "url": "https://www.zus.pl/o-zus/kontakt/centrum-kontaktu-klient%C3%B3w-ckk-",
+      "kind": "fact",
+      "upd": "2026-08-28"
+     }
+    },
+    {
+     "id": "pldisab",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+     "linkOk": false,
+     "pl": {
+      "name": "Powiatowy zespół do spraw orzekania o niepełnosprawności",
+      "desc": "Zespół w twoim powiecie, który wydaje orzeczenia o stopniu niepełnosprawności (dla osób, które mają więcej niż 16 lat). Usługa jest bezpłatna.",
+      "hours": "Zależy od miejsca.",
+      "src": {
+       "org": "Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl)",
+       "title": "Uzyskaj orzeczenie o stopniu niepełnosprawności",
+       "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+       "kind": "fact",
+       "upd": "2026-07-16"
+      }
+     },
+     "en": {
+      "name": "Powiatowy zespół do spraw orzekania o niepełnosprawności",
+      "desc": "The county team that issues decisions on the degree of disability (for people over 16). Free of charge.",
+      "hours": "It depends on each place.",
+      "src": {
+       "org": "Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl)",
+       "title": "Uzyskaj orzeczenie o stopniu niepełnosprawności",
+       "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+       "kind": "fact",
+       "upd": "2026-07-16"
+      }
+     },
+     "src": {
+      "org": "Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl)",
+      "title": "Uzyskaj orzeczenie o stopniu niepełnosprawności",
+      "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+      "kind": "fact",
+      "upd": "2026-07-16"
+     }
+    }
+   ],
+   "pl": {
+    "groups": {
+     "mood": {
+      "label": "Obniżony nastrój, brak energii",
+      "lead": "Gdy nastrój długo pozostaje niski i trudno znaleźć siłę na cokolwiek.",
+      "scenes": [
+       "Przez cały dzień, od rana do wieczora, mam obniżony nastrój.",
+       "To, co kiedyś sprawiało mi radość, teraz jej nie sprawia.",
+       "Brakuje mi sił i trudno mi się skupić, więc praca i obowiązki domowe zostają niezrobione.",
+       "Obwiniam się o wszystko i zawsze zakładam, że będzie jak najgorzej.",
+       "W nocy nie mogę zasnąć albo śpię zbyt długo. Nie mam apetytu, a ciało wydaje mi się ciężkie.",
+       "Czasem mam ochotę zniknąć albo przestać tu być."
+      ],
+      "asks": [
+       "Pomaga mi, gdy ktoś wyjaśnia, co trzeba zrobić, jedną rzecz naraz.",
+       "Potrzebuję czasu do namysłu, więc wolę, gdy nikt nie ponagla mnie do odpowiedzi ani do decyzji.",
+       "Pomaga mi, gdy najważniejsze rzeczy dostaję na piśmie.",
+       "Zanim usłyszę „Głowa do góry!” albo „Weź się w garść!”, pomaga mi, gdy ktoś najpierw mnie wysłucha.",
+       "Pomaga mi, gdy odpoczynku nie bierze się za lenistwo.",
+       "Pomaga mi, gdy razem sprawdzamy, czy nie wpływa na to jakaś choroba ciała albo lek, który przyjmuję."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depresja",
+        "why": "Gdy przez dłuższy czas utrzymują się smutek, brak radości i czarne myśli o sobie i świecie, a do tego kłopoty ze snem lub apetytem, bywa to opisywane jako „depresja”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Kiedy smutek jest chorobą",
+         "url": "https://pacjent.gov.pl/jak-zyc-z-choroba/kiedy-smutek-jest-choroba",
+         "kind": "summary",
+         "upd": "2024-10-08"
+        }
+       },
+       {
+        "name": "Choroba afektywna dwubiegunowa",
+        "why": "Gdy okresy przygnębienia przeplatają się z okresami bardzo podwyższonego nastroju i dużej energii, bywa to opisywane jako „choroba afektywna dwubiegunowa”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Silny niepokój lub napięcie",
+      "lead": "Zmartwienia, które nie odpuszczają, szybkie bicie serca i niepokój, trudności przy innych ludziach albo przy wychodzeniu z domu i podobne kłopoty.",
+      "scenes": [
+       "Gdy muszę mówić przy innych albo gdy ktoś na mnie patrzy, czuję taki lęk, że w głowie robi mi się pustka.",
+       "Nagle serce zaczyna mi bardzo szybko bić i brakuje mi powietrza. Boję się, że to wróci, i przez to trudno mi wyjść z domu.",
+       "Bez wyraźnego powodu martwię się jedną sprawą po drugiej, towarzyszy mi duży niepokój i brakuje mi sił.",
+       "Trudno mi w miejscach, z których nie da się łatwo wyjść, takich jak komunikacja miejska, centra handlowe czy tłum, a także wtedy, gdy wychodzę z domu bez towarzystwa. Dlatego ich unikam.",
+       "Ponieważ unikam tego, czego się boję, odwiedzam coraz mniej miejsc i widuję coraz mniej ludzi. Moje życie się zawęziło.",
+       "Zmartwienia nie wychodzą mi z głowy, a w nocy trudno mi zasnąć."
+      ],
+      "asks": [
+       "Gdy mówię, pomaga mi, jeśli mam czas i nikt mnie nie ponagla.",
+       "Pomaga mi, gdy z góry wyjaśnia się plan i przebieg całej wizyty.",
+       "Wolę, gdy nikt nie pyta mnie nagle o zdanie przy innych osobach. Pomaga mi też możliwość odpowiedzi na piśmie.",
+       "Gdy źle się czuję, pomaga mi możliwość wyjścia na chwilę i odpoczynku.",
+       "Wolę rozmawiać w spokojnym miejscu, przy niewielu osobach.",
+       "Zanim ktoś powie, że za bardzo się martwię, pomaga mi, gdy najpierw wysłucha, co jest dla mnie trudne."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Zaburzenia lękowe uogólnione (GAD)",
+        "why": "Gdy niepokój utrzymuje się niemal bez przerwy i towarzyszą mu napięcie w ciele oraz problemy ze snem, taki obraz bywa opisywany jako „zaburzenia lękowe uogólnione (GAD)”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Lęk napadowy",
+        "why": "Nagłe napady paniki, które pojawiają się bez wyraźnego powodu, bywają nazywane „lękiem napadowym”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Fobia społeczna",
+        "why": "Silny lęk przed byciem wśród ludzi, odzywaniem się przy innych albo mówieniem publicznie bywa opisywany jako „fobia społeczna”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Trudno przestać sprawdzać lub powtarzać",
+      "lead": "Gdy raz po raz sprawdzasz drzwi albo gaz, myjesz ręce lub powtarzasz inne czynności i trudno przestać, nawet gdy chcesz.",
+      "scenes": [
+       "Gdy wychodzę z domu, muszę raz po raz sprawdzać, czy drzwi i kurek z gazem na pewno są zamknięte. Bez tego nie mogę wyjść ze spokojem.",
+       "Coraz częściej myję ręce albo całe ciało i choć chcę przestać, nie potrafię.",
+       "Ta sama obawa wraca do mojej głowy raz po raz i nie mogę przestać o niej myśleć, chociaż tego chcę.",
+       "Gdy rzeczy nie są uporządkowane albo nie zostały zrobione w ustalonej przeze mnie kolejności, ogarnia mnie niepokój i porządkuję je od nowa albo zaczynam wszystko od początku.",
+       "Sprawdzanie zajmuje mi tyle czasu, że wychodzę z domu później, niż było w planie, albo spóźniam się na wizyty i do pracy.",
+       "Wydaję dźwięki albo wykonuję ruchy wbrew sobie i trudno mi to powstrzymać, nawet gdy próbuję."
+      ],
+      "asks": [
+       "Wolę nie słyszeć, że przesadzam. Pomaga mi, gdy ktoś najpierw mnie wysłucha.",
+       "Sprawdzanie zajmuje mi czas, więc pomaga mi, gdy jest na to zapas czasu.",
+       "Gdy zmieniają się plany albo kolejne kroki, pomaga mi, jeśli ktoś mówi mi o tym wcześniej.",
+       "Wolę, gdy nikt przy innych nie wytyka mi ani nie wyśmiewa tego, że coś sprawdzam albo myję ręce.",
+       "Pomaga mi, gdy wyjaśnienia i wskazówki dostaję po kolei i na piśmie.",
+       "Zanim zdecydujemy, co dalej, pomaga mi, gdy ktoś wysłucha moich obaw i gdy decydujemy razem, w spokoju."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Zaburzenia obsesyjno-kompulsywne (OCD)",
+        "why": "Natrętne myśli i potrzeba powtarzania czynności, żeby zmniejszyć napięcie, bywają opisywane jako „zaburzenia obsesyjno-kompulsywne (OCD)”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Spektrum autyzmu",
+        "why": "Gdy powtarzające się wzorce zachowania i trudność ze zmianami utrudniają codzienne sprawy, bywa to opisywane w kontekście „spektrum autyzmu”.",
+        "src": {
+         "org": "Uniwersytet Warszawski (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze spektrum autyzmu",
+         "url": "https://historia.uw.edu.pl/wp-content/uploads/2023/07/ASD_19.05.2023-z-ISBN.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "Trudne przeżycie wciąż na mnie działa",
+      "lead": "Wspomnienia, które wracają, kłopoty ze snem albo napięcie, które nie mija po trudnym przeżyciu.",
+      "scenes": [
+       "Każdy drobiazg może nagle przywołać tamtą scenę i uczucia z tamtej bardzo trudnej chwili.",
+       "Wciąż mam podobne koszmary, a wiele nocy nie mogę spać głęboko.",
+       "Stale czuję napięcie i nawet drobny hałas albo coś niespodziewanego sprawia, że podskakuję.",
+       "Gdy tylko mogę, unikam miejsc, ludzi i tematów, które mi o tym przypominają, i moje codzienne życie coraz bardziej się zawęża.",
+       "To tak, jakby coś się we mnie wyłączyło, i nie potrafię czuć wobec rodziny i przyjaciół tego, co dawniej.",
+       "Coraz bardziej się obwiniam albo trudniej mi ufać ludziom wokół."
+      ],
+      "asks": [
+       "Wolę, gdy nie pyta się o każdy szczegół tego, co się stało. Chcę opowiedzieć o tym we własnym tempie i tylko tyle, ile potrafię.",
+       "Pewne dźwięki, miejsca i tematy przywołują wszystko na nowo. Pomaga mi, gdy ktoś rozumie, że wolę ich unikać.",
+       "Pomaga mi, gdy nikt nie odzywa się do mnie nagle zza pleców i nie hałasuje obok mnie.",
+       "Gdy mówienie jest zbyt trudne, chcę móc przekazać coś na piśmie.",
+       "Zdarzają się dni, gdy nie śpię albo zmęczenie nie mija. Wolę, gdy nie bierze się tego za lenistwo.",
+       "Wolę, gdy nikt nie ponagla mnie słowami „Zapomnij o tym” czy „Przestań o tym myśleć”. Pomaga mi miejsce, w którym mogę spokojnie porozmawiać."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Zespół stresu pourazowego (PTSD)",
+        "why": "Gdy po bardzo trudnym wydarzeniu wracają natrętne wspomnienia, koszmary senne lub silne reakcje na rzeczy, które o nim przypominają, bywa to opisywane jako „zespół stresu pourazowego (PTSD)”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Zaburzenia adaptacyjne",
+        "why": "Gdy po ciężkim wydarzeniu, takim jak strata, choroba czy utrata pracy, pojawia się poczucie, że trudno sobie poradzić, a do tego lęk i zniechęcenie, bywa to opisywane jako „zaburzenia adaptacyjne”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plniebieska",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Kłopoty ze snem",
+      "lead": "Trudności z zasypianiem, nocne budzenie się, trudności ze wstawaniem rano lub silna senność w ciągu dnia.",
+      "scenes": [
+       "Nawet gdy położę się do łóżka, bardzo długo nie mogę zasnąć.",
+       "Budzę się w nocy raz po raz i nie przesypiam do rana.",
+       "Gdy trzeba wstać, nie daję rady i raz po raz spóźniam się do pracy lub na zajęcia.",
+       "W ciągu dnia ogarnia mnie bardzo silna senność i prawie zasypiam na spotkaniu albo za kierownicą.",
+       "Bliscy mówią mi, że bardzo głośno chrapię i że podczas snu mój oddech jakby się zatrzymuje.",
+       "Późnym popołudniem i w nocy czuję w nogach nieprzyjemne doznanie, które nie pozwala mi odpocząć ani spać."
+      ],
+      "asks": [
+       "Pomaga mi, gdy ktoś poświęca czas na pytania o mój sen: jak długo zasypiam, czy budzę się w nocy, jak trudno mi wstać i jak bardzo chce mi się spać w ciągu dnia.",
+       "Pomaga mi, gdy razem przeglądamy leki, które biorę, oraz moje nawyki związane z kawą, alkoholem i papierosami, żeby sprawdzić, co może mieć wpływ.",
+       "Pomaga mi, gdy nie zakłada się, że to kwestia nastawienia, i gdy sprawdza się też moje zdrowie fizyczne i nastrój.",
+       "Pomaga mi, gdy mogę przekazać notatkę z godzinami, o których kładę się spać i wstaję, i gdy ktoś spokojnie ją przegląda.",
+       "Jeśli mam wziąć lek, pomaga mi, gdy ktoś prostymi słowami wyjaśnia, jak działa i na co trzeba uważać.",
+       "Poranki są dla mnie bardzo trudne, więc wolę wizytę po południu."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obturacyjny bezdech senny",
+        "why": "Gdy podczas snu oddech raz po raz zatrzymuje się lub staje się płytki, sen jest niespokojny, a mimo snu brakuje wypoczynku, bywa to opisywane jako „obturacyjny bezdech senny”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Bezdech senny: kiedy chrapanie staje się chorobą",
+         "url": "https://pacjent.gov.pl/aktualnosc/bezdech-senny-kiedy-chrapanie-staje-sie-choroba",
+         "kind": "summary",
+         "upd": "2025-11-25"
+        }
+       },
+       {
+        "name": "Depresja",
+        "why": "Regularne niedosypianie wiąże się z depresją. Gdy kłopotom ze snem towarzyszy obniżony nastrój, który nie mija, bywa to opisywane jako „depresja”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Jak dbać o dobry sen",
+         "url": "https://pacjent.gov.pl/aktualnosc/jak-dbac-o-dobry-sen",
+         "kind": "summary",
+         "upd": "2024-05-27"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Kłopoty z jedzeniem",
+      "lead": "Gdy jedzenie staje się trudne: prawie nic nie możesz zjeść, nie możesz przestać albo jedzenie cię przeraża.",
+      "scenes": [
+       "Nie mam ochoty jeść i przez wiele dni jedzenie prawie nie przechodzi mi przez gardło.",
+       "Gdy zaczynam jeść, nie mogę przestać, a czasem jem tyle, że robi mi się niedobrze.",
+       "Mimo woli ciągle myślę o jedzeniu i trudno mi skupić się na czymkolwiek innym.",
+       "Mogę jeść bardzo niewiele rzeczy i unikam wielu potraw, bo smak, zapach albo konsystencja są dla mnie bardzo nieprzyjemne.",
+       "Odkąd jedzenie utknęło mi w gardle albo pojawiły się wymioty, boję się jeść.",
+       "W nocy zdarza mi się jeść w półśnie, a rano czasem niczego nie pamiętam."
+      ],
+      "asks": [
+       "Wolę, gdy nie komentuje się mojego ciała ani wyglądu.",
+       "Pomaga mi, gdy nikt nie zmusza mnie do jedzenia ani mnie do tego nie ponagla.",
+       "Gdy jemy w grupie, pomaga mi, jeśli mogę wybrać inne miejsce albo inny czas.",
+       "Pomaga mi, gdy ktoś z góry pyta, co mogę jeść i jakie zapachy lub konsystencje są dla mnie trudne.",
+       "Pomaga mi, gdy ktoś z góry wyjaśnia, jak przebiegnie wizyta i jakie badania będą wykonywane.",
+       "Wolę móc przekazać na piśmie to, co trudno mi powiedzieć na głos."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Zaburzenia odżywiania",
+        "why": "Gdy trudności dotyczą nie tylko stosunku do jedzenia, ale też postrzegania siebie i własnego ciała, bywa to opisywane jako „zaburzenia odżywiania”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Kiedy jedzenie staje się źródłem stresu",
+         "url": "https://pacjent.gov.pl/aktualnosc/kiedy-jedzenie-staje-sie-zrodlem-stresu",
+         "kind": "summary",
+         "upd": "2026-02-20"
+        }
+       },
+       {
+        "name": "Anoreksja",
+        "why": "Gdy jedzenie jest mocno i świadomie ograniczane, waga ma pozostać niska nawet przy niedowadze, a własne ciało jest postrzegane w zniekształcony sposób, bywa to opisywane jako „anoreksja”.",
+        "src": {
+         "org": "Narodowy Fundusz Zdrowia (Diety NFZ)",
+         "title": "Zaburzenia odżywiania: co warto wiedzieć?",
+         "url": "https://diety.nfz.gov.pl/porady/zdrowe-nawyki/zaburzenia-odzywiania-co-warto-wiedziec",
+         "kind": "fact",
+         "upd": "2026-02-06"
+        }
+       },
+       {
+        "name": "Bulimia",
+        "why": "Gdy epizody objadania się wracają raz po raz, a po nich pojawiają się poczucie winy i lęk przed przytyciem, bywa to opisywane jako „bulimia”.",
+        "src": {
+         "org": "Narodowy Fundusz Zdrowia (Diety NFZ)",
+         "title": "Zaburzenia odżywiania: co warto wiedzieć?",
+         "url": "https://diety.nfz.gov.pl/porady/zdrowe-nawyki/zaburzenia-odzywiania-co-warto-wiedziec",
+         "kind": "fact",
+         "upd": "2026-02-06"
+        }
+       },
+       {
+        "name": "Ortoreksja",
+        "why": "Gdy potrzeba kontrolowania jedzenia i usuwania produktów uznanych za szkodliwe staje się bardzo silna, bywa to opisywane jako „ortoreksja”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Kiedy jedzenie staje się źródłem stresu",
+         "url": "https://pacjent.gov.pl/aktualnosc/kiedy-jedzenie-staje-sie-zrodlem-stresu",
+         "kind": "summary",
+         "upd": "2026-02-20"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Trudno mi zrezygnować z alkoholu, gier na pieniądze albo gier cyfrowych",
+      "lead": "Gdy chcesz przestać albo robić to rzadziej, ale nie udaje się.",
+      "scenes": [
+       "Postanawiam przestać albo robić to rzadziej, ale potem widzę, że wszystko zostaje po staremu.",
+       "Nie udaje mi się utrzymać limitów czasu, ilości ani pieniędzy, które sobie wyznaczam na dany dzień.",
+       "Ukrywam przed bliskimi, że piję alkohol, że gram na pieniądze albo w gry, albo zasłaniam się wymówkami.",
+       "Siedzę po nocach przy grach, rano trudno mi wstać i coraz częściej spóźniam się do pracy lub do szkoły albo w ogóle nie przychodzę.",
+       "Gdy tracę pieniądze w zakładach sportowych, w grach online albo na automatach, chcę je odzyskać i znów gram.",
+       "Wiem, że mojemu ciału to szkodzi, ale nie udaje mi się pić mniej."
+      ],
+      "asks": [
+       "Pomaga mi, gdy najpierw ktoś mnie wysłucha, bez obwiniania i bez wyciągania pochopnych wniosków.",
+       "Pomaga mi, gdy ktoś razem ze mną krok po kroku przygląda się temu, jak wygląda mój dzień z tym problemem i jakie trudności mi on przynosi.",
+       "Byłoby dobrze, gdyby sprawdzono też mój sen i moje zdrowie fizyczne.",
+       "Pomaga mi, gdy ktoś konkretnie mówi, gdzie mogę dostać wsparcie i do jakich miejsc mogę się zgłosić.",
+       "Dobrze by było wiedzieć, czy ktoś z rodziny lub bliska osoba może przyjść ze mną na wizytę.",
+       "Wolę, gdy najpierw mówi mi się, komu zostanie przekazane to, co powiem, i w jakim zakresie."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Zespół uzależnienia od alkoholu",
+        "why": "Gdy pojawia się silna chęć picia, a picie staje się ważniejsze niż sprawy, które wcześniej były ważne, bywa to opisywane jako „zespół uzależnienia od alkoholu”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Dlaczego alkohol jest szkodliwy",
+         "url": "https://pacjent.gov.pl/aktualnosc/dlaczego-alkohol-jest-szkodliwy",
+         "kind": "summary",
+         "upd": "2026-09-04"
+        }
+       },
+       {
+        "name": "Zaburzenia uprawiania hazardu",
+        "why": "Gdy granie na pieniądze wraca raz po raz i zaczyna przeważać nad sprawami rodzinnymi, zawodowymi i finansowymi, bywa to opisywane jako „zaburzenie uprawiania hazardu”.",
+        "src": {
+         "org": "Krajowe Centrum Przeciwdziałania Uzależnieniom",
+         "title": "Zaburzenia behawioralne i zaburzenia nawyków",
+         "url": "https://kcpu.gov.pl/wp-content/uploads/2023/02/Zaburzenia-behawioralne_sklad_do_sprawozdania.pdf",
+         "kind": "fact",
+         "upd": "2022"
+        }
+       },
+       {
+        "name": "Zaburzenie związane z grami",
+        "why": "Gdy granie w gry cyfrowe, online lub offline, wraca raz po raz, trudno nad nim zapanować i pojawiają się szkody w różnych sprawach życia, bywa to opisywane jako „zaburzenie związane z grami”.",
+        "src": {
+         "org": "Krajowe Centrum Przeciwdziałania Uzależnieniom",
+         "title": "Zaburzenia behawioralne i zaburzenia nawyków",
+         "url": "https://kcpu.gov.pl/wp-content/uploads/2023/02/Zaburzenia-behawioralne_sklad_do_sprawozdania.pdf",
+         "kind": "fact",
+         "upd": "2022"
+        }
+       }
+      ],
+      "windows": [
+       "plkcpu",
+       "pluzalporadnia",
+       "plpoz",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trudności z uwagą albo z organizacją",
+      "lead": "Trudno się skupić, robić coś krok po kroku albo pamiętać o różnych sprawach.",
+      "scenes": [
+       "Nawet gdy ktoś do mnie mówi, moje myśli odpływają gdzie indziej, a ja tego nie zauważam.",
+       "Nie umiem po kolei zrobić pracy ani obowiązków domowych i nie wyrabiam się z terminami.",
+       "Często zapominam, o co mnie poproszono i co miało być zrobione, albo gubię rzeczy.",
+       "Gdy długo pracuję nad jednym zadaniem, zaczynam robić coraz więcej drobnych błędów z nieuwagi.",
+       "Trudno mi długo usiedzieć w miejscu i czuję niepokój, który nie pozwala mi się zatrzymać.",
+       "Ludzie wokół mówią mi, że często o czymś zapominam albo że się spóźniam."
+      ],
+      "asks": [
+       "Pomaga mi, gdy polecenia dostaję pojedynczo, jedno po drugim.",
+       "Wolę dostawać ważne rzeczy na piśmie.",
+       "Pomaga mi, gdy ktoś z odpowiednim wyprzedzeniem przypomina mi o terminach i spotkaniach.",
+       "Pomaga mi, gdy ktoś nie prosi mnie o wiele rzeczy naraz, tylko dzieli je na małe części.",
+       "Wolę rozmawiać w spokojnym miejscu, gdzie nic mnie nie rozprasza.",
+       "Pomaga mi, gdy ktoś zauważa to, co udało mi się zrobić, zamiast wypominać mi to, co się nie udało."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depresja",
+        "why": "Trudności z koncentracją mogą towarzyszyć obniżonemu nastrojowi, utracie zainteresowań i spadkowi energii. Taki obraz bywa opisywany jako „depresja”.",
+        "src": {
+         "org": "WSSE w Warszawie (gov.pl)",
+         "title": "Zdrowie psychiczne",
+         "url": "https://www.gov.pl/web/wsse-warszawa/zdrowie-psychiczne",
+         "kind": "fact",
+         "upd": "2022-06-10"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "social": {
+      "label": "Trudności z ludźmi, stałymi schematami i bodźcami zmysłowymi",
+      "lead": "Trudno rozmawiać albo być z ludźmi, bardzo potrzebujesz robić coś po swojemu albo trudno znieść dźwięki, światło czy zapachy.",
+      "scenes": [
+       "W rozmowie trudno mi wyczuć, co czuje druga osoba albo jaka jest atmosfera, i często mam wrażenie, że się nie rozumiemy.",
+       "Gdy muszę mówić przy innych ludziach albo wszystkie oczy zwracają się na mnie, czuję duże napięcie i w końcu tego unikam.",
+       "Z bliskimi mogę rozmawiać, ale przy innych głos grzęźnie mi w gardle.",
+       "Gdy zmienia się mój zwykły sposób robienia rzeczy, kolejność kroków albo miejsce, w którym trzymam swoje rzeczy, czuję bardzo silny niepokój.",
+       "Hałasy, światło i zapachy są dla mnie zbyt intensywne, a miejsca, w których jest dużo ludzi, są dla mnie bardzo trudne.",
+       "Trudno mi słyszeć, co mówią inni, albo mam obniżony nastrój, i spotkania z ludźmi lub rozmowy z nimi stały się bardzo trudne."
+      ],
+      "asks": [
+       "Pomaga mi, gdy ktoś mówi do mnie powoli i wyraźnie.",
+       "Pomaga mi, gdy ważne rzeczy mam zapisane.",
+       "Wolę rozmawiać w spokojnym miejscu.",
+       "Pomaga mi, gdy ktoś z wyprzedzeniem mówi mi, że plany lub sposób działania się zmieniają.",
+       "Wolę, gdy się mnie nie ponagla i mam czas na odpowiedź.",
+       "Wolę móc odpowiedzieć na piśmie albo krótką notatką zamiast mówić."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depresja",
+        "why": "Gdy pojawia się chęć odcięcia się od ludzi, a do tego smutek i utrata przyjemności, bywa to opisywane jako „depresja”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Kiedy smutek jest chorobą",
+         "url": "https://pacjent.gov.pl/jak-zyc-z-choroba/kiedy-smutek-jest-choroba",
+         "kind": "summary",
+         "upd": "2024-10-08"
+        }
+       },
+       {
+        "name": "Fobia społeczna",
+        "why": "Silny lęk w sytuacjach z innymi ludźmi, przy zabieraniu głosu lub wystąpieniach publicznych bywa opisywany jako „fobia społeczna”.",
+        "src": {
+         "org": "Uniwersytet Warmińsko-Mazurski w Olsztynie (Ośrodek „Empatia”)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Spektrum autyzmu",
+        "why": "Gdy budowanie relacji z innymi ludźmi sprawia duże trudności, bywa to opisywane w kontekście „spektrum autyzmu”.",
+        "src": {
+         "org": "Uniwersytet Warszawski (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze spektrum autyzmu",
+         "url": "https://historia.uw.edu.pl/wp-content/uploads/2023/07/ASD_19.05.2023-z-ISBN.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Trudności z czytaniem, pisaniem lub liczeniem",
+      "lead": "Gdy czytanie, pisanie albo liczenie wciąż sprawia trudność, mimo starań.",
+      "scenes": [
+       "Czytanie tekstu zajmuje mi więcej czasu niż innym i często muszę czytać go jeszcze raz.",
+       "Nawet gdy czytam, treść nie zostaje mi w głowie i trudno mi zrozumieć, co jest w dokumentach lub listach.",
+       "Mam trudności z ortografią: robię dużo błędów albo przy pisaniu giną mi litery lub słowa.",
+       "Moje pismo wychodzi nierówne, a pisanie zajmuje mi dużo czasu i wysiłku.",
+       "Zacinam się przy prostych rachunkach i przy zadaniach opisanych w tekście.",
+       "Mówić i słuchać potrafię bez trudu, ale w czytaniu, pisaniu i liczeniu nie robię takich postępów, jakich oczekuję, nawet gdy poświęcam na to dużo czasu."
+      ],
+      "asks": [
+       "Pomaga mi, gdy teksty dostaję dużą czcionką, z większym odstępem między wierszami, albo w wersji łatwej do czytania.",
+       "Wolę, gdy ważne rzeczy ktoś mi przeczyta na głos albo wyjaśni osobiście.",
+       "Pomaga mi, gdy mogę pisać na komputerze lub telefonie albo notować zdjęciami i nagraniami głosu zamiast pisać ręcznie.",
+       "Pomaga mi, gdy mogę używać kalkulatora do rachunków.",
+       "Pomaga mi, gdy mam więcej czasu na czytanie, pisanie i liczenie.",
+       "Wolę dostawać rzeczy po jednej, a nie wszystkie naraz."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Dysleksja",
+        "why": "Gdy czytanie idzie wolno, wymaga dużo wysiłku, a pisanie też sprawia trudność, bywa to opisywane jako „dysleksja”.",
+        "src": {
+         "org": "Uniwersytet Warszawski (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze specyficznymi trudnościami w uczeniu się",
+         "url": "https://cewis.uw.edu.pl/wp-content/uploads/2023/05/DYS_19.05.2023-z-ISBN-2.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "pldisab"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "Duże wahania nastroju",
+      "lead": "Gdy nastrój mocno skacze w górę i w dół i trudno nadążyć za własnymi emocjami.",
+      "scenes": [
+       "Okresy zbyt dużej energii przeplatają się z okresami, w których nastrój jest tak niski, że ledwo się ruszam.",
+       "Zdarzają się okresy, w których śpię bardzo mało, a mimo to mam dużo energii i nie mogę przestać się ruszać.",
+       "Wpadam na jeden pomysł po drugim i wszystko zostaje niedokończone.",
+       "W okresach wielkiej euforii wydaję tyle pieniędzy, że potem mam z tego kłopoty.",
+       "Irytuję się byle drobiazgiem i trudno mi powstrzymać emocje.",
+       "To, co robię, gdy nastrój jest bardzo podwyższony, odbija się na moich relacjach lub na pracy."
+      ],
+      "asks": [
+       "Pomaga mi, gdy ktoś pyta też o okresy, w których czuję niezwykle dużo energii.",
+       "Pomaga mi, gdy ktoś poświęca czas, żeby razem ze mną przejść przez moje wzloty i upadki nastroju.",
+       "Pomaga mi, gdy przed ważnymi decyzjami o pieniądzach lub pracy ktoś zachęca mnie do zatrzymania się i namysłu.",
+       "Wolę, gdy bierze się pod uwagę także przyczyny fizyczne, w tym sen, leki i alkohol.",
+       "Jeśli ktoś zauważa, że coś się we mnie zmieniło, wolę, gdy mówi mi o tym bez obwiniania.",
+       "Pomaga mi, gdy ktoś mnie wysłuchuje, zarówno gdy nastrój jest wysoki, jak i gdy jest niski."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Choroba afektywna dwubiegunowa",
+        "why": "Gdy nastrój gwałtownie waha się między dwoma przeciwieństwami, od bardzo podwyższonego do przygnębienia, bywa to opisywane jako „choroba afektywna dwubiegunowa”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       },
+       {
+        "name": "Depresja",
+        "why": "Gdy okresy obniżonego nastroju wracają raz po raz, bywa to opisywane jako „depresja”.",
+        "src": {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "pldisab"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Znajomość nazwy może sprawić, że zwykłe wahania zaczną wyglądać jak objawy",
+       "body": "Gdy znasz nazwę choroby lub zaburzenia rozwojowego, chwilowe zmęczenie albo zwykłe potknięcie mogą zacząć wyglądać jak objaw.\n\nEmocje potrafią zmieniać to, jak czują się ciało i nastrój, i to nie jest wyobraźnia: tak naprawdę się dzieje. Ale podobne odczucia mogą dawać też mała ilość snu, stres, korzystanie z telefonu albo to, co dzieje się wokół ciebie.\n\nJeśli po przeczytaniu nazwy myślisz „może to właśnie to”, nie zatrzymuj się na tym: pomyśl też o innych powodach. A jeśli to, co jest dla ciebie trudne, trwa nadal, możesz o tym mówić tak, jak jest, nawet bez nazwy.",
+       "srcs": []
+      },
+      {
+       "h": "Nastrój bywa raz lepszy, raz gorszy",
+       "body": "Na portalu pacjent.gov.pl czytamy: „Każdy z nas zmaga się czasami z obniżeniem nastroju.”\n\nGorsze dni nie muszą oznaczać choroby. Jeśli coś utrudnia ci codzienne życie, możesz porozmawiać o tym z lekarzem rodzinnym.",
+       "srcs": [
+        {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Zadbaj o swoje zdrowie psychiczne",
+         "url": "https://pacjent.gov.pl/zapobiegaj/zadbaj-o-swoje-zdrowie-psychiczne",
+         "kind": "quote",
+         "upd": "2024-10-04"
+        }
+       ]
+      },
+      {
+       "h": "Nie musisz znać nazwy, żeby zacząć rozmowę",
+       "body": "Do psychiatry i do psychologa w ramach NFZ nie potrzebujesz skierowania.\n\nOsoby dorosłe mogą też zgłosić się do centrum zdrowia psychicznego, jeśli działa w ich okolicy.\n\nW pracy możesz opisać, co jest dla ciebie trudne. Niektóre rozwiązania w pracy wymagają jednak orzeczenia.",
+       "srcs": [
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+         "kind": "fact",
+         "upd": "2025-09-26"
+        },
+        {
+         "org": "Portal pacjent.gov.pl",
+         "title": "Centra Zdrowia Psychicznego: zmiany",
+         "url": "https://pacjent.gov.pl/aktualnosc/centra-zdrowia-psychicznego-zmiany",
+         "kind": "summary",
+         "upd": "2026-07-14"
+        },
+        {
+         "org": "Ministerstwo Zdrowia (gov.pl)",
+         "title": "Centra Zdrowia Psychicznego",
+         "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks pracy",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/T/D20261245L.pdf",
+         "kind": "fact",
+         "upd": "2026-09-01"
+        },
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/884/text/T/D20260884L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        }
+       ]
+      },
+      {
+       "h": "Kiedy potrzebny jest dokument",
+       "body": "Zwolnienie lekarskie (e-ZLA) wystawia lekarz. Pracodawca nie dostaje numeru choroby.\n\nOrzeczenie o niepełnosprawności wydaje powiatowy zespół do spraw orzekania o niepełnosprawności.\n\nWarunki egzaminu w szkole można dostosować na podstawie dokumentów.",
+       "srcs": [
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/854/text/T/D20260854L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        },
+        {
+         "org": "Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl)",
+         "title": "Uzyskaj orzeczenie o stopniu niepełnosprawności",
+         "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+         "kind": "fact",
+         "upd": "2026-07-16"
+        },
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/884/text/T/D20260884L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        },
+        {
+         "org": "Sejm RP (ELI, Dziennik Ustaw)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o systemie oświaty",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/881/text/T/D20250881L.pdf",
+         "kind": "fact",
+         "upd": "2025-06-11"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "Nazwa choroby nie jest narzędziem, żeby stawiać się ponad kimś",
+       "body": "Nazwa choroby nie jest narzędziem, żeby stawiać się ponad kimkolwiek ani patrzeć na innych z góry.\nDla niektórych osób znalezienie nazwy dla tego, czego doświadczają, jest ulgą. To ważne.\nNaturalne jest też to, że chcemy, żeby ludzie wokół nas nas rozumieli i traktowali nas życzliwie.\n\nGdy chcesz, żeby ktoś traktował cię życzliwie, możesz poprosić o to wprost, bez wymieniania nazwy jakiejkolwiek choroby.\nŁatwiej to zrozumieć, gdy od razu powiesz dwie rzeczy: z czym masz trudność i co chcesz, żeby zrobiła druga osoba.\n\nNa przykład:\n„Dziś brakuje mi energii, więc pomaga mi, gdy ktoś mówi do mnie powoli.”\n„Gdy mówi się do mnie o wielu rzeczach naraz, gubię się; pomaga mi, gdy ktoś wyjaśnia mi je po kolei.”\n„Trudno mi zapamiętać to, co usłyszę; wolę dostać ważne rzeczy na piśmie, na papierze albo w e-mailu.”\n„Miejsca, w których jest dużo ludzi, są dla mnie trudne; wolę rozmawiać w spokojnym miejscu.”\n„Potrzebuję chwili na odpowiedź; pomaga mi, gdy ktoś chwilę poczeka.”\n„Teraz mam naraz bardzo wiele emocji; pomaga mi, gdy ktoś najpierw mnie wysłucha. Rady mogą przyjść później.”\n„Dziś nie czuję się dobrze; pomaga mi, gdy mogę chwilę odpocząć.”\n„Nagłe zmiany planów wytrącają mnie z równowagi; pomaga mi, gdy ktoś uprzedza o nich wcześniej.”\n„Gdy ktoś mówi do mnie głośno, boję się; pomaga mi, gdy ktoś mówi spokojnie.”\n\nJeśli trudno ci to dobrze powiedzieć, możesz to zapisać na kartce i przekazać. Możesz też pokazać ekran „Moje trudności” przyciskiem „Pokaż w dużym rozmiarze”; pojawia się on w tej aplikacji, gdy wybierzesz trudność i odpowiesz na pytania.\nJeśli chcesz podać nazwę choroby lub zaburzenia, o której już wiesz, możesz to zrobić. Wtedy też pomaga drugiej osobie, gdy od razu wie, z czym masz trudność i co chcesz, żeby zrobiła.\nCzasem druga osoba nie może zrobić tego, o co prosisz, z powodu własnej sytuacji. Wtedy można razem poszukać innego sposobu.\n\nW pracy możesz poprosić tymi samymi słowami: „Trudno mi śledzić kilka poleceń naraz; wolę dostać je na piśmie.”\n\nNie używaj listy nazw w tej aplikacji, żeby wątpić w ludzi wokół siebie.",
+       "srcs": []
+      },
+      {
+       "h": "O tej aplikacji",
+       "body": "To nie jest diagnoza. Ta lista nie oznacza, że masz diagnozę. Ta aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia, łagodzenia ani zapobiegania chorobom. Nie zastępuje rozmowy z lekarzem.\n\nTwoje odpowiedzi nie są nigdzie wysyłane ani zapisywane na tym urządzeniu. Znikają po zamknięciu aplikacji.\n\nNiezależna aplikacja. SOYOGI to grupa wolontariuszy działająca non-profit, z siedzibą w Japonii. Aplikacja nie jest związana z polskim rządem, Ministerstwem Zdrowia, NFZ ani z żadną inną polską instytucją publiczną, i żadna z nich jej nie poleca ani nie wspiera. Nazwy instytucji pokazują tylko, skąd pochodzą informacje.\n\nSOYOGI napisało te treści własnymi słowami na podstawie stron polskich instytucji publicznych. Część informacji pochodzi z portalu pacjent.gov.pl (licencja CC BY 3.0 PL: https://creativecommons.org/licenses/by/3.0/pl/) i została przez SOYOGI opracowana własnymi słowami. Krótki cytat w części „Nastrój bywa raz lepszy, raz gorszy” jest przytoczony bez zmian. Źródła i daty są podane przy każdym ekranie. Sprawdzono 3 grudnia 2026 r. Numery i godziny mogą się zmienić.\n\nW nagłej sytuacji zadzwoń pod 112.\n\nTo ty decydujesz, czy poprosić o pomoc, a nie aplikacja.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "Nie ma jednej miary, od kiedy warto szukać rozmowy. Jeśli coś utrudnia ci codzienne życie, to wystarczający powód, żeby z kimś o tym porozmawiać.",
+      "src": {
+       "org": "Portal pacjent.gov.pl",
+       "title": "Psycholog, psychoterapeuta czy psychiatra?",
+       "url": "https://pacjent.gov.pl/node/1997",
+       "kind": "fact",
+       "upd": "2024-04-08"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "Jeśli jakieś codzienne sprawy od dawna sprawiają ci trudność, możesz porozmawiać o tym z psychologiem w ramach NFZ. Możesz zgłosić się do niego także wtedy, gdy nie wiesz, do jakiego specjalisty się udać.",
+       "src": {
+        "org": "Portal pacjent.gov.pl",
+        "title": "Psycholog, psychoterapeuta czy psychiatra?",
+        "url": "https://pacjent.gov.pl/node/1997",
+        "kind": "fact",
+        "upd": "2024-04-08"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "Poniżej są nazwy, które strony polskich instytucji publicznych łączą z podobnymi trudnościami. Ta lista nie oznacza, że masz diagnozę. Nazwę może ustalić lekarz lub inna uprawniona osoba po rozmowie z tobą.",
+      "text": "",
+      "src": null
+     },
+     "fewNote": "Na stronach instytucji publicznych udało się potwierdzić tylko niewiele nazw.",
+     "noNames": "Na stronach instytucji publicznych nie udało się potwierdzić nazw dla tej grupy, dlatego nie ma tu listy nazw. Mimo to w tej aplikacji możesz znaleźć, gdzie poprosić o pomoc."
+    }
+   },
+   "en": {
+    "groups": {
+     "mood": {
+      "label": "Feeling down, no energy",
+      "lead": "For when your mood stays low for a long time and it is hard to find the energy to do anything.",
+      "scenes": [
+       "My mood is low from morning to night.",
+       "Things that used to bring me joy no longer do.",
+       "I have no energy and find it hard to concentrate, so work and chores at home do not get done.",
+       "I blame myself for everything and always expect the worst.",
+       "At night I cannot fall asleep, or else I sleep too long. I have no appetite and my body feels heavy.",
+       "I sometimes feel like disappearing or not being here anymore."
+      ],
+      "asks": [
+       "It helps me when someone explains what needs to be done, one thing at a time.",
+       "I need time to think, so I would rather not be pushed to answer or to decide.",
+       "It helps me when I get the important things in writing.",
+       "Before I hear “Cheer up!” or “Pull yourself together!”, it helps me when someone listens to me first.",
+       "It helps me when resting is not taken for laziness.",
+       "It helps me when we check together whether a physical illness or a medicine I take might be involved."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depression (depresja)",
+        "why": "When sadness, loss of joy and dark thoughts about yourself and the world last for a long time, together with trouble sleeping or eating, this is sometimes described as “depression”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Kiedy smutek jest chorobą",
+         "url": "https://pacjent.gov.pl/jak-zyc-z-choroba/kiedy-smutek-jest-choroba",
+         "kind": "summary",
+         "upd": "2024-10-08"
+        }
+       },
+       {
+        "name": "Bipolar disorder (choroba afektywna dwubiegunowa)",
+        "why": "When periods of low mood alternate with periods of very high mood and a lot of energy, this is sometimes described as “bipolar disorder”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Strong worry or tension",
+      "lead": "Worries that will not let up, a racing heart and unease, difficulties around other people or when leaving the house, and similar struggles.",
+      "scenes": [
+       "When I have to speak in front of other people or they are watching me, I feel so anxious that my mind goes blank.",
+       "My heart suddenly beats very fast and I cannot get enough air. I am afraid it will happen again, and because of that it is hard for me to leave the house.",
+       "For no clear reason, I worry about one thing after another, feel very uneasy, and lack energy.",
+       "It is hard for me in places that are hard to get out of, such as public transport, shopping centers or crowds, and also when I leave the house without company. So I avoid them.",
+       "Because I avoid what frightens me, I go to fewer and fewer places and see fewer and fewer people. My life has become smaller.",
+       "The worries will not leave my head, and at night it is hard for me to fall asleep."
+      ],
+      "asks": [
+       "When I speak, it helps me to have time and not be rushed.",
+       "It helps me when the plan and the course of the whole visit are explained in advance.",
+       "I would rather not be asked for my opinion suddenly in front of other people. It also helps me to be able to answer in writing.",
+       "When I feel unwell, it helps me to be able to step out for a moment and rest.",
+       "I prefer to talk in a quiet place with only a few people.",
+       "Before anyone says that I worry too much, it helps me when they first listen to what is hard for me."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized anxiety disorder (GAD)",
+        "why": "When worry stays almost constant and comes with body tension and sleep trouble, this picture is sometimes described as “generalized anxiety disorder (GAD)”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Panic disorder (lęk napadowy)",
+        "why": "Sudden panic attacks that come without a clear trigger are sometimes called “panic disorder”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Social anxiety disorder (fobia społeczna)",
+        "why": "Strong fear of being among people, of speaking up in front of others or of speaking in public is sometimes described as “social anxiety disorder”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Hard to stop checking or repeating things",
+      "lead": "When you check the door or the gas again and again, wash your hands or repeat other actions, and find it hard to stop even when you want to.",
+      "scenes": [
+       "When I leave the house I have to check again and again that the door and the gas valve are really closed. Without that I cannot leave with peace of mind.",
+       "I wash my hands or my whole body more and more often, and even though I want to stop, I cannot.",
+       "The same worry comes into my head again and again and I cannot stop thinking about it, even though I want to.",
+       "When things are not tidy, or not done in the order I have set, I am overcome by unease and I tidy them again or start over from the beginning.",
+       "Checking takes me so long that I leave home later than planned, or I am late for appointments and for work.",
+       "I make sounds or move my body against my will, and it is hard to stop even when I try."
+      ],
+      "asks": [
+       "I would rather not be told that I am exaggerating. It helps me when someone listens to me first.",
+       "Checking takes me time, so it helps me when there is extra time for it.",
+       "When plans or the next steps change, it helps me when someone tells me in advance.",
+       "I would rather not be pointed at or laughed at in front of others for checking something or washing my hands.",
+       "It helps me when explanations and instructions are given to me one at a time and in writing.",
+       "Before we decide what comes next, it helps me when someone listens to my worries and when we decide together, calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive-compulsive disorder (OCD)",
+        "why": "Intrusive thoughts and a need to repeat actions to ease tension are sometimes described as “obsessive-compulsive disorder (OCD)”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Autism spectrum (spektrum autyzmu)",
+        "why": "When repeated patterns of behavior and difficulty with change make everyday things hard, this is sometimes described in the context of the “autism spectrum”.",
+        "src": {
+         "org": "University of Warsaw (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze spektrum autyzmu",
+         "url": "https://historia.uw.edu.pl/wp-content/uploads/2023/07/ASD_19.05.2023-z-ISBN.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "A hard experience is still affecting me",
+      "lead": "Memories that keep coming back, sleeping badly, or tension that does not go away after a hard experience.",
+      "scenes": [
+       "Any small detail can suddenly bring back the scene and the feelings of that very hard moment.",
+       "I keep having similar nightmares, and on many nights I cannot sleep deeply.",
+       "I constantly feel tense, and even a small noise or something unexpected makes me jump.",
+       "Whenever I can, I avoid the places, people and topics that remind me of it, and my daily life keeps getting smaller.",
+       "It is as if something inside me had switched off, and I cannot feel the same toward my family and friends as I used to.",
+       "I blame myself more and more, or it is harder for me to trust the people around me."
+      ],
+      "asks": [
+       "I would rather not be asked for every detail of what happened. I want to tell it at my own pace and only as far as I can.",
+       "Certain sounds, places and topics bring everything back. It helps me when someone understands that I prefer to avoid them.",
+       "It helps me when no one speaks to me suddenly from behind or makes loud noises near me.",
+       "When talking is too hard, I would like to be able to hand over something written.",
+       "There are days when I do not sleep or when the tiredness does not go away. I would rather this is not taken for laziness.",
+       "I would rather not be rushed with phrases like “Forget about it” or “Stop thinking about it”. It helps me to have a place where I can talk calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Post-traumatic stress disorder (PTSD)",
+        "why": "When intrusive memories, nightmares or strong reactions to reminders keep returning after a very hard event, this is sometimes described as “post-traumatic stress disorder (PTSD)”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Adjustment disorder (zaburzenia adaptacyjne)",
+        "why": "When, after a heavy event such as a loss, illness or job loss, it feels hard to cope, with fear and lack of drive, this is sometimes described as “adjustment disorder”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "plniebieska",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Trouble with sleep",
+      "lead": "Trouble falling asleep, waking up in the night, trouble getting up in the morning, or strong sleepiness during the day.",
+      "scenes": [
+       "Even when I get into bed, it takes me a very long time to fall asleep.",
+       "I wake up in the night again and again and do not sleep through until morning.",
+       "When it is time to get up I cannot manage it, and I am late for work or class again and again.",
+       "During the day a very strong sleepiness comes over me, and I almost nod off in a meeting or while driving.",
+       "People close to me tell me that I snore very loudly and that my breathing seems to stop while I sleep.",
+       "In the late afternoon and at night I feel an unpleasant sensation in my legs that does not let me rest or sleep."
+      ],
+      "asks": [
+       "It helps me when someone takes the time to ask about my sleep: how long it takes me to fall asleep, whether I wake up at night, how hard it is for me to get up, and how sleepy I feel during the day.",
+       "It helps me when we go over together the medicines I take and my habits with coffee, alcohol and cigarettes, to see what may have an influence.",
+       "It helps me when no one assumes that it is a matter of attitude, and when my physical health and my mood are looked at as well.",
+       "It helps me when I can hand over a note with the times I go to bed and get up, and when someone looks at it calmly.",
+       "If I have to take a medicine, it helps me when someone explains in simple words how it works and what to be careful about.",
+       "Mornings are very hard for me, so I would prefer an appointment in the afternoon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obstructive sleep apnea (obturacyjny bezdech senny)",
+        "why": "When breathing stops or becomes shallow again and again during sleep, sleep is restless and you still do not feel rested, this is sometimes described as “obstructive sleep apnea”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Bezdech senny: kiedy chrapanie staje się chorobą",
+         "url": "https://pacjent.gov.pl/aktualnosc/bezdech-senny-kiedy-chrapanie-staje-sie-choroba",
+         "kind": "summary",
+         "upd": "2025-11-25"
+        }
+       },
+       {
+        "name": "Depression (depresja)",
+        "why": "Regularly not getting enough sleep is linked with depression. When sleep trouble comes with low mood that does not pass, this is sometimes described as “depression”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Jak dbać o dobry sen",
+         "url": "https://pacjent.gov.pl/aktualnosc/jak-dbac-o-dobry-sen",
+         "kind": "summary",
+         "upd": "2024-05-27"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Trouble with eating",
+      "lead": "When eating becomes hard: you can hardly eat anything, you cannot stop, or eating frightens you.",
+      "scenes": [
+       "I do not feel like eating, and for many days food hardly goes down my throat.",
+       "When I start eating I cannot stop, and sometimes I eat so much that I feel sick.",
+       "Against my will I keep thinking about food and find it hard to concentrate on anything else.",
+       "I can eat very few things and I avoid many foods, because the taste, smell or texture is very unpleasant to me.",
+       "Ever since food got stuck in my throat or I started vomiting, I am afraid to eat.",
+       "At night I sometimes eat half asleep, and in the morning I sometimes remember nothing."
+      ],
+      "asks": [
+       "I would rather not have comments made about my body or my appearance.",
+       "It helps me when no one forces me to eat or rushes me to do it.",
+       "When we eat in a group, it helps me when I can choose another place or another time.",
+       "It helps me when someone asks beforehand what I can eat and which smells or textures are hard for me.",
+       "It helps me when someone explains beforehand how the appointment will go and what tests will be done.",
+       "I would rather be able to hand over in writing what is hard for me to say out loud."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Eating disorders (zaburzenia odżywiania)",
+        "why": "When the difficulties concern not only the relationship with food but also how a person sees themselves and their own body, this is sometimes described as “eating disorders”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Kiedy jedzenie staje się źródłem stresu",
+         "url": "https://pacjent.gov.pl/aktualnosc/kiedy-jedzenie-staje-sie-zrodlem-stresu",
+         "kind": "summary",
+         "upd": "2026-02-20"
+        }
+       },
+       {
+        "name": "Anorexia (anoreksja)",
+        "why": "When eating is cut back strongly and on purpose, weight is meant to stay low even when underweight, and one's own body is seen in a distorted way, this is sometimes described as “anorexia”.",
+        "src": {
+         "org": "National Health Fund (Diety NFZ)",
+         "title": "Zaburzenia odżywiania: co warto wiedzieć?",
+         "url": "https://diety.nfz.gov.pl/porady/zdrowe-nawyki/zaburzenia-odzywiania-co-warto-wiedziec",
+         "kind": "fact",
+         "upd": "2026-02-06"
+        }
+       },
+       {
+        "name": "Bulimia",
+        "why": "When episodes of binge eating keep coming back, followed by guilt and fear of gaining weight, this is sometimes described as “bulimia”.",
+        "src": {
+         "org": "National Health Fund (Diety NFZ)",
+         "title": "Zaburzenia odżywiania: co warto wiedzieć?",
+         "url": "https://diety.nfz.gov.pl/porady/zdrowe-nawyki/zaburzenia-odzywiania-co-warto-wiedziec",
+         "kind": "fact",
+         "upd": "2026-02-06"
+        }
+       },
+       {
+        "name": "Orthorexia (ortoreksja)",
+        "why": "When the need to control food and cut out foods seen as harmful becomes very strong, this is sometimes described as “orthorexia”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Kiedy jedzenie staje się źródłem stresu",
+         "url": "https://pacjent.gov.pl/aktualnosc/kiedy-jedzenie-staje-sie-zrodlem-stresu",
+         "kind": "summary",
+         "upd": "2026-02-20"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Hard to give up alcohol, betting or video games",
+      "lead": "When you want to stop or cut down, but it does not work.",
+      "scenes": [
+       "I decide to stop or cut down, but then I see that everything stays the same as before.",
+       "I cannot keep to the limits on time, amount or money that I set for myself for the day.",
+       "I hide from people close to me that I drink alcohol, that I bet or that I play games, or I cover it up with excuses.",
+       "I stay up late into the night playing games, in the morning it is hard to get up, and more and more often I am late for work or school, or do not come at all.",
+       "When I lose money on sports bets, online games or slot machines, I want to get it back and I play again.",
+       "I know this is harming my body, but I cannot manage to drink less."
+      ],
+      "asks": [
+       "It helps me when someone listens to me first, without blaming me or jumping to conclusions.",
+       "It helps me when someone looks with me, step by step, at what my day looks like with this problem and what difficulties it brings me.",
+       "It would be good if my sleep and my physical health were checked as well.",
+       "It helps me when someone says in concrete terms where I can get support and which places I can go to.",
+       "It would be good to know whether someone from my family or a person close to me can come with me to the appointment.",
+       "I would rather be told first who will be told what I say, and how much of it."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Alcohol dependence (zespół uzależnienia od alkoholu)",
+        "why": "When there is a strong urge to drink and drinking becomes more important than things that used to matter, this is sometimes described as “alcohol dependence”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Dlaczego alkohol jest szkodliwy",
+         "url": "https://pacjent.gov.pl/aktualnosc/dlaczego-alkohol-jest-szkodliwy",
+         "kind": "summary",
+         "upd": "2026-09-04"
+        }
+       },
+       {
+        "name": "Gambling disorder (zaburzenia uprawiania hazardu)",
+        "why": "When gambling keeps coming back and starts to outweigh family, work and money matters, this is sometimes described as “gambling disorder”.",
+        "src": {
+         "org": "National Centre for the Prevention of Addictions (KCPU)",
+         "title": "Zaburzenia behawioralne i zaburzenia nawyków",
+         "url": "https://kcpu.gov.pl/wp-content/uploads/2023/02/Zaburzenia-behawioralne_sklad_do_sprawozdania.pdf",
+         "kind": "fact",
+         "upd": "2022"
+        }
+       },
+       {
+        "name": "Gaming disorder (zaburzenie związane z grami)",
+        "why": "When playing digital games, online or offline, keeps coming back, is hard to control and causes harm in different areas of life, this is sometimes described as “gaming disorder”.",
+        "src": {
+         "org": "National Centre for the Prevention of Addictions (KCPU)",
+         "title": "Zaburzenia behawioralne i zaburzenia nawyków",
+         "url": "https://kcpu.gov.pl/wp-content/uploads/2023/02/Zaburzenia-behawioralne_sklad_do_sprawozdania.pdf",
+         "kind": "fact",
+         "upd": "2022"
+        }
+       }
+      ],
+      "windows": [
+       "plkcpu",
+       "pluzalporadnia",
+       "plpoz",
+       "plpsychporadnia"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trouble with attention or getting organized",
+      "lead": "Trouble concentrating, making progress step by step, or remembering things.",
+      "scenes": [
+       "Even when someone is talking to me, my mind drifts somewhere else without my noticing.",
+       "I cannot get my work or my housework done in order, and I miss deadlines.",
+       "I often forget what I was asked to do or what was supposed to be done, or I lose things.",
+       "When I work on one task for a long time, I start making more and more small careless mistakes.",
+       "It is hard for me to sit still for long, and I feel a restlessness that will not let me stop.",
+       "People around me tell me that I often forget things or that I am late."
+      ],
+      "asks": [
+       "It helps me when I get instructions one at a time.",
+       "I would rather get important things in writing.",
+       "It helps me when someone reminds me of deadlines and appointments in good time.",
+       "It helps me when people do not ask me for many things at once, but split them into small parts.",
+       "I would rather talk in a quiet place, where nothing distracts me.",
+       "It helps me when someone notices what I have managed to do, instead of pointing out what did not work."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depression (depresja)",
+        "why": "Trouble concentrating can come with low mood, loss of interest and low energy. This picture is sometimes described as “depression”.",
+        "src": {
+         "org": "WSSE w Warszawie (gov.pl)",
+         "title": "Zdrowie psychiczne",
+         "url": "https://www.gov.pl/web/wsse-warszawa/zdrowie-psychiczne",
+         "kind": "fact",
+         "upd": "2022-06-10"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "social": {
+      "label": "Trouble with people, set routines and sensory issues",
+      "lead": "Trouble talking or being with people, a strong need to do things your own way, or sounds, light and smells that are hard to bear.",
+      "scenes": [
+       "In a conversation it is hard for me to sense what the other person feels or what the mood is, and I often have the impression that we do not understand each other.",
+       "When I have to speak in front of other people or all eyes turn to me, I feel a lot of tension and end up avoiding it.",
+       "I can talk with people close to me, but in front of others my voice gets stuck in my throat.",
+       "When my usual way of doing things, the order of the steps or the place where I keep my things changes, I feel a very strong unease.",
+       "Noises, light and smells are too intense for me, and places with a lot of people are very hard for me.",
+       "It is hard for me to hear what others say, or my mood is low, and meeting people or talking with them has become very hard."
+      ],
+      "asks": [
+       "It helps me when someone speaks to me slowly and clearly.",
+       "It helps me when the important things are written down for me.",
+       "I would rather talk in a quiet place.",
+       "It helps me when someone tells me in advance that plans or ways of doing things are changing.",
+       "I would rather not be rushed, and have time to answer.",
+       "I would rather be able to answer in writing or with a short note instead of speaking."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Depression (depresja)",
+        "why": "When there is a wish to pull away from people, together with sadness and loss of pleasure, this is sometimes described as “depression”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Kiedy smutek jest chorobą",
+         "url": "https://pacjent.gov.pl/jak-zyc-z-choroba/kiedy-smutek-jest-choroba",
+         "kind": "summary",
+         "upd": "2024-10-08"
+        }
+       },
+       {
+        "name": "Social anxiety disorder (fobia społeczna)",
+        "why": "Strong fear in situations with other people, when speaking up or presenting, is sometimes described as “social anxiety disorder”.",
+        "src": {
+         "org": "University of Warmia and Mazury in Olsztyn (Empatia centre)",
+         "title": "Strach się bać. Zaburzenia lękowe.",
+         "url": "https://empatia.uwm.edu.pl/lek-i-niepokoj/strach-sie-bac-zaburzenia-lekowe/",
+         "kind": "fact",
+         "upd": "2023-08-24"
+        }
+       },
+       {
+        "name": "Autism spectrum (spektrum autyzmu)",
+        "why": "When building relationships with other people is very hard, this is sometimes described in the context of the “autism spectrum”.",
+        "src": {
+         "org": "University of Warsaw (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze spektrum autyzmu",
+         "url": "https://historia.uw.edu.pl/wp-content/uploads/2023/07/ASD_19.05.2023-z-ISBN.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plpsychporadnia",
+       "plzus",
+       "pldisab"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Trouble with reading, writing, or calculating",
+      "lead": "For when reading, writing or working with numbers is still hard even when you try.",
+      "scenes": [
+       "Reading a text takes me longer than other people, and I often have to read it again.",
+       "Even when I read, the content does not stay in my head, and it is hard for me to understand what is in documents or letters.",
+       "I have trouble with spelling: I make many mistakes, or letters or words go missing when I write.",
+       "My handwriting comes out uneven, and writing takes me a lot of time and effort.",
+       "I get stuck on simple calculations and on problems that are set out in a text.",
+       "I can speak and listen without difficulty, but with reading, writing and calculating I do not make the progress I expect, even when I put in a lot of time."
+      ],
+      "asks": [
+       "It helps me when I get texts in large print with more space between the lines, or in an easy-to-read version.",
+       "I would rather have important things read aloud to me or explained to me in person.",
+       "It helps me when I can write on a computer or a phone, or take notes with photos and voice recordings instead of writing by hand.",
+       "It helps me when I can use a calculator for calculations.",
+       "It helps me when I have more time to read, write and calculate.",
+       "I would rather get things one at a time, not all at once."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Dyslexia (dysleksja)",
+        "why": "When reading is slow and takes a lot of effort, and writing is also hard, this is sometimes described as “dyslexia”.",
+        "src": {
+         "org": "University of Warsaw (Centrum Wsparcia Dydaktyki)",
+         "title": "Uczelnia dostępna dla studentów ze specyficznymi trudnościami w uczeniu się",
+         "url": "https://cewis.uw.edu.pl/wp-content/uploads/2023/05/DYS_19.05.2023-z-ISBN-2.pdf",
+         "kind": "fact",
+         "upd": "2023"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "pldisab"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "Big mood swings",
+      "lead": "For times when your mood goes up and down a lot and it is hard to keep up with your own emotions.",
+      "scenes": [
+       "Periods of too much energy alternate with periods when my mood is so low that I can hardly move.",
+       "There are periods when I sleep very little and still have a lot of energy and cannot stop moving.",
+       "One idea after another comes to me and everything is left unfinished.",
+       "In periods of great euphoria I spend so much money that I have trouble because of it afterwards.",
+       "I get irritated over the smallest thing, and it is hard for me to hold back my emotions.",
+       "What I do when my mood is very high affects my relationships or my work."
+      ],
+      "asks": [
+       "It helps me when someone also asks about the periods when I feel an unusual amount of energy.",
+       "It helps me when someone takes the time to go through my ups and downs in mood with me.",
+       "It helps me when, before important decisions about money or work, someone encourages me to stop and think.",
+       "I would rather have physical causes taken into account too, including sleep, medicines and alcohol.",
+       "If someone notices that something in me has changed, I would rather they tell me without blaming me.",
+       "It helps me when someone hears me out, both when my mood is high and when it is low."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Bipolar disorder (choroba afektywna dwubiegunowa)",
+        "why": "When mood swings sharply between two opposites, from very high to very low, this is sometimes described as “bipolar disorder”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       },
+       {
+        "name": "Depression (depresja)",
+        "why": "When periods of low mood keep coming back, this is sometimes described as “depression”.",
+        "src": {
+         "org": "pacjent.gov.pl portal",
+         "title": "Choroba afektywna dwubiegunowa",
+         "url": "https://pacjent.gov.pl/choroba-afektywna-dwubiegunowa-jak-ja-rozpoznac",
+         "kind": "summary",
+         "upd": "2024-10-04"
+        }
+       }
+      ],
+      "windows": [
+       "plpoz",
+       "plczp",
+       "plpsychporadnia",
+       "pldisab"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Knowing a name can make ordinary ups and downs look like symptoms",
+       "body": "When you know the name of an illness or of a developmental condition, a passing tiredness or an everyday slip can start to look like a symptom to you.\n\nFeelings can change how your body and your mood feel, and that is not imagination: it really happens. But sleeping little, stress, phone use or what is going on around you can also produce something similar.\n\nIf, when you read a name, you think “maybe it is this”, do not stop there: think of other reasons too. And if what is hard for you continues, you can talk about it as it is, even without a name for it.",
+       "srcs": []
+      },
+      {
+       "h": "Mood has better and worse days",
+       "body": "On the pacjent.gov.pl portal it says: “Each of us sometimes struggles with low mood.”\n\nHarder days do not have to mean an illness. If something makes your daily life hard, you can talk about it with a family doctor.",
+       "srcs": [
+        {
+         "org": "pacjent.gov.pl portal",
+         "title": "Zadbaj o swoje zdrowie psychiczne",
+         "url": "https://pacjent.gov.pl/zapobiegaj/zadbaj-o-swoje-zdrowie-psychiczne",
+         "kind": "quote",
+         "upd": "2024-10-04"
+        }
+       ]
+      },
+      {
+       "h": "You do not need to know a name to start talking",
+       "body": "Under the NFZ you do not need a referral to see a psychiatrist or a psychologist.\n\nAdults can also go to a centrum zdrowia psychicznego (community mental health centre) if there is one in their area.\n\nAt work you can describe what is hard for you. Some arrangements at work, however, require an orzeczenie (a decision on disability status).",
+       "srcs": [
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1461/text/T/D20251461L.pdf",
+         "kind": "fact",
+         "upd": "2025-09-26"
+        },
+        {
+         "org": "pacjent.gov.pl portal",
+         "title": "Centra Zdrowia Psychicznego: zmiany",
+         "url": "https://pacjent.gov.pl/aktualnosc/centra-zdrowia-psychicznego-zmiany",
+         "kind": "summary",
+         "upd": "2026-07-14"
+        },
+        {
+         "org": "Ministerstwo Zdrowia (gov.pl)",
+         "title": "Centra Zdrowia Psychicznego",
+         "url": "https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks pracy",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/T/D20261245L.pdf",
+         "kind": "fact",
+         "upd": "2026-09-01"
+        },
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/884/text/T/D20260884L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        }
+       ]
+      },
+      {
+       "h": "When a document is needed",
+       "body": "Sick leave (e-ZLA) is issued by a doctor. The employer does not receive the number of the illness.\n\nA decision on disability status (orzeczenie o niepełnosprawności) is issued by the county team that decides on disability status.\n\nExam arrangements at school can be adjusted on the basis of documents.",
+       "srcs": [
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/854/text/T/D20260854L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        },
+        {
+         "org": "Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl)",
+         "title": "Uzyskaj orzeczenie o stopniu niepełnosprawności",
+         "url": "https://www.gov.pl/web/gov/uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci",
+         "kind": "fact",
+         "upd": "2026-07-16"
+        },
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/884/text/T/D20260884L.pdf",
+         "kind": "fact",
+         "upd": "2026-06-19"
+        },
+        {
+         "org": "Sejm of the Republic of Poland (ELI, Journal of Laws)",
+         "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o systemie oświaty",
+         "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/881/text/T/D20250881L.pdf",
+         "kind": "fact",
+         "upd": "2025-06-11"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "The name of an illness is not a tool for putting yourself above anyone",
+       "body": "The name of an illness is not a tool for putting yourself above anyone or for looking down on other people.\nSome people feel relief when they find a name for what they are going through. That matters.\nIt is also natural to want the people around us to understand us and to be kind to us.\n\nWhen you want someone to be kind to you, you can ask for it directly, without naming any illness.\nIt is easier to understand when you say two things together: what you find hard and what you would like the other person to do.\n\nFor example:\n“I have no energy today, so it helps me when someone speaks to me slowly.”\n“When I am told many things at once, I get lost; it helps me when someone explains them to me one by one.”\n“It is hard for me to remember what I hear; I would rather get the important things in writing, on paper or by e-mail.”\n“Places with a lot of people are hard for me; I would rather talk in a quiet place.”\n“I need a moment to answer; it helps me when someone waits a little.”\n“Right now I have a great many emotions at once; it helps me when someone listens to me first. Advice can come later.”\n“I am not feeling well today; it helps me when I can rest for a while.”\n“Sudden changes of plan throw me off balance; it helps me when someone tells me about them in advance.”\n“When someone speaks to me loudly, I get scared; it helps me when someone speaks calmly.”\n\nIf it is hard to say it well, you can write it on a piece of paper and hand it over. You can also show the “My difficulties” screen with the “Show in large size” button; it appears in this app when you choose a difficulty and answer the questions.\nIf you want to say the name of an illness or condition that you already know about, you can. Then too, it helps the other person to know right away what you find hard and what you would like them to do.\nSometimes the other person cannot do what you ask because of their own situation. Then the two of you can look for another way together.\n\nAt work you can ask in the same words: “It is hard for me to follow several instructions at once; I would rather get them in writing.”\n\nPlease do not use the list of names in this app to doubt the people around you.",
+       "srcs": []
+      },
+      {
+       "h": "About this app",
+       "body": "This is not a diagnosis. This list does not mean you have a diagnosis. This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace talking with a doctor.\n\nYour answers are not sent anywhere or saved on this device. They are gone when you close the app.\n\nIndependent app. SOYOGI is a nonprofit volunteer group based in Japan. It has no connection to the Polish government, the Ministry of Health, the NFZ or any other Polish public institution, and none of them recommends or supports this app. The names of the institutions only show where the information comes from.\n\nSOYOGI wrote this content in its own words, drawing on pages of Polish public institutions. Some information comes from the portal pacjent.gov.pl (licence CC BY 3.0 PL: https://creativecommons.org/licenses/by/3.0/pl/) and was put into SOYOGI's own words. In this English version, the short quotation in “Mood has better and worse days” is translated from Polish. Sources and dates are shown on each screen. Checked on 3 December 2026. Numbers and hours may change.\n\nIn an emergency, call 112.\n\nIt is you, not the app, who decides whether to ask for help.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "There is no single measure for when it is worth looking for someone to talk to. If something makes your daily life hard, that is reason enough to talk with someone about it.",
+      "src": {
+       "org": "pacjent.gov.pl portal",
+       "title": "Psycholog, psychoterapeuta czy psychiatra?",
+       "url": "https://pacjent.gov.pl/node/1997",
+       "kind": "fact",
+       "upd": "2024-04-08"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "If some everyday things have been hard for you for a long time, you can talk about it with a psychologist under the NFZ. You can also go to a psychologist when you do not know which specialist to see.",
+       "src": {
+        "org": "pacjent.gov.pl portal",
+        "title": "Psycholog, psychoterapeuta czy psychiatra?",
+        "url": "https://pacjent.gov.pl/node/1997",
+        "kind": "fact",
+        "upd": "2024-04-08"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "Below are names that pages of Polish public institutions link with similar difficulties. This list does not mean you have a diagnosis. A name can be given by a doctor or another qualified person after talking with you.",
+      "text": "",
+      "src": null
+     },
+     "fewNote": "Only a few names could be confirmed on public health pages.",
+     "noNames": "We could not confirm names for this group on public health pages, so no list of names is shown here. You can still find places to get help in this app."
+    }
+   }
+  },
+  "ph": {
+   "id": "ph",
+   "name": {
+    "ja": "フィリピン",
+    "en": "Philippines",
+    "fr": "Philippines",
+    "de": "Philippinen",
+    "dech": "Philippinen",
+    "es": "Filipinas",
+    "esmx": "Filipinas",
+    "escl": "Filipinas",
+    "esar": "Filipinas",
+    "esuy": "Filipinas",
+    "esco": "Filipinas",
+    "nl": "Filipijnen",
+    "ko": "필리핀",
+    "zh": "菲律賓",
+    "zhhk": "菲律賓",
+    "it": "Filippine",
+    "sv": "Filippinerna",
+    "pt": "Filipinas",
+    "ptpt": "Filipinas",
+    "ar": "الفلبين",
+    "hi": "फ़िलीपींस",
+    "th": "ฟิลิปปินส์",
+    "pl": "Filipiny",
+    "fil": "Pilipinas"
+   },
+   "langs": [
+    "fil",
+    "en"
+   ],
+   "main": "fil",
+   "fallback": "fil",
+   "srcLang": "fil",
+   "freeHosts": [],
+   "adaptHosts": [],
+   "srcNote": {},
+   "factRef": true,
+   "ver": "2026-12-03",
+   "order": [
+    "mood",
+    "anxiety",
+    "repeat",
+    "after",
+    "sleep",
+    "eating",
+    "habit",
+    "attention",
+    "social",
+    "reading",
+    "wave"
+   ],
+   "links": {
+    "junbi": ""
+   },
+   "windows": [
+    {
+     "id": "ph911",
+     "band": "now",
+     "tel": "911",
+     "tel2": "",
+     "url": "https://ro2.doh.gov.ph/mental-health-program/",
+     "linkOk": false,
+     "fil": {
+      "name": "911: numero para sa emergency",
+      "desc": "Kapag emergency, tumawag sa 911, ayon sa isang pahina ng Department of Health (DOH) sa rehiyon.",
+      "hours": "Para sa emergency.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "en": {
+      "name": "911: emergency number",
+      "desc": "In an emergency, call 911, according to a regional Department of Health (DOH) page.",
+      "hours": "For emergencies.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "src": {
+      "org": "Department of Health (DOH) Region 2",
+      "title": "Mental Health Program",
+      "url": "https://ro2.doh.gov.ph/mental-health-program/",
+      "kind": "fact",
+      "upd": "2026-01-14"
+     }
+    },
+    {
+     "id": "phncmh",
+     "band": "now",
+     "tel": "1553",
+     "tel2": "0917-899-8727",
+     "url": "https://ro2.doh.gov.ph/mental-health-program/",
+     "linkOk": false,
+     "fil": {
+      "name": "NCMH Crisis Hotline: 1553",
+      "desc": "Crisis hotline ng National Center for Mental Health (NCMH), na nakalista sa isang pahina ng Department of Health (DOH) sa rehiyon. Para sa taong nasa krisis o nag-iisip na saktan ang sarili. Ang 1553 ay toll-free kapag tumawag mula sa landline.",
+      "hours": "Bukas 24/7.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "en": {
+      "name": "NCMH Crisis Hotline: 1553",
+      "desc": "The crisis hotline of the National Center for Mental Health (NCMH), listed on a regional Department of Health (DOH) page. For someone in crisis or thinking of self-harm. 1553 is toll-free from landlines.",
+      "hours": "Open 24/7.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "src": {
+      "org": "Department of Health (DOH) Region 2",
+      "title": "Mental Health Program",
+      "url": "https://ro2.doh.gov.ph/mental-health-program/",
+      "kind": "fact",
+      "upd": "2026-01-14"
+     }
+    },
+    {
+     "id": "phrhu",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://ro2.doh.gov.ph/mental-health-program/",
+     "linkOk": false,
+     "fil": {
+      "name": "Rural health unit o city health office",
+      "desc": "Sa rural health unit o city health office, puwede kang humingi ng mental health consultation at referral, ayon sa isang pahina ng Department of Health (DOH) sa rehiyon. Nag-iiba ang lugar at oras ayon sa tinitirhan mo.",
+      "hours": "",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "en": {
+      "name": "Rural health unit or city health office",
+      "desc": "At a rural health unit or city health office, you can ask for mental health consultation and referral, according to a regional Department of Health (DOH) page. The place and hours depend on where you live.",
+      "hours": "",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "src": {
+      "org": "Department of Health (DOH) Region 2",
+      "title": "Mental Health Program",
+      "url": "https://ro2.doh.gov.ph/mental-health-program/",
+      "kind": "fact",
+      "upd": "2026-01-14"
+     }
+    },
+    {
+     "id": "phphmh",
+     "band": "day",
+     "tel": "02-866-225-88",
+     "tel2": "",
+     "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+     "linkOk": false,
+     "fil": {
+      "name": "PhilHealth: (02) 866-225-88",
+      "desc": "Numero ng PhilHealth para sa mga miyembrong may tanong tungkol sa outpatient mental health package at iba pang benepisyo.",
+      "hours": "24/7, ayon sa PhilHealth.",
+      "src": {
+       "org": "Philippine Health Insurance Corporation (PhilHealth)",
+       "title": "NEW BENEFIT IN FOCUS: PHILHEALTH OUTPATIENT MENTAL HEALTH PACKAGE TO SUPPORT “INVISIBLE” PAINS OF FILIPINOS",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+       "kind": "fact",
+       "upd": "2025-03-05"
+      }
+     },
+     "en": {
+      "name": "PhilHealth: (02) 866-225-88",
+      "desc": "PhilHealth’s number for members with questions about its outpatient mental health package and other benefits.",
+      "hours": "24/7, as listed by PhilHealth.",
+      "src": {
+       "org": "Philippine Health Insurance Corporation (PhilHealth)",
+       "title": "NEW BENEFIT IN FOCUS: PHILHEALTH OUTPATIENT MENTAL HEALTH PACKAGE TO SUPPORT “INVISIBLE” PAINS OF FILIPINOS",
+       "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+       "kind": "fact",
+       "upd": "2025-03-05"
+      }
+     },
+     "src": {
+      "org": "Philippine Health Insurance Corporation (PhilHealth)",
+      "title": "NEW BENEFIT IN FOCUS: PHILHEALTH OUTPATIENT MENTAL HEALTH PACKAGE TO SUPPORT “INVISIBLE” PAINS OF FILIPINOS",
+      "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+      "kind": "fact",
+      "upd": "2025-03-05"
+     }
+    },
+    {
+     "id": "phyakap",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.philhealth.gov.ph/yakap/yakap-faqs-31-july-2025.pdf",
+     "linkOk": false,
+     "fil": {
+      "name": "PhilHealth YAKAP",
+      "desc": "Programa ng PhilHealth kung saan isang YAKAP Clinic ang nag-aalaga sa kalusugan ng miyembro. Ayon sa FAQ ng PhilHealth, ito ang pinalawak at pinahusay na Konsulta, at magpaparehistro ka sa YAKAP Clinic na pipiliin mo.",
+      "hours": "",
+      "src": {
+       "org": "Philippine Health Insurance Corporation (PhilHealth)",
+       "title": "FREQUENTLY ASKED QUESTIONS ON PHILHEALTH YAKAP",
+       "url": "https://www.philhealth.gov.ph/yakap/yakap-faqs-31-july-2025.pdf",
+       "kind": "fact",
+       "upd": "2025-07-31"
+      }
+     },
+     "en": {
+      "name": "PhilHealth YAKAP",
+      "desc": "A PhilHealth program in which a YAKAP Clinic looks after a member’s health. According to the PhilHealth FAQ, it is the expanded and improved Konsulta, and you register with a YAKAP Clinic you choose.",
+      "hours": "",
+      "src": {
+       "org": "Philippine Health Insurance Corporation (PhilHealth)",
+       "title": "FREQUENTLY ASKED QUESTIONS ON PHILHEALTH YAKAP",
+       "url": "https://www.philhealth.gov.ph/yakap/yakap-faqs-31-july-2025.pdf",
+       "kind": "fact",
+       "upd": "2025-07-31"
+      }
+     },
+     "src": {
+      "org": "Philippine Health Insurance Corporation (PhilHealth)",
+      "title": "FREQUENTLY ASKED QUESTIONS ON PHILHEALTH YAKAP",
+      "url": "https://www.philhealth.gov.ph/yakap/yakap-faqs-31-july-2025.pdf",
+      "kind": "fact",
+      "upd": "2025-07-31"
+     }
+    },
+    {
+     "id": "phpwd",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+     "linkOk": false,
+     "fil": {
+      "name": "Local government unit (PWD ID at disability certificate)",
+      "desc": "Ayon sa National Council on Disability Affairs (NCDA), ang city o municipal LGU ang naglalabas ng PWD ID. Puwedeng ituro ang aplikante sa pinakamalapit na local health unit para sa disability certificate.",
+      "hours": "",
+      "src": {
+       "org": "National Council on Disability Affairs (NCDA)",
+       "title": "Administrative Order No. 001 Series of 2026",
+       "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+       "kind": "fact",
+       "upd": "2026-06-02"
+      }
+     },
+     "en": {
+      "name": "Local government unit (PWD ID and disability certificate)",
+      "desc": "According to the National Council on Disability Affairs (NCDA), the city or municipal local government unit issues the PWD ID. Applicants can be referred to the nearest local health unit for a disability certificate.",
+      "hours": "",
+      "src": {
+       "org": "National Council on Disability Affairs (NCDA)",
+       "title": "Administrative Order No. 001 Series of 2026",
+       "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+       "kind": "fact",
+       "upd": "2026-06-02"
+      }
+     },
+     "src": {
+      "org": "National Council on Disability Affairs (NCDA)",
+      "title": "Administrative Order No. 001 Series of 2026",
+      "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+      "kind": "fact",
+      "upd": "2026-06-02"
+     }
+    },
+    {
+     "id": "phnpgh",
+     "band": "day",
+     "tel": "02 8248 9568",
+     "tel2": "",
+     "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+     "linkOk": false,
+     "fil": {
+      "name": "National Problem Gambling Helpline (NPGH): (02) 8248 9568",
+      "desc": "National Problem Gambling Helpline (NPGH). Nakalista ito bilang help center sa pahina ng PAGCOR tungkol sa responsible gaming.",
+      "hours": "",
+      "src": {
+       "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
+       "title": "Responsible Gaming",
+       "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "National Problem Gambling Helpline (NPGH): (02) 8248 9568",
+      "desc": "The National Problem Gambling Helpline (NPGH), listed as a help center on the PAGCOR responsible gaming page.",
+      "hours": "",
+      "src": {
+       "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
+       "title": "Responsible Gaming",
+       "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
+      "title": "Responsible Gaming",
+      "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+      "kind": "fact",
+      "upd": "none"
+     }
+    }
+   ],
+   "fil": {
+    "groups": {
+     "mood": {
+      "label": "Malungkot at walang lakas",
+      "lead": "Para sa mga panahong matagal nang mababa ang mood at mahirap humanap ng lakas para sa kahit anong gawain.",
+      "scenes": [
+       "Mababa ang mood ko mula umaga hanggang gabi.",
+       "Hindi na ako napapasaya ng mga bagay na dati kong kinagigiliwan.",
+       "Wala akong lakas at hindi ako makapag-concentrate, kaya hindi ko natatapos ang trabaho at ang mga gawaing-bahay.",
+       "Sinisisi ko ang sarili ko sa lahat at lagi kong iniisip ang pinakamasama.",
+       "Sa gabi, hindi ako makatulog, o kaya naman sobra ang tulog ko. Nawalan ako ng ganang kumain at mabigat ang katawan ko.",
+       "Minsan, parang gusto ko nang mawala o hindi na narito."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag ipinapaliwanag ang kailangang gawin, isa-isa.",
+       "Kailangan ko ng panahon para mag-isip, kaya mas gusto kong hindi ako minamadali sa pagsagot o pagdedesisyon.",
+       "Mas gusto kong maibigay sa akin nang nakasulat ang mahahalagang bagay.",
+       "Bago ako sabihan ng “Kaya mo ’yan!” o “Magsikap ka pa!”, nakakatulong sa akin na pakinggan muna ako.",
+       "Nakakatulong kapag hindi iniisip ng mga tao na tamad ako kapag nagpapahinga ako.",
+       "Nakakatulong sa akin na sabay nating tingnan kung may sakit sa katawan o gamot na iniinom ko na maaaring makaapekto."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Matinding pag-aalala o tensyon",
+      "lead": "Mga alalahaning hindi umaalis, pagkabog ng dibdib at pagkabalisa, hirap sa harap ng ibang tao o sa paglabas ng bahay, at mga katulad nito.",
+      "scenes": [
+       "Kapag kailangan kong magsalita sa harap ng ibang tao o pinapanood nila ako, sobra akong kinakabahan kaya blangko ang isip ko.",
+       "Bigla na lang bumibilis ang tibok ng puso ko at nahihirapan akong huminga. Nag-aalala ako na baka mangyari ulit ito, kaya nahihirapan akong lumabas ng bahay.",
+       "Kahit walang malinaw na dahilan, sunod-sunod ang mga bagay na inaalala ko, sobra akong balisa, at ubos na ang lakas ko.",
+       "Nahihirapan ako sa mga lugar na mahirap labasan, tulad ng pampublikong sasakyan, mga mall, o mataong lugar, at kapag lumalabas ako ng bahay nang walang kasama. Kaya sinusubukan kong iwasan ang mga ito.",
+       "Dahil iniiwasan ko ang kinatatakutan ko, pakaunti nang pakaunti ang mga lugar na pinupuntahan ko at ang mga taong nakakasama ko. Lumiit na ang mundo ko.",
+       "Hindi umaalis sa isip ko ang mga alalahanin at hirap akong makatulog sa gabi."
+      ],
+      "asks": [
+       "Kapag nagsasalita ako, nakakatulong sa akin na binibigyan ako ng oras at hindi ako minamadali.",
+       "Mas gusto kong maipaliwanag sa akin nang maaga ang plano at kung paano ang magiging takbo ng lahat.",
+       "Mas gusto kong hindi ako biglang tinatanong ng opinyon sa harap ng ibang tao, at gusto ko ring makasagot nang nakasulat.",
+       "Kapag masama ang pakiramdam ko, nakakatulong na makalabas ako sandali para magpahinga.",
+       "Mas gusto kong mag-usap sa tahimik na lugar at kakaunti lang ang tao.",
+       "Bago ako sabihang masyado akong nag-aalala, nakakatulong na pakinggan muna kung ano ang mahirap para sa akin."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized Anxiety Disorder",
+        "why": "Ginagamit ng pahinang ito ang pangalang “generalized anxiety disorder” kapag tuloy-tuloy at sobra ang pag-aalala tungkol sa mga karaniwang bagay, at parang laging nabibigatan ang isang tao.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "repeat": {
+      "label": "Mahirap tumigil sa pag-check o pag-ulit",
+      "lead": "Kapag paulit-ulit mong tinitingnan ang pinto o ang gas, naghuhugas ng kamay, o inuulit ang ibang kilos, at mahirap tumigil kahit gusto mo.",
+      "scenes": [
+       "Pag-alis ko ng bahay, paulit-ulit kong tinitingnan kung naisara ko nang maayos ang pinto o ang gas ng kalan; kung hindi, hindi ako makaalis nang panatag.",
+       "Lalong dumadalas ang paghuhugas ko ng kamay o ng katawan, at kahit gusto kong tumigil, hindi ko magawa.",
+       "Paulit-ulit na pumapasok sa isip ko ang parehong alalahanin at hindi ko mapigilang isipin ito, kahit gusto kong tumigil.",
+       "Kapag hindi maayos ang mga gamit, o hindi nagagawa ang mga bagay sa pagkakasunod-sunod na itinakda ko, hindi ako mapakali, kaya inaayos ko ulit ang mga ito o nagsisimula ako ulit.",
+       "Napakatagal ng pagtingin ko sa mga bagay kaya nahuhuli ako sa pag-alis ng bahay, sa mga appointment ko, at sa trabaho.",
+       "Gumagalaw ang katawan ko o gumagawa ako ng mga tunog nang hindi ko sinasadya, at mahirap itong pigilan kahit subukan ko."
+      ],
+      "asks": [
+       "Mas gusto kong hindi ako sabihang pinalalaki ko lang ang mga bagay; nakakatulong na pakinggan muna ako.",
+       "Inaabot ako ng oras sa pagtingin sa mga bagay, kaya nakakatulong kapag binibigyan ako ng dagdag na panahon.",
+       "Kapag nagbabago ang plano o ang mga hakbang na susundin, nakakatulong na masabihan ako nang maaga.",
+       "Mas gusto kong hindi ako tinuturo o pinagtatawanan sa harap ng ibang tao kapag may tinitingnan akong bagay o naghuhugas ako ng kamay.",
+       "Nakakatulong kapag isa-isa at nakasulat ang mga paliwanag at tagubilin sa akin.",
+       "Bago tayo magpasya kung paano magpapatuloy, gusto kong marinig muna ang mga alalahanin ko, at sabay tayong magpasya nang mahinahon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive-Compulsive Disorder (OCD)",
+        "why": "Ginagamit ng pahinang ito ang pangalang “obsessive-compulsive disorder (OCD)” kapag paulit-ulit na dumarating ang mga hindi gustong isipin na nagdudulot ng hindi komportableng pakiramdam, at inuulit ng isang tao ang ilang kilos (rituals) para mabawasan ito.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Obsessive-Compulsive Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/obsessive-compulsive-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Autism Spectrum Disorder",
+        "why": "Ipinaliliwanag ng pahinang ito na sa autism spectrum disorder, puwedeng makita nang paulit-ulit ang parehong paraan ng pagkilos, ang parehong interes o ang parehong gawain.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Autism Spectrum Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/autism-spectrum-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "Apektado pa rin ako ng isang mahirap na karanasan",
+      "lead": "Mga alaalang paulit-ulit na bumabalik, hirap sa pagtulog, o tensyong hindi nawawala pagkatapos ng isang mahirap na karanasan.",
+      "scenes": [
+       "Kahit maliit na detalye, bigla nitong naibabalik ang eksena at ang mga pakiramdam ng napakahirap na sandaling iyon.",
+       "Paulit-ulit akong nagkakaroon ng magkakahawig na bangungot, at sa maraming gabi ay hindi ako nakakatulog nang mahimbing.",
+       "Lagi akong tensyonado, at kahit maliit na ingay o hindi inaasahang bagay ay ikinagugulat ko.",
+       "Hangga’t kaya ko, iniiwasan ko ang mga lugar, tao at paksang nagpapaalala sa akin nito, at lumiliit na ang araw-araw kong buhay.",
+       "Parang namanhid ang loob ko, at hindi ko na maramdaman sa pamilya at mga kaibigan ko ang dating nararamdaman ko.",
+       "Lalo kong sinisisi ang sarili ko, o mas mahirap na para sa akin ang magtiwala sa mga taong nasa paligid ko."
+      ],
+      "asks": [
+       "Mas gusto kong hindi ako tinatanong tungkol sa bawat detalye ng nangyari. Gusto kong ikuwento ito sa sarili kong bilis at hanggang saan lang ang kaya ko.",
+       "May mga tunog, lugar at paksang nagbabalik ng lahat. Nakakatulong kapag tinatanggap ng mga tao na mas gusto kong iwasan ang mga ito.",
+       "Nakakatulong sa akin kapag hindi ako biglang kinakausap mula sa likuran at walang gumagawa ng malakas na ingay malapit sa akin.",
+       "Kapag masyadong mahirap magsalita, gusto kong makapagbigay ng nakasulat.",
+       "May mga araw na hindi ako nakakatulog o hindi nawawala ang pagod. Mas gusto kong hindi ito ituring na katamaran.",
+       "Mas gusto kong hindi ako minamadali sa mga salitang “Kalimutan mo na” o “Mag-move on ka na”, at gusto ko ng lugar kung saan makakapag-usap ako nang mahinahon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Hirap sa pagtulog",
+      "lead": "Hirap makatulog, nagigising sa gabi, hirap bumangon sa umaga, o sobrang antok sa araw.",
+      "scenes": [
+       "Kahit nakahiga na ako, matagal bago ako makatulog.",
+       "Ilang beses akong nagigising sa gabi at hindi ako tuloy-tuloy na natutulog hanggang umaga.",
+       "Pagdating ng oras ng pagbangon, hindi ako makabangon, kaya paulit-ulit akong nahuhuli sa trabaho o sa klase.",
+       "Sa araw, binabalot ako ng matinding antok, at halos makaidlip ako sa meeting o habang nagmamaneho.",
+       "Sinasabi ng pamilya ko na napakalakas ng hilik ko at parang humihinto ang paghinga ko habang natutulog ako.",
+       "Sa hapon at sa gabi, may hindi komportableng pakiramdam sa mga binti ko, kaya hindi ako makapagpahinga o makatulog."
+      ],
+      "asks": [
+       "Nakakatulong kapag naglalaan ng oras ang mga tao para tanungin ako kung paano ako natutulog: gaano katagal bago ako makatulog, kung nagigising ako sa gabi, gaano kahirap para sa akin ang bumangon, at gaano ako inaantok sa araw.",
+       "Nakakatulong na sabay nating balikan ang mga gamot na iniinom ko at ang mga nakagawian ko sa kape, alak at sigarilyo, para makita kung ano ang maaaring makaapekto.",
+       "Nakakatulong kapag hindi iniisip na usapin lang ito ng ugali, at kapag tinitingnan din ang kalusugan ng katawan at ang mood ko.",
+       "Mas gusto kong ipaliwanag ang oras ng pagtulog ko sa pamamagitan ng nakasulat na tala kung kailan ako natutulog at bumabangon, at gusto kong tingnan ito nang mahinahon.",
+       "Kung kailangan kong uminom ng gamot, nakakatulong kapag may nagpapaliwanag sa simpleng salita kung paano ito gumagana at kung anong pag-iingat ang kasama nito.",
+       "Napakahirap ng umaga para sa akin, kaya mas gusto ko ang appointment sa hapon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized Anxiety Disorder",
+        "why": "Ipinaliliwanag ng pahinang ito na sa generalized anxiety disorder, kasama ng tuloy-tuloy na pag-aalala ang hirap makatulog (insomnia) sa ilang tao.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phyakap",
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "eating": {
+      "label": "Hirap sa pagkain",
+      "lead": "Kapag naging mahirap ang pagkain: hindi ka makakain nang marami, hindi ka makatigil, o natatakot ka sa pagkain.",
+      "scenes": [
+       "Wala akong ganang kumain, at sa maraming araw ay halos hindi bumababa ang pagkain sa lalamunan ko.",
+       "Kapag nagsimula akong kumain, hindi na ako makatigil, at minsan sobra ang nakakain ko kaya sumasama ang pakiramdam ko.",
+       "Hindi ko namamalayang pabalik-balik sa isip ko ang pagkain at nahihirapan akong mag-concentrate sa ibang bagay.",
+       "Kaunti lang ang kaya kong kainin, at iniiwasan ko ang maraming pagkain dahil sobrang hindi kaaya-aya sa akin ang lasa, amoy o texture.",
+       "Mula nang mabulunan ako sa isang pagkain o magsuka, natatakot na akong kumain.",
+       "Sa gabi, kumakain ako nang kalahating tulog, at sa umaga ay minsan wala akong maalala."
+      ],
+      "asks": [
+       "Mas gusto kong hindi pinupuna ang katawan o hitsura ko.",
+       "Nakakatulong kapag hindi ako pinipilit o minamadaling kumain.",
+       "Kapag sabay-sabay na kumakain ang grupo, nakakatulong na pinapayagan akong pumili ng ibang lugar o ibang oras.",
+       "Gusto kong itanong muna sa akin kung ano ang kaya kong kainin at kung anong amoy o texture ang mahirap para sa akin.",
+       "Nakakatulong kapag ipinapaliwanag nang maaga kung paano ang appointment at anong mga test ang gagawin.",
+       "Mas gusto kong maibigay nang nakasulat ang mahirap kong sabihin nang malakas."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anorexia Nervosa",
+        "why": "Ginagamit ng pahinang ito ang pangalang “anorexia nervosa” para sa eating disorder kung saan mahigpit na nililimitahan ng isang tao kung gaano karami at anong klase ng pagkain ang kinakain niya, at kung minsan ay iniisip niyang sobra siya sa timbang kahit kulang na kulang na ang timbang niya.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Anorexia Nervosa Eating Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/anorexia-nervosa-eating-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phyakap",
+       "phphmh"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "habit": {
+      "label": "Mahirap bitawan ang alak, pagsusugal o video game",
+      "lead": "Kapag gusto mong tumigil o magbawas, pero nauulit pa rin.",
+      "scenes": [
+       "Nagbabalak akong tumigil o magbawas, pero napapansin kong ganoon pa rin ako.",
+       "Hindi ko nasusunod ang oras, dami o perang itinakda ko para sa sarili ko ngayong araw.",
+       "Itinatago ko sa mga malapit sa akin na umiinom ako, tumataya ako o naglalaro ako ng video game, o nagdadahilan ako para pagtakpan ito.",
+       "Napupuyat ako sa paglalaro ng video game, hirap akong bumangon sa umaga, at parami nang parami ang pagkakataong nahuhuli ako o lumiliban sa trabaho o sa paaralan.",
+       "Kapag natatalo ako ng pera sa sports betting, sa online na pagtaya o sa mga slot machine sa casino, gusto kong bawiin ito at tumataya akong muli.",
+       "Kahit alam kong napapagod na ang katawan ko, hindi ko mabawasan ang pag-inom ng alak."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag pinakikinggan muna ako, nang hindi ako sinisisi at hindi agad nagbibigay ng konklusyon.",
+       "Nakakatulong sa akin kapag may sumasama sa akin sa pagtingin, paisa-isa, sa kung ano ang araw-araw kong buhay kasama nito at anong mga hirap ang dala nito.",
+       "Gusto kong matingnan din ang tulog at pisikal na kalusugan ko.",
+       "Nakakatulong sa akin kapag sinasabi sa akin nang malinaw kung saan ako puwedeng makakuha ng suporta at anong mga lugar ang puwede kong puntahan.",
+       "Gusto kong malaman kung puwedeng sumama sa konsulta ang pamilya ko o isang taong malapit sa akin.",
+       "Mas gusto kong masabihan muna kung kanino ikukuwento ang mga sinasabi ko at hanggang saan."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Alcohol Use Disorder (AUD)",
+        "why": "Ginagamit ng pahinang ito ang pangalang “alcohol use disorder (AUD)” kapag mahirap tumigil o kontrolin ang pag-inom ng alak kahit nagdudulot ito ng problema sa trabaho, sa pakikitungo sa iba, o sa kalusugan.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Alcohol Use Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/alcohol-use-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Problem gambling",
+        "why": "Ginagamit ng pahinang ito ang salitang “problem gambling” para sa mga palatandaan gaya ng paggastos o pagtaya nang lampas sa balak, pagsusugal nang mas matagal kaysa sa plano, o paulit-ulit na pagtaya para mabawi ang natalo.",
+        "src": {
+         "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
+         "title": "Responsible Gaming",
+         "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phnpgh"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Hirap sa atensiyon o sa pag-oorganisa",
+      "lead": "Hirap mag-concentrate, umusad nang paisa-isa, o makaalala ng mga bagay.",
+      "scenes": [
+       "Kahit may kausap ako, napupunta sa iba ang isip ko nang hindi ko namamalayan.",
+       "Hindi ko maayos na natatapos ang trabaho o mga gawain sa bahay, at nalalampasan ko ang mga deadline.",
+       "Madalas kong nalilimutan ang ipinagawa sa akin o ang ipinangako ko, o nawawalan ako ng mga gamit.",
+       "Kapag matagal na akong nasa iisang gawain, dumarami ang mga pagkakamaling hindi ko sinasadya.",
+       "Mahirap para sa akin ang matagal na hindi gumagalaw, at may hindi mapakaling pakiramdam na hindi ako pinapatigil.",
+       "Sinasabi ng mga tao sa paligid ko na madalas akong makalimot o na madalas akong mahuli."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag isa-isa ang pagbibigay ng mga tagubilin.",
+       "Mas gusto kong nakasulat ang mahahalagang bagay.",
+       "Nakakatulong sa akin kapag naaabisuhan ako nang maaga tungkol sa mga deadline at appointment.",
+       "Nakakatulong sa akin kapag hindi ako binibigyan ng maraming bagay nang sabay-sabay, kundi hinahati sa maliliit na bahagi.",
+       "Gusto kong makipag-usap sa tahimik na lugar, kung saan hindi ako masyadong nadidistract.",
+       "Nakakatulong sa akin kapag kinikilala ang mga nagawa ko na, sa halip na punahin ang hindi ko nagawa."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized Anxiety Disorder",
+        "why": "Ipinaliliwanag ng pahinang ito na sa generalized anxiety disorder, kasama ng tuloy-tuloy na pag-aalala ang hirap mag-concentrate sa ilang tao.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Attention-Deficit/Hyperactivity Disorder (ADHD)",
+        "why": "Ginagamit ng pahinang ito ang pangalang “attention-deficit/hyperactivity disorder (ADHD)” kapag ang hirap sa pagtuon ng pansin, o ang sobrang pagkilos at biglaang pagkilos, ay humahadlang sa mga gawain sa araw-araw.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Attention Deficit Hyperactivity Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/attention-deficit-hyperactivity-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phpwd"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Hirap sa pakikisalamuha, sa nakasanayang gawain at sa mga sensory issue",
+      "lead": "Hirap makipag-usap o makitungo sa mga tao, matinding pangangailangang gawin ang mga bagay sa nakasanayang paraan, o mga tunog, ilaw at amoy na mahirap tiisin.",
+      "scenes": [
+       "Sa usapan, mahirap para sa akin na maramdaman kung ano ang nararamdaman ng kausap ko o ang mood ng sandali, at madalas parang hindi kami nagkakaintindihan.",
+       "Kapag kailangan kong magsalita sa harap ng ibang tao o nakatingin sa akin ang lahat, sobrang tensiyon ang nararamdaman ko at kalaunan ay iniiwasan ko ito.",
+       "Nakakausap ko ang mga malalapit sa akin, pero sa harap ng ibang tao ay hindi lumalabas ang boses ko.",
+       "Kapag nagbago ang nakasanayan kong paraan ng paggawa, ang pagkakasunod-sunod ng mga hakbang o ang lugar ng mga gamit ko, sobrang hindi ako mapalagay.",
+       "Sobrang tindi para sa akin ng ingay, ilaw at amoy, at napakahirap para sa akin ang mga lugar na maraming tao.",
+       "Parang napakahirap na ng pakikipagkita at pakikipag-usap sa mga tao, kahit gusto ko sana."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag mabagal at malinaw ang pagsasalita sa akin.",
+       "Nakakatulong sa akin kapag isinusulat para sa akin ang mahahalagang bagay.",
+       "Gusto kong makipag-usap sa tahimik na lugar.",
+       "Nakakatulong sa akin kapag nasasabihan ako nang maaga kung magbabago ang plano o ang paraan ng paggawa.",
+       "Mas gusto kong hindi minamadali, at mabigyan ng panahong sumagot.",
+       "Gusto kong makasagot nang nakasulat o sa maikling tala, sa halip na magsalita."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Autism Spectrum Disorder",
+        "why": "Ginagamit ng pahinang ito ang pangalang “autism spectrum disorder” para sa pagkakaiba sa paraan ng pakikipag-ugnayan, pakikipag-usap, pag-aaral at pagkilos ng isang tao, at binabanggit din nito ang hirap makisama sa ibang tao at ang mga sensory issue.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Autism Spectrum Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/autism-spectrum-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phpwd"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "reading": {
+      "label": "Hirap sa pagbasa, pagsulat o pagkalkula",
+      "lead": "Kapag mahirap pa rin ang pagbasa, pagsulat o pagkalkula kahit nagsisikap ka.",
+      "scenes": [
+       "Mas matagal ako kaysa sa ibang tao sa pagbasa ng isang teksto, at madalas ko itong binabasa nang paulit-ulit.",
+       "Kahit nagbabasa ako, hindi nananatili sa isip ko ang nilalaman, at mahirap para sa akin na maintindihan ang nakasulat sa mga dokumento o sulat.",
+       "Nahihirapan ako sa spelling: marami akong mali, o may nawawalang letra o salita kapag sumusulat ako.",
+       "Hindi pantay ang sulat-kamay ko, at napakatagal at napakahirap para sa akin ang pagsusulat.",
+       "Natitigil ako sa mga simpleng kalkulasyon at sa mga problemang nakasulat bilang kuwento.",
+       "Nakakapagsalita at nakikinig ako nang walang hirap, pero sa pagbasa, pagsusulat o pagkalkula ay hindi ako umuusad gaya ng gusto ko, kahit maglaan ako ng maraming oras."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag malalaki ang letra ng mga teksto at maluwag ang pagitan ng mga linya, o kapag nasa madaling basahing anyo (Easy Read).",
+       "Mas gusto kong binabasa nang malakas sa akin o ipinapaliwanag nang personal ang mahahalagang bagay.",
+       "Nakakatulong sa akin kapag puwede akong sumulat gamit ang computer o cellphone, o magtago ng tala gamit ang mga litrato o voice recording, sa halip na sumulat nang kamay.",
+       "Nakakatulong sa akin kapag puwede akong gumamit ng calculator sa mga kalkulasyon.",
+       "Nakakatulong sa akin kapag binibigyan ako ng mas maraming oras sa pagbasa, pagsulat at pagkalkula.",
+       "Mas gusto kong isa-isa ang ibinibigay sa akin, hindi sabay-sabay."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phpwd"
+      ],
+      "crisis": []
+     },
+     "wave": {
+      "label": "Malalaking pagbabago ng mood",
+      "lead": "Kapag sobrang taas at baba ng mood mo at mahirap sundan ang sarili mong emosyon.",
+      "scenes": [
+       "May mga panahong sobrang dami ng lakas ko, at may mga panahong sobrang baba ng mood ko kaya halos hindi ako makakilos.",
+       "May mga panahong halos hindi ako natutulog pero marami pa rin akong lakas at hindi ako mapatigil sa paggalaw.",
+       "Sunod-sunod na ideya ang dumarating sa akin at nauuwi sa kalahati ang lahat ng ginagawa ko.",
+       "Noong sobrang sigla ko, napakarami kong nagastos na pera kaya nagkaproblema ako pagkatapos.",
+       "Naiinis ako sa maliliit na bagay, at mahirap para sa akin na pigilan ang mga emosyon ko.",
+       "Naapektuhan ng mga ginawa ko noong sobrang taas ng mood ko ang mga relasyon ko o ang trabaho ko."
+      ],
+      "asks": [
+       "Nakakatulong sa akin kapag tinatanong din ako tungkol sa mga panahong may kakaibang dami ng lakas ako.",
+       "Nakakatulong sa akin kapag naglalaan ng oras ang kausap ko para balikan kasama ko ang pagtaas at pagbaba ng mood ko.",
+       "Nakakatulong sa akin kapag, bago ang mahahalagang desisyon tungkol sa pera o trabaho, hinihikayat akong huminto at mag-isip muna.",
+       "Mas gusto kong isaalang-alang din ang mga pisikal na dahilan, kasama ang tulog, mga gamot at alak.",
+       "Kung may mapansin silang nagbago sa akin, mas gusto kong sabihin nila ito nang hindi ako sinisisi.",
+       "Nakakatulong sa akin kapag pinakikinggan ako, kapwa kapag mataas at kapag mababa ang mood ko."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Ang pagkaalam ng isang pangalan ay puwedeng magpaisip na sintomas ang mga karaniwang pagbabago",
+       "body": "Kapag alam mo ang pangalan ng isang sakit o ng isang kondisyon sa development, ang pansamantalang pagod o ang isang karaniwang pagkakamali ay puwedeng magmukhang sintomas sa iyo.\n\nTotoong nagbabago ang pakiramdam ng katawan at ng mood dahil sa mga emosyon, at hindi ito guni-guni. Pero ang kakaunting tulog, stress, paggamit ng cellphone o ang mga nangyayari sa paligid mo ay puwede ring magdulot ng kahawig na pakiramdam.\n\nKung habang nagbabasa ka ng isang pangalan ay naiisip mong “baka ito nga,” huwag kang tumigil doon: isipin mo rin ang iba pang dahilan. At kung patuloy kang nahihirapan, puwede mo itong ikuwento kung ano ito, kahit wala ka pang pangalan para rito.",
+       "srcs": []
+      },
+      {
+       "h": "Lahat ng tao ay may mga pataas at pababa",
+       "body": "Puwedeng mapagod ang kahit sino dahil sa bigat ng mga dinadala. Sinasabi ng batas ng Pilipinas tungkol sa kalusugang pangkaisipan na may batayang karapatan sa kalusugang pangkaisipan ang lahat ng Pilipino.",
+       "srcs": [
+        {
+         "org": "Supreme Court E-Library",
+         "title": "REPUBLIC ACT NO. 11036",
+         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+         "kind": "fact",
+         "upd": "2018-06-20"
+        }
+       ]
+      },
+      {
+       "h": "Puwede kang magkuwento tungkol sa pinagdaraanan mo",
+       "body": "Itinuturing din ng batas na ito na service user ang mga taong nangangailangan ng psychiatric, neurologic o psychosocial care, hindi lang ang mga tumatanggap na nito. Kabilang sa kanilang mga karapatan ang hindi madiskriminahan at ang makakuha ng mental health services sa lahat ng antas ng pambansang sistema ng kalusugan.\n\nSa trabaho, inilalarawan ng batas ng Pilipinas tungkol sa mga taong may kapansanan ang reasonable accommodation, pero nakadepende sa bawat sitwasyon kung paano ito ilalapat. Puwede mong sabihin kung ano ang mahirap para sa iyo at kung ano ang makakatulong; hindi laging magagawa ang lahat.",
+       "srcs": [
+        {
+         "org": "Official Gazette of the Republic of the Philippines",
+         "title": "Implementing Rules and Regulations of Republic Act No. 11036, Otherwise Known as The Mental Health Act",
+         "url": "https://www.officialgazette.gov.ph/downloads/2019/01jan/20190122-IRR-RA-11036-RRD.pdf",
+         "kind": "fact",
+         "upd": "2019-01-22"
+        },
+        {
+         "org": "Supreme Court E-Library",
+         "title": "REPUBLIC ACT NO. 11036",
+         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+         "kind": "fact",
+         "upd": "2018-06-20"
+        },
+        {
+         "org": "National Council on Disability Affairs (NCDA)",
+         "title": "An Act Providing For The Rehabilitation, Self-Development And Self-Reliance Of Disabled Person And Their Integration Into The Mainstream Of Society And For Other Purposes",
+         "url": "https://ncda.gov.ph/disability-laws/republic-acts/republic-act-7277/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "h": "May mga proseso na humihingi ng papel na may diagnosis",
+       "body": "May mga proseso na humihingi ng papel na may nakasulat na diagnosis. Halimbawa, ayon sa pahina ng SSS tungkol sa sickness benefit, kailangan ang medical certificate na may kumpletong diagnosis, at ibinibigay ito sa employer.\n\nAyon sa National Council on Disability Affairs (NCDA), ang LGU ang naglalabas ng PWD ID, at puwedeng ituro ang aplikante sa pinakamalapit na local health unit para sa disability certificate.\n\nMabuting itanong muna sa opisinang humahawak ng proseso kung anong mga papel ang kailangan bago ka magsimula.",
+       "srcs": [
+        {
+         "org": "Social Security System (SSS)",
+         "title": "Sickness Benefit",
+         "url": "https://www.sss.gov.ph/sickness-benefit/",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "National Council on Disability Affairs (NCDA)",
+         "title": "Institutionalization and Implementation of a Unified Persons with Disabilities Identification System Administrative Order No. 001 Series of 2026",
+         "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+         "kind": "fact",
+         "upd": "2026-06-02"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "Ang pangalan ng sakit ay hindi gamit para ilagay ang sarili sa itaas ng iba",
+       "body": "Ang pangalan ng sakit ay hindi gamit para ilagay ang sarili sa itaas ng iba o para tingnan nang mababa ang ibang tao.\nMay mga taong gumagaan ang pakiramdam kapag nakakita sila ng pangalan para sa pinagdaraanan nila. Mahalaga iyon.\nNatural din na gustuhin ng bawat isa na maintindihan siya ng mga tao sa paligid niya o maging mabait ang mga ito sa kanya.\n\nKapag gusto mong maging mabait sa iyo ang mga tao, puwede mo itong hilingin nang diretso, nang hindi na kailangang banggitin ang pangalan ng anumang sakit.\nMas naiintindihan ito kapag sabay mong sinabi ang dalawang bagay: kung ano ang nahihirapan ka at kung ano ang gusto mong gawin ng kausap mo.\n\nHalimbawa:\n“Wala akong lakas ngayon, kaya nakakatulong sa akin kapag mabagal ang pagsasalita ng mga tao.”\n“Kapag maraming bagay ang sabay-sabay na sinasabi sa akin, nalilito ako; nakakatulong sa akin kapag isa-isa ang paliwanag.”\n“Nahihirapan akong tandaan ang sinasabi sa akin nang pasalita; mas gusto kong nakasulat ang mahahalagang bagay, sa papel o sa email.”\n“Mahirap para sa akin ang mga lugar na maraming tao; gusto kong makipag-usap sa tahimik na lugar.”\n“Kailangan ko ng kaunting oras para sumagot; nakakatulong sa akin kapag naghihintay sandali ang mga tao.”\n“Maraming emosyon ang sabay-sabay sa akin ngayon; nakakatulong sa akin kapag pinakikinggan muna ako. Puwedeng sumunod ang payo.”\n“Masama ang pakiramdam ko ngayon; nakakatulong sa akin kapag pinapayagan akong magpahinga nang kaunti.”\n“Nagugulo ako kapag biglang nagbabago ang plano; nakakatulong sa akin kapag naaabisuhan ako nang maaga.”\n“Natatakot ako kapag malakas ang pagsasalita ng mga tao sa akin; nakakatulong sa akin kapag mahinahon sila.”\n\nKung mahirap itong sabihin nang maayos, puwede mo itong isulat sa papel at iabot. Puwede mo ring ipakita nang malaki ang screen na “Ang mga alalahanin ko” gamit ang button na “Ipakita nang malaki”; lalabas ito sa app na ito kapag pumili ka ng alalahanin at sumagot sa mga tanong.\nKung gusto mong sabihin ang pangalan ng diagnosis na mayroon ka na, puwede. Kahit ganoon, nakakatulong sa kausap mo na malaman nang sabay kung ano ang nahihirapan ka at kung ano ang gusto mong gawin niya.\nMinsan hindi magagawa ng kausap mo ang hinihiling mo dahil sa sarili niyang sitwasyon. Kapag ganoon, puwede kang maghanap ng ibang paraan kasama ang kausap mo.\n\nSa trabaho, puwede mong hilingin ito sa parehong mga salita: “Nahihirapan akong sundan ang maraming tagubilin nang sabay-sabay; mas gusto kong nakasulat ang mga ito.”\n\nPakiusap, huwag gamitin ang listahan ng mga pangalan sa app na ito para pagdudahan ang mga tao sa paligid mo.",
+       "srcs": []
+      },
+      {
+       "h": "Tungkol sa app na ito",
+       "body": "Hindi ito diagnosis. Hindi sinasabi ng listahang ito kung may sakit o karamdaman ka.\n\nAng SOYOGI ay isang nonprofit na volunteer group na nakabase sa Japan. Walang kaugnayan ang app na ito sa Pamahalaan ng Pilipinas o sa alinmang ahensyang binabanggit dito. Hindi medical device ang app na ito, at hindi ito nagda-diagnose, gumagamot, nagpapagaling, o pumipigil sa anumang kondisyong medikal. Hindi nito pinapalitan ang konsulta sa isang health professional.\n\nHindi ipinapadala kahit saan ang mga sagot mo, at hindi rin ito sine-save sa device na ito. Nawawala ang mga ito kapag isinara mo ang app.\n\nGaling ang impormasyon sa mga pampublikong pahina at isinulat ito ng SOYOGI sa sarili nitong salita. Makikita ang pinagmulan sa bawat screen, kasama ang petsang ipinapakita ng pahina kapag may ipinapakita ito. Tiningnan noong Disyembre 3, 2026. Puwedeng magbago ang mga numero at oras.\n\nIkaw, hindi ang app, ang magpapasya kung hihingi ka ng tulong.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "Puwede kang pumunta sa iyong rural health unit o city health office para sa mental health consultation at referral, ayon sa isang pahina ng Department of Health (DOH) sa rehiyon. Puwede mo ring ikuwento muna ang nararamdaman mo kahit hindi mo pa alam kung ano ang tawag dito.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "Ayon sa batas ng Pilipinas tungkol sa kalusugang pangkaisipan, kailangang gumawa ng mga patakaran at programa sa mental health ang mga paaralan at ang mga employer. Sa mga paaralan, kasama rito ang mga paraan ng pag-refer sa suporta. Puwede kang magtanong sa paaralan o sa trabaho kung saan makakakuha ng suporta.",
+       "src": {
+        "org": "Supreme Court E-Library",
+        "title": "REPUBLIC ACT NO. 11036",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+        "kind": "fact",
+        "upd": "2018-06-20"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "Maikling paalala tungkol sa mga pangalan sa ibaba:",
+      "text": "Ang mga pangalan sa ibaba ay mga pangalan lamang na kung minsan ay iniuugnay sa ganitong uri ng hirap. Ayon sa batas ng Pilipinas tungkol sa kalusugang pangkaisipan, ang pagtukoy kung may mental health condition ay nakabatay sa tinatanggap na mga terminong medikal at ebidensya, kaya walang kayang pagpasyahan ang listahang ito para sa iyo. Kasama rin sa tinatawag ng batas na service user ang mga taong nangangailangan ng psychiatric, neurologic o psychosocial care, kaya puwede kang magkuwento ng hirap mo kahit wala pang pangalan.",
+      "src": {
+       "org": "Official Gazette of the Republic of the Philippines",
+       "title": "Implementing Rules and Regulations of Republic Act No. 11036, Otherwise Known as The Mental Health Act",
+       "url": "https://www.officialgazette.gov.ph/downloads/2019/01jan/20190122-IRR-RA-11036-RRD.pdf",
+       "kind": "fact",
+       "upd": "2019-01-22"
+      }
+     },
+     "fewNote": "Kaunti lang ang mga pangalang nakumpirma sa mga pampublikong pahina tungkol sa kalusugan.",
+     "noNames": "Hindi kami nakakumpirma ng mga pangalan para sa grupong ito sa mga pampublikong pahina tungkol sa kalusugan, kaya walang listahan ng pangalan dito. Makikita mo pa rin sa app na ito kung saan puwedeng humingi ng tulong."
+    }
+   },
+   "en": {
+    "groups": {
+     "mood": {
+      "label": "Feeling down, no energy",
+      "lead": "For when your mood stays low and it is hard to find the energy to do anything.",
+      "scenes": [
+       "My mood is low from morning to night.",
+       "Things I used to enjoy no longer feel enjoyable.",
+       "I have no energy and cannot concentrate, so work and chores at home do not get done.",
+       "I blame myself for everything and always think the worst.",
+       "At night I cannot sleep, or else I sleep too much. I have lost my appetite and my body feels heavy.",
+       "I sometimes feel like disappearing or not being here anymore."
+      ],
+      "asks": [
+       "It helps me when you explain what needs to be done, one thing at a time.",
+       "I need time to think, and I would rather not be pressured to answer or to decide.",
+       "I would like the important things given to me in writing.",
+       "Before I am told “Cheer up!” or “Try harder!”, it helps me to be listened to first.",
+       "It helps me when people do not assume I am being lazy when I am resting.",
+       "It helps me when we look together at whether a physical illness or a medicine I am taking might be involved."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Strong worry or tension",
+      "lead": "Worries that will not go away, a racing heart and restlessness, difficulties in front of other people or when going out, and similar struggles.",
+      "scenes": [
+       "When I have to speak in front of other people or they are watching me, I feel so anxious that my mind goes blank.",
+       "My heart suddenly beats very fast and I cannot get enough air. I worry that it will happen again, and because of that it is hard for me to leave the house.",
+       "For no clear reason, I worry about one thing after another, feel very restless, and have no strength left.",
+       "I have a hard time in places that are hard to get out of, like public transport, shopping malls, or crowded places, and also when I go out of the house without company. So I try to avoid them.",
+       "Because I avoid what frightens me, I go to fewer and fewer places and see fewer and fewer people. My life has become smaller.",
+       "The worries will not leave my head, and at night it is hard for me to fall asleep."
+      ],
+      "asks": [
+       "When I speak, it helps me to be given time and not be rushed.",
+       "I would like the plan explained to me in advance, and how everything will go.",
+       "I would rather not be asked for my opinion suddenly in front of other people, and I would like to be able to answer in writing too.",
+       "If I feel unwell, it helps me to be able to step out for a moment and rest.",
+       "I prefer to talk in a quiet place with only a few people.",
+       "Before anyone tells me that I worry too much, it helps me when they listen first to what is hard for me."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized anxiety disorder",
+        "why": "This page uses the name “generalized anxiety disorder” when worry about ordinary matters goes on and on and is more than the situation calls for, and a person feels weighed down all the time.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "repeat": {
+      "label": "Hard to stop checking or repeating things",
+      "lead": "When you check the door or the gas again and again, wash your hands, or repeat other actions, and find it hard to stop even when you want to.",
+      "scenes": [
+       "When I leave the house I need to check again and again whether I have closed the door or the gas valve properly; otherwise I cannot leave with peace of mind.",
+       "I wash my hands or my body more and more often and, even though I want to stop, I cannot.",
+       "The same worry comes into my head again and again and I cannot stop thinking about it, even though I want to.",
+       "If things are not tidy, or not done in the order I have set, I become uneasy and end up tidying them again or starting over.",
+       "Checking things takes me so long that I leave home later than planned or arrive late for my appointments and for work.",
+       "My body moves or I make sounds without meaning to, and it is hard for me to stop even when I try."
+      ],
+      "asks": [
+       "I would rather not be told that I am exaggerating; it helps me when people listen to me first.",
+       "Checking things takes me time, so it helps me when some extra time is allowed.",
+       "When plans or the steps to follow change, it helps me to be told in advance.",
+       "I would rather not be pointed at or laughed at in front of other people when I am checking something or washing my hands.",
+       "It helps me when explanations and instructions are given to me one at a time and in writing.",
+       "Before we decide how to go on, I would like my worries to be heard, and for us to decide calmly together."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive-compulsive disorder (OCD)",
+        "why": "This page uses the name “obsessive-compulsive disorder (OCD)” when unwanted thoughts keep coming back and cause discomfort, and a person repeats certain actions (rituals) to ease that discomfort.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Obsessive-Compulsive Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/obsessive-compulsive-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Autism spectrum disorder",
+        "why": "This page explains that in autism spectrum disorder, the same ways of behaving, the same interests or the same activities can come up again and again.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Autism Spectrum Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/autism-spectrum-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "A hard experience is still affecting me",
+      "lead": "Memories that keep coming back, sleeping badly, or tension that does not go away after a hard experience.",
+      "scenes": [
+       "Any small detail can suddenly bring back the scene and the feelings of that very hard moment.",
+       "I keep having similar nightmares, and on many nights I cannot sleep deeply.",
+       "I am always tense, and even a small noise or something unexpected makes me jump.",
+       "Whenever I can, I avoid the places, people and topics that remind me of it, and my daily life has been getting smaller.",
+       "It is as if something inside me had switched off, and I cannot feel the same toward my family and friends as I did before.",
+       "I blame myself more and more, or it is harder for me to trust the people around me."
+      ],
+      "asks": [
+       "I would rather not be asked for every detail of what happened. I want to tell it at my own pace and only as far as I can.",
+       "Certain sounds, places and topics bring everything back. It helps me when people accept that I prefer to avoid them.",
+       "It helps me when people do not speak to me suddenly from behind or make loud noises near me.",
+       "When talking is too hard, I would like to be able to hand over something written.",
+       "There are days when I do not sleep or when the tiredness does not go away. I would rather that is not taken for laziness.",
+       "I would rather not be rushed with phrases like “Forget it” or “Get over it”, and I would like a place where I can talk calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Trouble with sleep",
+      "lead": "Trouble falling asleep, waking up in the night, trouble getting up in the morning, or feeling very sleepy during the day.",
+      "scenes": [
+       "Even when I get into bed, it takes me a long time to fall asleep.",
+       "I wake up several times in the night and do not sleep through until morning.",
+       "When it is time to get up I cannot manage it, and I am late for work or class again and again.",
+       "During the day a very strong sleepiness comes over me, and I almost nod off in a meeting or while driving.",
+       "My family tells me that I snore very loudly and that my breathing seems to stop while I sleep.",
+       "In the late afternoon and at night I feel an uncomfortable sensation in my legs that does not let me rest or sleep."
+      ],
+      "asks": [
+       "It helps me when people take the time to ask me how I sleep: how long it takes me to fall asleep, whether I wake up at night, how hard it is for me to get up, and how sleepy I am during the day.",
+       "It helps me to go over together the medicines I take and my habits with coffee, alcohol and cigarettes, to see what may be having an influence.",
+       "It helps me when people do not assume that it is a matter of attitude, and when my physical health and my mood are looked at as well.",
+       "I would rather explain my sleep times with a written note showing when I go to bed and when I get up, and I would like it looked at calmly.",
+       "If I have to take a medicine, it helps me when someone explains in simple words how it works and what precautions come with it.",
+       "Mornings are very hard for me, so I would prefer an appointment in the afternoon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized anxiety disorder",
+        "why": "This page explains that in generalized anxiety disorder, ongoing worry can come with trouble sleeping (insomnia).",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phyakap",
+       "phrhu",
+       "phphmh"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "eating": {
+      "label": "Trouble with eating",
+      "lead": "When eating becomes hard: you cannot eat much, you cannot stop, or eating scares you.",
+      "scenes": [
+       "I do not feel like eating, and on many days food hardly goes down my throat.",
+       "When I start eating I cannot stop, and sometimes I eat so much that I feel sick.",
+       "Without realizing it, I keep thinking about food and find it hard to concentrate on other things.",
+       "I can eat very few things, and I avoid many foods because the taste, smell or texture is very unpleasant to me.",
+       "Since I choked on some food or vomited, eating scares me.",
+       "At night I eat half asleep and, in the morning, I sometimes remember nothing."
+      ],
+      "asks": [
+       "I would rather not have comments made about my body or my appearance.",
+       "It helps me when people do not force me to eat or rush me to do it.",
+       "When people eat in a group, it helps me when I am allowed to choose another place or another time.",
+       "I would like to be asked beforehand what I can eat and which smells or textures are hard for me.",
+       "It helps me when people explain beforehand how the appointment will go and what tests will be done.",
+       "I would rather be able to hand over in writing what is hard for me to say out loud."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anorexia nervosa",
+        "why": "This page uses the name “anorexia nervosa” for an eating disorder in which a person strictly limits how much and what kinds of food they eat, and can see themselves as overweight even when they are far below a healthy weight.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Anorexia Nervosa Eating Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/anorexia-nervosa-eating-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phyakap",
+       "phphmh"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "habit": {
+      "label": "Hard to give up alcohol, gambling or video games",
+      "lead": "When you want to stop or cut down, but keep going anyway.",
+      "scenes": [
+       "I decide to stop or cut down, but then I notice that I keep going the same as before.",
+       "I can't stick to the time, the amount or the money I had set for myself for today.",
+       "I hide from people close to me that I drink, that I bet or that I play video games, or I cover it up with excuses.",
+       "I stay up late playing video games, I can't get up in the morning, and more and more often I am late for work or school, or miss it.",
+       "When I lose money on sports betting, online betting or the slot machines in casinos, I want to win it back and I bet again.",
+       "Even though I know my body is feeling the strain, I can't drink less."
+      ],
+      "asks": [
+       "It helps me when people listen to me first, without blaming me or jumping to conclusions.",
+       "It helps me when someone looks with me, step by step, at what my day-to-day life with this is like and what difficulties it brings me.",
+       "I would like my sleep and my physical health to be looked at as well.",
+       "It helps me when I am told in concrete terms where I can get support and which places I can go to.",
+       "I would like to know whether my family or someone close to me can come to the appointment with me.",
+       "I would rather be told beforehand who will hear about what I share, and how much of it."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Alcohol use disorder (AUD)",
+        "why": "This page uses the name “alcohol use disorder (AUD)” when it is hard to stop or control drinking even though it causes problems at work, with other people or with health.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Alcohol Use Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/alcohol-use-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Problem gambling",
+        "why": "This page uses the words “problem gambling” for signs such as spending or betting beyond what a person intended, gambling longer than planned, or betting again and again to recover losses.",
+        "src": {
+         "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
+         "title": "Responsible Gaming",
+         "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phnpgh"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trouble with attention or getting organized",
+      "lead": "Trouble concentrating, making progress step by step, or remembering things.",
+      "scenes": [
+       "Even when someone is talking to me, my mind drifts somewhere else without my noticing.",
+       "I can't get my work or my housework done in order, and I miss deadlines.",
+       "I often don't remember what I was asked to do or what I promised, or I lose things.",
+       "If I have been on the same task for a long time, careless mistakes pile up.",
+       "It's hard for me to stay still for a long time, and I feel a restlessness that won't let me stop.",
+       "People around me tell me that I often forget things or that I arrive late."
+      ],
+      "asks": [
+       "It helps me when I am given instructions one at a time.",
+       "I would rather be given the important things in writing.",
+       "It helps me when I am told about deadlines and appointments in good time.",
+       "It helps me when people don't ask me for many things at once, but split them into small parts.",
+       "I would like to talk in a quiet place, where I am less distracted.",
+       "It helps me when people recognize what I have managed to do, instead of reproaching me for what I haven't."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized anxiety disorder",
+        "why": "This page explains that in generalized anxiety disorder, ongoing worry can come with difficulty concentrating.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Generalized Anxiety Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/generalized-anxiety-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Attention-deficit/hyperactivity disorder (ADHD)",
+        "why": "This page uses the name “attention-deficit/hyperactivity disorder (ADHD)” when difficulty paying attention, or being overactive and acting on impulse, gets in the way of daily tasks.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Attention Deficit Hyperactivity Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/attention-deficit-hyperactivity-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phpwd"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Trouble with people, set routines and sensory issues",
+      "lead": "Trouble talking or dealing with people, a strong need to do things a set way, or sounds, lights and smells that are hard to bear.",
+      "scenes": [
+       "In a conversation I find it hard to pick up what the other person feels or the mood of the moment, and I often have the impression that we don't understand each other.",
+       "When I have to speak in front of other people or all eyes turn to me, I feel a lot of tension and end up avoiding it.",
+       "I can talk with people close to me, but in front of others my voice won't come out.",
+       "If my usual way of doing things, the order of the steps or the place where I keep my things changes, I feel a very strong unease.",
+       "Noises, lights and smells feel too intense to me, and places with lots of people are very hard for me.",
+       "Meeting people and talking with them feels very hard, even when I would like to."
+      ],
+      "asks": [
+       "It helps me when people speak to me slowly and clearly.",
+       "It helps me when the important things are written down for me.",
+       "I would like to talk in a quiet place.",
+       "It helps me when I am told in advance if plans or ways of doing things change.",
+       "I would rather not be rushed, and be given time to answer.",
+       "I would like to be able to answer in writing or with a short note, instead of speaking."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Autism spectrum disorder",
+        "why": "This page uses the name “autism spectrum disorder” for differences in how a person connects with others, communicates, learns and behaves, and it also mentions trouble getting along with other people and sensory issues.",
+        "src": {
+         "org": "Department of Health (DOH)",
+         "title": "Autism Spectrum Disorder",
+         "url": "https://doh.gov.ph/list-of-diseases/autism-spectrum-disorder/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phpwd"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "reading": {
+      "label": "Trouble with reading, writing, or calculating",
+      "lead": "For when reading, writing, or working with numbers is still hard even when you make an effort.",
+      "scenes": [
+       "It takes me longer than other people to read a text, and I often have to read it again.",
+       "Even when I read, the content does not stay with me, and I find it hard to understand what documents or letters say.",
+       "I have trouble with spelling: I make many mistakes, or letters or words go missing when I write.",
+       "My handwriting comes out uneven, and writing takes me a lot of time and a lot of effort.",
+       "I get stuck on simple calculations and on problems that are set out in a text.",
+       "I can speak and listen without difficulty, but with reading, writing or calculating I do not make the progress I would like, even when I take a lot of time."
+      ],
+      "asks": [
+       "It helps me when texts are given to me in large print with more space between the lines, or in an easy-to-read format (Easy Read).",
+       "I would rather have the important things read aloud to me or explained to me in person.",
+       "It helps me to be able to write using a computer or a cellphone, or to keep a record with photos or voice recordings, instead of writing by hand.",
+       "It helps me to be able to use a calculator for calculations.",
+       "It helps me when I am given more time to read, write and do calculations.",
+       "I would rather be given things one at a time and not all at once."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phpwd"
+      ],
+      "crisis": []
+     },
+     "wave": {
+      "label": "Big mood swings",
+      "lead": "For times when your mood goes up and down a lot and it is hard to keep up with your own emotions.",
+      "scenes": [
+       "Periods of too much energy alternate with periods when my mood is so low that I can hardly move.",
+       "There are periods when I sleep very little and still have a lot of energy and cannot stop moving.",
+       "One idea after another comes to me and everything is left half done.",
+       "During periods of great euphoria I spent so much money that I had problems afterward.",
+       "I get irritated over any little thing, and I find it hard to hold back my emotions.",
+       "What I did when my mood was very high has affected my relationships or my work."
+      ],
+      "asks": [
+       "It helps me when people also ask me about the periods when I felt an unusual amount of energy.",
+       "It helps me when people take the time to go over my ups and downs in mood with me.",
+       "It helps me when, before important decisions about money or work, people encourage me to stop and think first.",
+       "I would rather have physical causes taken into account too, including sleep, medicines and alcohol.",
+       "If people notice that something in me has changed, I would rather they tell me without blaming me.",
+       "It helps me when people hear me out, both when I am up and when I am down."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "phrhu",
+       "phphmh",
+       "phyakap"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Knowing a name can make everyday ups and downs look like symptoms",
+       "body": "When you know the name of an illness or of a developmental condition, a passing tiredness or an everyday slip can start to look like a symptom to you.\n\nFeelings can change how your body and your mood feel, and that is not imagination: it really happens. But sleeping little, stress, cellphone use or what is going on around you can also produce something similar.\n\nIf, when you read a name, you think “maybe it is this,” do not stop there: think of other reasons too. And if what is hard for you continues, you can talk about it as it is, even without a name for it.",
+       "srcs": []
+      },
+      {
+       "h": "Everyone has ups and downs",
+       "body": "Feeling worn out by pressure can happen to anyone. The Philippine law on mental health states that all Filipinos have a basic right to mental health.",
+       "srcs": [
+        {
+         "org": "Supreme Court E-Library",
+         "title": "REPUBLIC ACT NO. 11036",
+         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+         "kind": "fact",
+         "upd": "2018-06-20"
+        }
+       ]
+      },
+      {
+       "h": "You can talk about what you are going through",
+       "body": "The same law counts people who need psychiatric, neurologic or psychosocial care as service users, not only people who are already receiving care. Among their rights are freedom from discrimination and access to mental health services at all levels of the national health care system.\n\nFor work, the Philippine law on persons with disabilities describes reasonable accommodation, but how it is used depends on each situation. You can tell people what is hard for you and what would help; not every request can always be met.",
+       "srcs": [
+        {
+         "org": "Official Gazette of the Republic of the Philippines",
+         "title": "Implementing Rules and Regulations of Republic Act No. 11036, Otherwise Known as The Mental Health Act",
+         "url": "https://www.officialgazette.gov.ph/downloads/2019/01jan/20190122-IRR-RA-11036-RRD.pdf",
+         "kind": "fact",
+         "upd": "2019-01-22"
+        },
+        {
+         "org": "Supreme Court E-Library",
+         "title": "REPUBLIC ACT NO. 11036",
+         "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+         "kind": "fact",
+         "upd": "2018-06-20"
+        },
+        {
+         "org": "National Council on Disability Affairs (NCDA)",
+         "title": "An Act Providing For The Rehabilitation, Self-Development And Self-Reliance Of Disabled Person And Their Integration Into The Mainstream Of Society And For Other Purposes",
+         "url": "https://ncda.gov.ph/disability-laws/republic-acts/republic-act-7277/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "h": "Some procedures ask for papers that include a diagnosis",
+       "body": "Some procedures ask for papers that include a diagnosis. For example, the SSS sickness benefit page lists a medical certificate with a complete diagnosis, which is given to the employer.\n\nAccording to the National Council on Disability Affairs (NCDA), the local government unit issues the PWD ID, and applicants who may need a disability certificate can be referred to the nearest local health unit.\n\nIt helps to check with the office that handles a procedure which papers it needs before you begin.",
+       "srcs": [
+        {
+         "org": "Social Security System (SSS)",
+         "title": "Sickness Benefit",
+         "url": "https://www.sss.gov.ph/sickness-benefit/",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "National Council on Disability Affairs (NCDA)",
+         "title": "Institutionalization and Implementation of a Unified Persons with Disabilities Identification System Administrative Order No. 001 Series of 2026",
+         "url": "https://ncda.gov.ph/2026/09/09/institutionalization-and-implementation-of-a-unified-persons-with-disabilities-identification-system-administrative-order-no-001-series-of-2026/",
+         "kind": "fact",
+         "upd": "2026-06-02"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "The name of an illness is not a tool for putting yourself above anyone",
+       "body": "The name of an illness is not a tool for putting yourself above anyone or for looking down on other people.\nSome people feel comforted when they find a name for what they are living through. That matters.\nIt is also natural for anyone to want the people around them to understand them or to be kind to them.\n\nWhen you want people to be kind to you, you can ask for it directly, without needing to say the name of any illness.\nIt is understood better if you say two things together: what you have difficulty with and what you would like the other person to do.\n\nFor example:\n“I have no energy today, so it helps me when people speak slowly.”\n“If I am told many things at once, I get lost; it helps me when things are explained to me one at a time.”\n“I find it hard to remember what I am told in words; I would rather have the important things in writing, on paper or by email.”\n“Places with a lot of people are hard for me; I would like to talk in a quiet place.”\n“I need a little time to answer; it helps me when people wait a moment.”\n“Right now I have many emotions at once; it helps me when people listen to me first. Advice can come later.”\n“I am not feeling well today; it helps me when I am allowed to rest a little.”\n“Sudden changes of plan throw me off; it helps me when I am told in advance.”\n“When people speak to me loudly I get scared; it helps me when they speak calmly.”\n\nIf it is hard to say it well, you can write it on a piece of paper and hand it over. You can also show the “My worries” screen with the “Show it large” button; it appears in this app when you choose a worry and answer the questions.\nIf you want to say the name of a diagnosis you already have, you can. Then too, it helps the other person to know at the same time what you have difficulty with and what you would like them to do.\nSometimes the other person cannot do what you ask because of their own situation. Then you can look for another way together with that person.\n\nAt work you can ask in the same words: “I find it hard to follow several instructions at once; I would rather have them in writing.”\n\nPlease do not use the list of names in this app to doubt the people around you.",
+       "srcs": []
+      },
+      {
+       "h": "About this app",
+       "body": "This is not a diagnosis. This list does not say whether you have an illness or a disorder.\n\nSOYOGI is a nonprofit volunteer group based in Japan. This app has no connection to the Government of the Philippines or to any agency named in it. This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace a consultation with a health professional.\n\nYour answers are not sent anywhere or saved on this device. They are gone when you close the app.\n\nThe information comes from public pages and is written by SOYOGI in its own words. Each source is shown on its screen, with the date the page shows, when the page shows one. Checked on December 3, 2026. Numbers and hours may change.\n\nIt is you, not the app, who decides whether to ask for help.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "According to a Department of Health (DOH) regional page, you can visit your rural health unit or city health office for mental health consultation and referral. You can also start by telling someone how you feel, even if you do not know what to call it yet.",
+      "src": {
+       "org": "Department of Health (DOH) Region 2",
+       "title": "Mental Health Program",
+       "url": "https://ro2.doh.gov.ph/mental-health-program/",
+       "kind": "fact",
+       "upd": "2026-01-14"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "Under the Philippine law on mental health, schools and employers must develop mental health policies and programs. For schools, this includes ways to refer people to support. You can ask at school or at work where to get support.",
+       "src": {
+        "org": "Supreme Court E-Library",
+        "title": "REPUBLIC ACT NO. 11036",
+        "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/83255",
+        "kind": "fact",
+        "upd": "2018-06-20"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "A short note on the names below:",
+      "text": "The names below are only names that are sometimes connected with this kind of trouble. Under the Philippine law on mental health, deciding whether a mental health condition is present is based on accepted medical terms and evidence, so this list cannot decide anything for you. The law also counts people who require psychiatric, neurologic or psychosocial care among service users, so you can talk about your trouble even if it has no name yet.",
+      "src": {
+       "org": "Official Gazette of the Republic of the Philippines",
+       "title": "Implementing Rules and Regulations of Republic Act No. 11036, Otherwise Known as The Mental Health Act",
+       "url": "https://www.officialgazette.gov.ph/downloads/2019/01jan/20190122-IRR-RA-11036-RRD.pdf",
+       "kind": "fact",
+       "upd": "2019-01-22"
       }
      },
      "fewNote": "Only a few names could be confirmed on public health pages.",

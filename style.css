@@ -38,6 +38,11 @@ html[lang^="zh"] body{
 html[lang="zh-Hant-HK"] body{
   font-family:"PingFang HK","Microsoft JhengHei","Noto Sans HK","Noto Sans CJK HK","Source Han Sans HC",system-ui,sans-serif;
 }
+/* タイ文字は上下に印が重なる=タイ文字のフォントを先に置き、行の高さを少し足す(TH00 4-15・TH07 8-3) */
+html[lang="th"] body{
+  font-family:"Leelawadee UI","Noto Sans Thai","Thonburi",Tahoma,system-ui,sans-serif;
+  line-height:1.8;
+}
 body.fs0{ font-size:18px; }
 body.fs1{ font-size:21px; }
 body.fs2{ font-size:25px; }

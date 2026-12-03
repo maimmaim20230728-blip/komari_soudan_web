@@ -13,7 +13,7 @@
 var ja = {
   app: { name:'困りごとから相談へ・そよぎ', short:'困りごとから相談へ', tagline:'困りごとを言葉にして、相談の一歩へ。' },
   nav: { home:'えらぶ', names:'名前の てびき', madoguchi:'相談先', learn:'知って おきたい こと', set:'せってい' },
-  langName: { ja:'日本語', en:'英語', fr:'フランス語', de:'ドイツ語', dech:'ドイツ語（スイス）', es:'スペイン語（スペイン）', esmx:'スペイン語（メキシコ）', escl:'スペイン語（チリ）', esar:'スペイン語（アルゼンチン）', esuy:'スペイン語（ウルグアイ）', esco:'スペイン語（コロンビア）', nl:'オランダ語', ko:'韓国語', zh:'中国語', zhhk:'中国語（香港）', it:'イタリア語', sv:'スウェーデン語', pt:'ポルトガル語（ブラジル）', ptpt:'ポルトガル語（ポルトガル）', ar:'アラビア語', hi:'ヒンディー語' },   // 「〇〇で 見せる」のことばの名前
+  langName: { ja:'日本語', en:'英語', fr:'フランス語', de:'ドイツ語', dech:'ドイツ語（スイス）', es:'スペイン語（スペイン）', esmx:'スペイン語（メキシコ）', escl:'スペイン語（チリ）', esar:'スペイン語（アルゼンチン）', esuy:'スペイン語（ウルグアイ）', esco:'スペイン語（コロンビア）', nl:'オランダ語', ko:'韓国語', zh:'中国語', zhhk:'中国語（香港）', it:'イタリア語', sv:'スウェーデン語', pt:'ポルトガル語（ブラジル）', ptpt:'ポルトガル語（ポルトガル）', ar:'アラビア語', hi:'ヒンディー語', th:'タイ語', pl:'ポーランド語', fil:'フィリピノ語' },   // 「〇〇で 見せる」のことばの名前
   common: {
     ok:'OK', cancel:'やめる', save:'ほぞんする', del:'けす', back:'もどる', close:'とじる',
     yes:'はい', no:'いいえ', add:'ついか', edit:'なおす', next:'つぎ', prev:'まえ', done:'できた',
@@ -187,7 +187,7 @@ var ja = {
 var en = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Put your worries into words, and take a step closer to help.' },
   nav: { home:'Choose', names:'Names guide', madoguchi:'Where to ask', learn:'Good to know', set:'Settings' },
-  langName: { ja:'Japanese', en:'English', fr:'French', de:'German', dech:'German (Switzerland)', es:'Spanish (Spain)', esmx:'Spanish (Mexico)', escl:'Spanish (Chile)', esar:'Spanish (Argentina)', esuy:'Spanish (Uruguay)', esco:'Spanish (Colombia)', nl:'Dutch', ko:'Korean', zh:'Chinese', zhhk:'Chinese (Hong Kong)', it:'Italian', sv:'Swedish', pt:'Portuguese (Brazil)', ptpt:'Portuguese (Portugal)', ar:'Arabic', hi:'Hindi' },   // language names for "Show in ..."
+  langName: { ja:'Japanese', en:'English', fr:'French', de:'German', dech:'German (Switzerland)', es:'Spanish (Spain)', esmx:'Spanish (Mexico)', escl:'Spanish (Chile)', esar:'Spanish (Argentina)', esuy:'Spanish (Uruguay)', esco:'Spanish (Colombia)', nl:'Dutch', ko:'Korean', zh:'Chinese', zhhk:'Chinese (Hong Kong)', it:'Italian', sv:'Swedish', pt:'Portuguese (Brazil)', ptpt:'Portuguese (Portugal)', ar:'Arabic', hi:'Hindi', th:'Thai', pl:'Polish', fil:'Filipino' },   // language names for "Show in ..."
   common: {
     ok:'OK', cancel:'Cancel', save:'Save', del:'Delete', back:'Back', close:'Close',
     yes:'Yes', no:'No', add:'Add', edit:'Edit', next:'Next', prev:'Previous', done:'Done',
@@ -357,7 +357,7 @@ var en = {
 var fr = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Mettre vos soucis en mots, et faire un pas vers l’aide.' },
   nav: { home:'Choisir', names:'Guide des noms', madoguchi:'Où demander', learn:'Bon à savoir', set:'Réglages' },
-  langName: { ja:'japonais', en:'anglais', fr:'français', de:'allemand', dech:'allemand (Suisse)', es:'espagnol (Espagne)', esmx:'espagnol (Mexique)', escl:'espagnol (Chili)', esar:'espagnol (Argentine)', esuy:'espagnol (Uruguay)', esco:'espagnol (Colombie)', nl:'néerlandais', ko:'coréen', zh:'chinois', zhhk:'chinois (Hong Kong)', it:'italien', sv:'suédois', pt:'portugais (Brésil)', ptpt:'portugais (Portugal)', ar:'arabe', hi:'hindi' },   // « Afficher en ... »
+  langName: { ja:'japonais', en:'anglais', fr:'français', de:'allemand', dech:'allemand (Suisse)', es:'espagnol (Espagne)', esmx:'espagnol (Mexique)', escl:'espagnol (Chili)', esar:'espagnol (Argentine)', esuy:'espagnol (Uruguay)', esco:'espagnol (Colombie)', nl:'néerlandais', ko:'coréen', zh:'chinois', zhhk:'chinois (Hong Kong)', it:'italien', sv:'suédois', pt:'portugais (Brésil)', ptpt:'portugais (Portugal)', ar:'arabe', hi:'hindi', th:'thaï', pl:'polonais', fil:'filipino' },   // « Afficher en ... »
   common: {
     ok:'OK', cancel:'Annuler', save:'Enregistrer', del:'Supprimer', back:'Retour', close:'Fermer',
     yes:'Oui', no:'Non', add:'Ajouter', edit:'Modifier', next:'Suivant', prev:'Précédent', done:'Terminé',
@@ -529,7 +529,7 @@ var de = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Sorgen in Worte fassen und einen Schritt zur Hilfe gehen.' },
   /* 下のナビは 375px で1つ 75px ほど。長い語は SHY(やわらかいハイフン・折れたときだけ「-」が出る)で折る(hyphens:auto はドイツ語の辞書が無い端末で効かない) */
   nav: { home:'Auswählen', names:'Namens' + SHY + 'übersicht', madoguchi:'Anlauf' + SHY + 'stellen', learn:'Gut zu wissen', set:'Einstel' + SHY + 'lungen' },
-  langName: { ja:'Japanisch', en:'Englisch', fr:'Französisch', de:'Deutsch', dech:'Deutsch (Schweiz)', es:'Spanisch (Spanien)', esmx:'Spanisch (Mexiko)', escl:'Spanisch (Chile)', esar:'Spanisch (Argentinien)', esuy:'Spanisch (Uruguay)', esco:'Spanisch (Kolumbien)', nl:'Niederländisch', ko:'Koreanisch', zh:'Chinesisch', zhhk:'Chinesisch (Hongkong)', it:'Italienisch', sv:'Schwedisch', pt:'Portugiesisch (Brasilien)', ptpt:'Portugiesisch (Portugal)', ar:'Arabisch', hi:'Hindi' },   // „Auf ... anzeigen“
+  langName: { ja:'Japanisch', en:'Englisch', fr:'Französisch', de:'Deutsch', dech:'Deutsch (Schweiz)', es:'Spanisch (Spanien)', esmx:'Spanisch (Mexiko)', escl:'Spanisch (Chile)', esar:'Spanisch (Argentinien)', esuy:'Spanisch (Uruguay)', esco:'Spanisch (Kolumbien)', nl:'Niederländisch', ko:'Koreanisch', zh:'Chinesisch', zhhk:'Chinesisch (Hongkong)', it:'Italienisch', sv:'Schwedisch', pt:'Portugiesisch (Brasilien)', ptpt:'Portugiesisch (Portugal)', ar:'Arabisch', hi:'Hindi', th:'Thailändisch', pl:'Polnisch', fil:'Filipino' },   // „Auf ... anzeigen“
   common: {
     ok:'OK', cancel:'Abbrechen', save:'Speichern', del:'Löschen', back:'Zurück', close:'Schließen',
     yes:'Ja', no:'Nein', add:'Hinzufügen', edit:'Ändern', next:'Weiter', prev:'Vorherige', done:'Fertig',
@@ -700,7 +700,7 @@ var dech = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Sorgen in Worte fassen und einen Schritt zur Hilfe gehen.' },
   /* 下のナビは 375px で1つ 75px ほど。長い語は SHY(やわらかいハイフン・折れたときだけ「-」が出る)で折る(hyphens:auto はドイツ語の辞書が無い端末で効かない) */
   nav: { home:'Auswählen', names:'Namens' + SHY + 'übersicht', madoguchi:'Anlauf' + SHY + 'stellen', learn:'Gut zu wissen', set:'Einstel' + SHY + 'lungen' },
-  langName: { ja:'Japanisch', en:'Englisch', fr:'Französisch', de:'Deutsch', dech:'Deutsch (Schweiz)', es:'Spanisch (Spanien)', esmx:'Spanisch (Mexiko)', escl:'Spanisch (Chile)', esar:'Spanisch (Argentinien)', esuy:'Spanisch (Uruguay)', esco:'Spanisch (Kolumbien)', nl:'Niederländisch', ko:'Koreanisch', zh:'Chinesisch', zhhk:'Chinesisch (Hongkong)', it:'Italienisch', sv:'Schwedisch', pt:'Portugiesisch (Brasilien)', ptpt:'Portugiesisch (Portugal)', ar:'Arabisch', hi:'Hindi' },   // «Auf ... anzeigen»
+  langName: { ja:'Japanisch', en:'Englisch', fr:'Französisch', de:'Deutsch', dech:'Deutsch (Schweiz)', es:'Spanisch (Spanien)', esmx:'Spanisch (Mexiko)', escl:'Spanisch (Chile)', esar:'Spanisch (Argentinien)', esuy:'Spanisch (Uruguay)', esco:'Spanisch (Kolumbien)', nl:'Niederländisch', ko:'Koreanisch', zh:'Chinesisch', zhhk:'Chinesisch (Hongkong)', it:'Italienisch', sv:'Schwedisch', pt:'Portugiesisch (Brasilien)', ptpt:'Portugiesisch (Portugal)', ar:'Arabisch', hi:'Hindi', th:'Thailändisch', pl:'Polnisch', fil:'Filipino' },   // «Auf ... anzeigen»
   common: {
     ok:'OK', cancel:'Abbrechen', save:'Speichern', del:'Löschen', back:'Zurück', close:'Schliessen',
     yes:'Ja', no:'Nein', add:'Hinzufügen', edit:'Ändern', next:'Weiter', prev:'Vorherige', done:'Fertig',
@@ -870,7 +870,7 @@ var dech = {
 var es = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Ajustes' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // «Mostrar en ...»
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // «Mostrar en ...»
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Añadir', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1041,7 +1041,7 @@ var es = {
 var esmx = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Configu' + SHY + 'ración' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar en ...”
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // “Mostrar en ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Agregar', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1213,7 +1213,7 @@ var esmx = {
 var escl = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Configu' + SHY + 'ración' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar en ...”
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // “Mostrar en ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Agregar', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1385,7 +1385,7 @@ var escl = {
 var esar = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Configu' + SHY + 'ración' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar en ...”
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // “Mostrar en ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Agregar', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1555,7 +1555,7 @@ var esar = {
 var esuy = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Configu' + SHY + 'ración' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar en ...”
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // “Mostrar en ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Agregar', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1725,7 +1725,7 @@ var esuy = {
 var esco = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Poner en palabras lo que te preocupa y dar un paso hacia la ayuda.' },
   nav: { home:'Elegir', names:'Guía de nombres', madoguchi:'Dónde consultar', learn:'Conviene saber', set:'Configu' + SHY + 'ración' },
-  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar en ...”
+  langName: { ja:'japonés', en:'inglés', fr:'francés', de:'alemán', dech:'alemán (Suiza)', es:'español (España)', esmx:'español (México)', escl:'español (Chile)', esar:'español (Argentina)', esuy:'español (Uruguay)', esco:'español (Colombia)', nl:'neerlandés', ko:'coreano', zh:'chino', zhhk:'chino (Hong Kong)', it:'italiano', sv:'sueco', pt:'portugués (Brasil)', ptpt:'portugués (Portugal)', ar:'árabe', hi:'hindi', th:'tailandés', pl:'polaco', fil:'filipino' },   // “Mostrar en ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Borrar', back:'Atrás', close:'Cerrar',
     yes:'Sí', no:'No', add:'Agregar', edit:'Cambiar', next:'Siguiente', prev:'Anterior', done:'Listo',
@@ -1896,7 +1896,7 @@ var esco = {
 var nl = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Zet in woorden waar je mee zit, en zet een stap naar hulp.' },
   nav: { home:'Kiezen', names:'Namen' + SHY + 'wijzer', madoguchi:'Hulp vinden', learn:'Goed om te weten', set:'Instel' + SHY + 'lingen' },
-  langName: { ja:'Japans', en:'Engels', fr:'Frans', de:'Duits', dech:'Duits (Zwitserland)', es:'Spaans (Spanje)', esmx:'Spaans (Mexico)', escl:'Spaans (Chili)', esar:'Spaans (Argentinië)', esuy:'Spaans (Uruguay)', esco:'Spaans (Colombia)', nl:'Nederlands', ko:'Koreaans', zh:'Chinees', zhhk:'Chinees (Hongkong)', it:'Italiaans', sv:'Zweeds', pt:'Portugees (Brazilië)', ptpt:'Portugees (Portugal)', ar:'Arabisch', hi:'Hindi' },   // ‘Tonen in het ...’
+  langName: { ja:'Japans', en:'Engels', fr:'Frans', de:'Duits', dech:'Duits (Zwitserland)', es:'Spaans (Spanje)', esmx:'Spaans (Mexico)', escl:'Spaans (Chili)', esar:'Spaans (Argentinië)', esuy:'Spaans (Uruguay)', esco:'Spaans (Colombia)', nl:'Nederlands', ko:'Koreaans', zh:'Chinees', zhhk:'Chinees (Hongkong)', it:'Italiaans', sv:'Zweeds', pt:'Portugees (Brazilië)', ptpt:'Portugees (Portugal)', ar:'Arabisch', hi:'Hindi', th:'Thai', pl:'Pools', fil:'Filipijns' },   // ‘Tonen in het ...’
   common: {
     ok:'OK', cancel:'Annuleren', save:'Bewaren', del:'Wissen', back:'Terug', close:'Sluiten',
     yes:'Ja', no:'Nee', add:'Toevoegen', edit:'Wijzigen', next:'Volgende', prev:'Vorige', done:'Klaar',
@@ -2067,7 +2067,7 @@ var nl = {
 var ko = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'어려움을 말로 정리하고, 상담으로 한 걸음 나아가요.' },
   nav: { home:'고르기', names:'이름 안내', madoguchi:'상담 창구', learn:'알아 두기', set:'설정' },
-  langName: { ja:'일본어', en:'영어', fr:'프랑스어', de:'독일어', dech:'독일어(스위스)', es:'스페인어(스페인)', esmx:'스페인어(멕시코)', escl:'스페인어(칠레)', esar:'스페인어(아르헨티나)', esuy:'스페인어(우루과이)', esco:'스페인어(콜롬비아)', nl:'네덜란드어', ko:'한국어', zh:'중국어', zhhk:'중국어(홍콩)', it:'이탈리아어', sv:'스웨덴어', pt:'포르투갈어(브라질)', ptpt:'포르투갈어(포르투갈)', ar:'아랍어', hi:'힌디어' },   // ‘…로 보기’(どれも 어 で終わるので 로)
+  langName: { ja:'일본어', en:'영어', fr:'프랑스어', de:'독일어', dech:'독일어(스위스)', es:'스페인어(스페인)', esmx:'스페인어(멕시코)', escl:'스페인어(칠레)', esar:'스페인어(아르헨티나)', esuy:'스페인어(우루과이)', esco:'스페인어(콜롬비아)', nl:'네덜란드어', ko:'한국어', zh:'중국어', zhhk:'중국어(홍콩)', it:'이탈리아어', sv:'스웨덴어', pt:'포르투갈어(브라질)', ptpt:'포르투갈어(포르투갈)', ar:'아랍어', hi:'힌디어', th:'태국어', pl:'폴란드어', fil:'필리핀어' },   // ‘…로 보기’(どれも 어 で終わるので 로)
   common: {
     ok:'확인', cancel:'취소', save:'저장', del:'지우기', back:'뒤로', close:'닫기',
     yes:'예', no:'아니요', add:'추가', edit:'고치기', next:'다음', prev:'이전', done:'완료',
@@ -2239,7 +2239,7 @@ var ko = {
 var zh = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'把困擾說出來，朝諮詢踏出一步。' },
   nav: { home:'選擇', names:'名稱指引', madoguchi:'諮詢窗口', learn:'先了解', set:'設定' },
-  langName: { ja:'日文', en:'英文', fr:'法文', de:'德文', dech:'德文（瑞士）', es:'西班牙文（西班牙）', esmx:'西班牙文（墨西哥）', escl:'西班牙文（智利）', esar:'西班牙文（阿根廷）', esuy:'西班牙文（烏拉圭）', esco:'西班牙文（哥倫比亞）', nl:'荷蘭文', ko:'韓文', zh:'中文', zhhk:'中文（香港）', it:'義大利文', sv:'瑞典文', pt:'葡萄牙文（巴西）', ptpt:'葡萄牙文（葡萄牙）', ar:'阿拉伯文', hi:'印地語' },   // 「以…顯示」
+  langName: { ja:'日文', en:'英文', fr:'法文', de:'德文', dech:'德文（瑞士）', es:'西班牙文（西班牙）', esmx:'西班牙文（墨西哥）', escl:'西班牙文（智利）', esar:'西班牙文（阿根廷）', esuy:'西班牙文（烏拉圭）', esco:'西班牙文（哥倫比亞）', nl:'荷蘭文', ko:'韓文', zh:'中文', zhhk:'中文（香港）', it:'義大利文', sv:'瑞典文', pt:'葡萄牙文（巴西）', ptpt:'葡萄牙文（葡萄牙）', ar:'阿拉伯文', hi:'印地語', th:'泰文', pl:'波蘭文', fil:'菲律賓文' },   // 「以…顯示」
   common: {
     ok:'確定', cancel:'取消', save:'儲存', del:'刪除', back:'返回', close:'關閉',
     yes:'是', no:'否', add:'新增', edit:'修改', next:'下一步', prev:'上一步', done:'完成',
@@ -2409,7 +2409,7 @@ var zh = {
 var zhhk = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'把困擾說出來，朝諮詢踏出一步。' },
   nav: { home:'選擇', names:'名稱指引', madoguchi:'諮詢服務', learn:'先了解', set:'設定' },
-  langName: { ja:'日文', en:'英文', fr:'法文', de:'德文', dech:'德文（瑞士）', es:'西班牙文（西班牙）', esmx:'西班牙文（墨西哥）', escl:'西班牙文（智利）', esar:'西班牙文（阿根廷）', esuy:'西班牙文（烏拉圭）', esco:'西班牙文（哥倫比亞）', nl:'荷蘭文', ko:'韓文', zh:'中文（臺灣）', zhhk:'中文（香港）', it:'義大利文', sv:'瑞典文', pt:'葡萄牙文（巴西）', ptpt:'葡萄牙文（葡萄牙）', ar:'阿拉伯文', hi:'印地語' },   // 「以…顯示」
+  langName: { ja:'日文', en:'英文', fr:'法文', de:'德文', dech:'德文（瑞士）', es:'西班牙文（西班牙）', esmx:'西班牙文（墨西哥）', escl:'西班牙文（智利）', esar:'西班牙文（阿根廷）', esuy:'西班牙文（烏拉圭）', esco:'西班牙文（哥倫比亞）', nl:'荷蘭文', ko:'韓文', zh:'中文（臺灣）', zhhk:'中文（香港）', it:'義大利文', sv:'瑞典文', pt:'葡萄牙文（巴西）', ptpt:'葡萄牙文（葡萄牙）', ar:'阿拉伯文', hi:'印地語', th:'泰文', pl:'波蘭文', fil:'菲律賓文' },   // 「以…顯示」
   common: {
     ok:'確定', cancel:'取消', save:'儲存', del:'刪除', back:'返回', close:'關閉',
     yes:'是', no:'否', add:'新增', edit:'修改', next:'下一步', prev:'上一步', done:'完成',
@@ -2590,7 +2590,7 @@ var NB = String.fromCharCode(160);
 var it = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Metti in parole quello che ti preoccupa e fai un passo verso l\'aiuto.' },
   nav: { home:'Scegli', names:'Guida ai nomi', madoguchi:'Dove chiedere', learn:'Da sapere', set:'Impo' + SHY + 'stazioni' },
-  langName: { ja:'giapponese', en:'inglese', fr:'francese', de:'tedesco', dech:'tedesco (Svizzera)', es:'spagnolo (Spagna)', esmx:'spagnolo (Messico)', escl:'spagnolo (Cile)', esar:'spagnolo (Argentina)', esuy:'spagnolo (Uruguay)', esco:'spagnolo (Colombia)', nl:'olandese', ko:'coreano', zh:'cinese', zhhk:'cinese (Hong Kong)', it:'italiano', sv:'svedese', pt:'portoghese (Brasile)', ptpt:'portoghese (Portogallo)', ar:'arabo', hi:'hindi' },   // «Mostra in ...»
+  langName: { ja:'giapponese', en:'inglese', fr:'francese', de:'tedesco', dech:'tedesco (Svizzera)', es:'spagnolo (Spagna)', esmx:'spagnolo (Messico)', escl:'spagnolo (Cile)', esar:'spagnolo (Argentina)', esuy:'spagnolo (Uruguay)', esco:'spagnolo (Colombia)', nl:'olandese', ko:'coreano', zh:'cinese', zhhk:'cinese (Hong Kong)', it:'italiano', sv:'svedese', pt:'portoghese (Brasile)', ptpt:'portoghese (Portogallo)', ar:'arabo', hi:'hindi', th:'thailandese', pl:'polacco', fil:'filippino' },   // «Mostra in ...»
   common: {
     ok:'OK', cancel:'Annulla', save:'Salva', del:'Cancella', back:'Indietro', close:'Chiudi',
     yes:'Sì', no:'No', add:'Aggiungi', edit:'Modifica', next:'Avanti', prev:'Precedente', done:'Fatto',
@@ -2761,7 +2761,7 @@ var it = {
 var sv = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Sätt ord på det som är svårt och ta ett steg mot att få hjälp.' },
   nav: { home:'Välj', names:'Namn' + SHY + 'guide', madoguchi:'Få hjälp', learn:'Bra att veta', set:'Inställ' + SHY + 'ningar' },
-  langName: { ja:'japanska', en:'engelska', fr:'franska', de:'tyska', dech:'tyska (Schweiz)', es:'spanska (Spanien)', esmx:'spanska (Mexiko)', escl:'spanska (Chile)', esar:'spanska (Argentina)', esuy:'spanska (Uruguay)', esco:'spanska (Colombia)', nl:'nederländska', ko:'koreanska', zh:'kinesiska', zhhk:'kinesiska (Hongkong)', it:'italienska', sv:'svenska', pt:'portugisiska (Brasilien)', ptpt:'portugisiska (Portugal)', ar:'arabiska', hi:'hindi' },   // ”Visa på ...”
+  langName: { ja:'japanska', en:'engelska', fr:'franska', de:'tyska', dech:'tyska (Schweiz)', es:'spanska (Spanien)', esmx:'spanska (Mexiko)', escl:'spanska (Chile)', esar:'spanska (Argentina)', esuy:'spanska (Uruguay)', esco:'spanska (Colombia)', nl:'nederländska', ko:'koreanska', zh:'kinesiska', zhhk:'kinesiska (Hongkong)', it:'italienska', sv:'svenska', pt:'portugisiska (Brasilien)', ptpt:'portugisiska (Portugal)', ar:'arabiska', hi:'hindi', th:'thailändska', pl:'polska', fil:'filipino' },   // ”Visa på ...”
   common: {
     ok:'OK', cancel:'Avbryt', save:'Spara', del:'Radera', back:'Tillbaka', close:'Stäng',
     yes:'Ja', no:'Nej', add:'Lägg till', edit:'Ändra', next:'Nästa', prev:'Föregående', done:'Klart',
@@ -2932,7 +2932,7 @@ var sv = {
 var pt = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Coloque em palavras o que está difícil e dê um passo para buscar ajuda.' },
   nav: { home:'Escolher', names:'Guia de nomes', madoguchi:'Ajuda', learn:'Bom saber', set:'Configu' + SHY + 'rações' },
-  langName: { ja:'japonês', en:'inglês', fr:'francês', de:'alemão', dech:'alemão (Suíça)', es:'espanhol (Espanha)', esmx:'espanhol (México)', escl:'espanhol (Chile)', esar:'espanhol (Argentina)', esuy:'espanhol (Uruguai)', esco:'espanhol (Colômbia)', nl:'holandês', ko:'coreano', zh:'chinês', zhhk:'chinês (Hong Kong)', it:'italiano', sv:'sueco', pt:'português (Brasil)', ptpt:'português (Portugal)', ar:'árabe', hi:'hindi' },   // “Mostrar em ...”
+  langName: { ja:'japonês', en:'inglês', fr:'francês', de:'alemão', dech:'alemão (Suíça)', es:'espanhol (Espanha)', esmx:'espanhol (México)', escl:'espanhol (Chile)', esar:'espanhol (Argentina)', esuy:'espanhol (Uruguai)', esco:'espanhol (Colômbia)', nl:'holandês', ko:'coreano', zh:'chinês', zhhk:'chinês (Hong Kong)', it:'italiano', sv:'sueco', pt:'português (Brasil)', ptpt:'português (Portugal)', ar:'árabe', hi:'hindi', th:'tailandês', pl:'polonês', fil:'filipino' },   // “Mostrar em ...”
   common: {
     ok:'OK', cancel:'Cancelar', save:'Salvar', del:'Excluir', back:'Voltar', close:'Fechar',
     yes:'Sim', no:'Não', add:'Adicionar', edit:'Editar', next:'Próximo', prev:'Anterior', done:'Concluir',
@@ -3103,7 +3103,7 @@ var pt = {
 var ptpt = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Ponha em palavras o que está difícil e dê um passo para procurar ajuda.' },
   nav: { home:'Escolher', names:'Guia de nomes', madoguchi:'Ajuda', learn:'Bom saber', set:'Defini' + SHY + 'ções' },
-  langName: { ja:'japonês', en:'inglês', fr:'francês', de:'alemão', dech:'alemão (Suíça)', es:'espanhol (Espanha)', esmx:'espanhol (México)', escl:'espanhol (Chile)', esar:'espanhol (Argentina)', esuy:'espanhol (Uruguai)', esco:'espanhol (Colômbia)', nl:'neerlandês', ko:'coreano', zh:'chinês', zhhk:'chinês (Hong Kong)', it:'italiano', sv:'sueco', pt:'português (Brasil)', ptpt:'português (Portugal)', ar:'árabe', hi:'hindi' },   // «Mostrar em ...»
+  langName: { ja:'japonês', en:'inglês', fr:'francês', de:'alemão', dech:'alemão (Suíça)', es:'espanhol (Espanha)', esmx:'espanhol (México)', escl:'espanhol (Chile)', esar:'espanhol (Argentina)', esuy:'espanhol (Uruguai)', esco:'espanhol (Colômbia)', nl:'neerlandês', ko:'coreano', zh:'chinês', zhhk:'chinês (Hong Kong)', it:'italiano', sv:'sueco', pt:'português (Brasil)', ptpt:'português (Portugal)', ar:'árabe', hi:'hindi', th:'tailandês', pl:'polaco', fil:'filipino' },   // «Mostrar em ...»
   common: {
     ok:'OK', cancel:'Cancelar', save:'Guardar', del:'Eliminar', back:'Voltar', close:'Fechar',
     yes:'Sim', no:'Não', add:'Adicionar', edit:'Editar', next:'Seguinte', prev:'Anterior', done:'Concluir',
@@ -3274,7 +3274,7 @@ var ptpt = {
 var ar = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'صياغة ما يصعب بالكلمات، وخطوة نحو طلب المساعدة.' },
   nav: { home:'اختيار', names:'دليل الأسماء', madoguchi:'أين يُطلب العون', learn:'معلومات مفيدة', set:'الإعدادات' },
-  langName: { ja:'اليابانية', en:'الإنجليزية', fr:'الفرنسية', de:'الألمانية', dech:'الألمانية (سويسرا)', es:'الإسبانية (إسبانيا)', esmx:'الإسبانية (المكسيك)', escl:'الإسبانية (تشيلي)', esar:'الإسبانية (الأرجنتين)', esuy:'الإسبانية (الأوروغواي)', esco:'الإسبانية (كولومبيا)', nl:'الهولندية', ko:'الكورية', zh:'الصينية', zhhk:'الصينية (هونغ كونغ)', it:'الإيطالية', sv:'السويدية', pt:'البرتغالية (البرازيل)', ptpt:'البرتغالية (البرتغال)', ar:'العربية', hi:'الهندية' },   // «عرض باللغة ...»
+  langName: { ja:'اليابانية', en:'الإنجليزية', fr:'الفرنسية', de:'الألمانية', dech:'الألمانية (سويسرا)', es:'الإسبانية (إسبانيا)', esmx:'الإسبانية (المكسيك)', escl:'الإسبانية (تشيلي)', esar:'الإسبانية (الأرجنتين)', esuy:'الإسبانية (الأوروغواي)', esco:'الإسبانية (كولومبيا)', nl:'الهولندية', ko:'الكورية', zh:'الصينية', zhhk:'الصينية (هونغ كونغ)', it:'الإيطالية', sv:'السويدية', pt:'البرتغالية (البرازيل)', ptpt:'البرتغالية (البرتغال)', ar:'العربية', hi:'الهندية', th:'التايلاندية', pl:'البولندية', fil:'الفلبينية' },   // «عرض باللغة ...»
   common: {
     ok:'موافق', cancel:'إلغاء', save:'حفظ', del:'حذف', back:'رجوع', close:'إغلاق',
     yes:'نعم', no:'لا', add:'إضافة', edit:'تعديل', next:'التالي', prev:'السابق', done:'تم',
@@ -3444,7 +3444,7 @@ var ar = {
 var hi = {
   app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'अपनी परेशानी को शब्दों में रखें, और मदद की ओर एक कदम बढ़ाएं।' },
   nav: { home:'चुनें', names:'नामों की गाइड', madoguchi:'कहां पूछें', learn:'जानने लायक बातें', set:'सेटिंग्स' },
-  langName: { ja:'जापानी', en:'अंग्रेज़ी', fr:'फ़्रेंच', de:'जर्मन', dech:'जर्मन (स्विट्ज़रलैंड)', es:'स्पेनिश (स्पेन)', esmx:'स्पेनिश (मेक्सिको)', escl:'स्पेनिश (चिली)', esar:'स्पेनिश (अर्जेंटीना)', esuy:'स्पेनिश (उरुग्वे)', esco:'स्पेनिश (कोलंबिया)', nl:'डच', ko:'कोरियाई', zh:'चीनी', zhhk:'चीनी (हांगकांग)', it:'इतालवी', sv:'स्वीडिश', pt:'पुर्तगाली (ब्राज़ील)', ptpt:'पुर्तगाली (पुर्तगाल)', ar:'अरबी', hi:'हिन्दी' },   // "{lang} में दिखाएं" के लिए भाषाओं के नाम
+  langName: { ja:'जापानी', en:'अंग्रेज़ी', fr:'फ़्रेंच', de:'जर्मन', dech:'जर्मन (स्विट्ज़रलैंड)', es:'स्पेनिश (स्पेन)', esmx:'स्पेनिश (मेक्सिको)', escl:'स्पेनिश (चिली)', esar:'स्पेनिश (अर्जेंटीना)', esuy:'स्पेनिश (उरुग्वे)', esco:'स्पेनिश (कोलंबिया)', nl:'डच', ko:'कोरियाई', zh:'चीनी', zhhk:'चीनी (हांगकांग)', it:'इतालवी', sv:'स्वीडिश', pt:'पुर्तगाली (ब्राज़ील)', ptpt:'पुर्तगाली (पुर्तगाल)', ar:'अरबी', hi:'हिन्दी', th:'थाई', pl:'पोलिश', fil:'फ़िलिपीनो' },   // "{lang} में दिखाएं" के लिए भाषाओं के नाम
   common: {
     ok:'ठीक है', cancel:'रद्द करें', save:'सेव करें', del:'मिटाएं', back:'वापस', close:'बंद करें',
     yes:'हां', no:'नहीं', add:'जोड़ें', edit:'बदलें', next:'आगे', prev:'पीछे', done:'हो गया',
@@ -3610,5 +3610,794 @@ var hi = {
   }
 };
 
-window.KOMARI_I18N = { ja: ja, en: en, fr: fr, de: de, dech: dech, es: es, esmx: esmx, escl: escl, esar: esar, esuy: esuy, esco: esco, nl: nl, ko: ko, zh: zh, zhhk: zhhk, it: it, sv: sv, pt: pt, ptpt: ptpt, ar: ar, hi: hi };
+/* タイ語(th・th-TH)。TH07 表6 の案(2026-12-03)。คุณ か主語なし・ครับ/ค่ะ なし・一人称なし・กรุณา なし。ネイティブの点検なし。 */
+var th = {
+  app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'บอกเรื่องที่หนักใจเป็นคำพูด แล้วก้าวเข้าใกล้ความช่วยเหลืออีกก้าวหนึ่ง' },
+  nav: { home:'เลือก', names:'คู่มือชื่อ', madoguchi:'ที่ขอความช่วยเหลือ', learn:'ควรรู้', set:'ตั้งค่า' },
+  langName: {
+    ja: 'ภาษาญี่ปุ่น',
+    en: 'ภาษาอังกฤษ',
+    fr: 'ภาษาฝรั่งเศส',
+    de: 'ภาษาเยอรมัน',
+    dech: 'ภาษาเยอรมัน (สวิตเซอร์แลนด์)',
+    es: 'ภาษาสเปน (สเปน)',
+    esmx: 'ภาษาสเปน (เม็กซิโก)',
+    escl: 'ภาษาสเปน (ชิลี)',
+    esar: 'ภาษาสเปน (อาร์เจนตินา)',
+    esuy: 'ภาษาสเปน (อุรุกวัย)',
+    esco: 'ภาษาสเปน (โคลอมเบีย)',
+    nl: 'ภาษาดัตช์',
+    ko: 'ภาษาเกาหลี',
+    zh: 'ภาษาจีน',
+    zhhk: 'ภาษาจีน (ฮ่องกง)',
+    it: 'ภาษาอิตาลี',
+    sv: 'ภาษาสวีเดน',
+    pt: 'ภาษาโปรตุเกส (บราซิล)',
+    ptpt: 'ภาษาโปรตุเกส (โปรตุเกส)',
+    ar: 'ภาษาอาหรับ',
+    hi: 'ภาษาฮินดี',
+    th: 'ภาษาไทย',
+    pl: 'ภาษาโปแลนด์',
+    fil: 'ภาษาฟิลิปิโน'
+  },
+  common: {
+    ok: 'ตกลง',
+    cancel: 'ยกเลิก',
+    save: 'บันทึก',
+    del: 'ลบ',
+    back: 'กลับ',
+    close: 'ปิด',
+    yes: 'ใช่',
+    no: 'ไม่ใช่',
+    add: 'เพิ่ม',
+    edit: 'แก้ไข',
+    next: 'ถัดไป',
+    prev: 'ก่อนหน้า',
+    done: 'เสร็จ',
+    saved: 'บันทึกแล้ว ✓',
+    saveFail: 'บันทึกไม่ได้',
+    storageFull: 'พื้นที่เก็บข้อมูลเต็ม บันทึกไม่ได้',
+    deleted: 'ลบแล้ว',
+    delConfirm: 'ต้องการลบจริงหรือ',
+    empty: 'ยังไม่มีอะไร',
+    optional: 'ไม่ต้องกรอกทุกช่องก็ได้',
+    today: 'วันนี้',
+    photo: {
+      camera: 'ถ่ายรูป',
+      roll: 'เลือกจากรูปภาพ',
+      cropTitle: 'ครอบตัดรูป',
+      cropHint: 'ลากด้วยนิ้วหรือใช้ลูกศร แล้วปรับขนาดด้วยแถบเลื่อน',
+      zoom: 'ขนาด',
+      panUp: 'ขึ้น',
+      panDown: 'ลง',
+      panLeft: 'ซ้าย',
+      panRight: 'ขวา',
+      make: 'ใช้รูปนี้',
+      fail: 'โหลดรูปไม่ได้'
+    }
+  },
+  set: {
+    hNormal: 'การตั้งค่าทั่วไป',
+    hBackup: 'เปลี่ยนโทรศัพท์ (สำรองข้อมูล)',
+    fs: 'ขนาดตัวอักษร',
+    fsSizes: [
+      'ปกติ',
+      'ใหญ่',
+      'ใหญ่มาก'
+    ],
+    lang: 'ことば / Language',
+    theme: 'ธีม',
+    themes: [
+      'เขียว',
+      'ฟ้าอ่อน',
+      'ขาว',
+      'ดำ'
+    ],
+    bgm: 'เพลง',
+    bgms: [
+      'ไม่มี',
+      'โทนเขียว',
+      'โทนฟ้า'
+    ],
+    sound: 'เสียงเมื่อแตะ',
+    on: 'เปิด',
+    off: 'ปิด',
+    country: 'ประเทศหรือภูมิภาค',
+    countryPick: 'เลือก',
+    bkHint: 'เมื่อย้ายไปใช้โทรศัพท์เครื่องใหม่ แตะ "ส่งออก" เพื่อบันทึกไฟล์ แล้วแตะ "นำเข้า" ในเครื่องใหม่ ไฟล์นี้เก็บเฉพาะการตั้งค่า เช่น ประเทศ ภาษา และขนาดตัวอักษร คำตอบและสิ่งที่คุณเขียนไม่อยู่ในไฟล์นี้',
+    bkExport: 'ส่งออก',
+    bkImport: 'นำเข้า',
+    exported: 'ส่งออกแล้ว ✓',
+    imported: 'นำเข้าแล้ว ✓',
+    importFail: 'นำเข้าไม่ได้',
+    note: 'คำตอบและสิ่งที่คุณเขียนจะไม่ถูกบันทึก (จะหายไปเมื่อปิดแอปหรือกลับไปหน้าแรก) บันทึกไว้เฉพาะการตั้งค่า และไม่มีการส่งข้อมูลไปที่ใด',
+    privacy: 'นโยบายความเป็นส่วนตัว',
+    credit: 'พัฒนาโดยโซโยกิ (กลุ่มอาสาสมัครไม่แสวงหากำไรที่ตั้งอยู่ในประเทศญี่ปุ่น)'
+  },
+  guide: {
+    title: 'วิธีใช้',
+    step: '{n} / {m}',
+    start: 'เข้าใจแล้ว',
+    again: 'ดูอีกครั้ง',
+    countryNote: 'แอปนี้แสดงสายด่วนและข้อมูลจากหน้าของหน่วยงานรัฐ ตามประเทศหรือภูมิภาคที่คุณเลือก เปลี่ยนภายหลังได้ในการตั้งค่า',
+    countryNeed: 'เลือกประเทศหรือภูมิภาคก่อน',
+    urgent: 'ตอนนี้ลำบากมาก',
+    heads: [
+      'แอปนี้ทำอะไร',
+      'นี่ไม่ใช่การวินิจฉัย',
+      'คำตอบไม่ถูกเก็บไว้',
+      'ถ้าลำบากจนอยากหายไป'
+    ],
+    bodies: [
+      'บอกเรื่องที่หนักใจเป็นคำพูด แล้วดูว่าขอความช่วยเหลือได้ที่ไหน และดูชื่อที่ผู้เชี่ยวชาญอาจพิจารณาเมื่อคุณไปขอความช่วยเหลือ\nที่หน้าแรก เลือกข้อที่ใกล้กับเรื่องที่หนักใจที่สุด แล้วคำถามจะขึ้นมาทีละข้อ',
+      'การเห็นชื่อในที่นี้ไม่ได้หมายความว่าคุณได้รับการ "วินิจฉัย" แล้ว\nแม้ไม่มีชื่อโรค คุณก็ขอความช่วยเหลือเรื่องที่หนักใจได้ตามที่เป็นอยู่',
+      'คำตอบไม่ถูกส่งไปที่ใด และไม่ถูกเก็บไว้ในเครื่องนี้ด้วย (จะหายไปเมื่อปิดแอปหรือกลับไปหน้าแรก)\nเก็บไว้เฉพาะการตั้งค่า เช่น ภาษาและขนาดตัวอักษร',
+      'จากปุ่มบนสุดของหน้าแรก คุณดูสายด่วนที่เปิดตลอด 24 ชั่วโมงได้'
+    ]
+  },
+  screen: {
+    ui: {
+      src: '{org} "{title}" {url} (ตรวจสอบเมื่อ {date})',
+      edited: ', ดัดแปลงโดยโซโยกิ',
+      editedTr: ', ดัดแปลงและแปลโดยโซโยกิ',
+      ref: ', โซโยกิเขียนด้วยคำพูดของตัวเองโดยอิงจากหน้านี้',
+      quoted: ', ยกมาโดยโซโยกิเป็นผู้แปล',
+      quotedSame: ', ยกมา',
+      upd: ' (หน้าปรับปรุงเมื่อ {upd})',
+      updNone: ' (ไม่มีวันที่ปรับปรุงในหน้า)',
+      copy: 'คัดลอก',
+      copied: 'คัดลอกแล้ว',
+      copyFail: 'คัดลอกไม่ได้',
+      close: 'ปิด',
+      call: 'โทร {tel}',
+      text: 'ส่งข้อความถึง {tel}',
+      checked: 'ตรวจสอบเมื่อ {date} หมายเลขและเวลาอาจเปลี่ยนได้',
+      checkedOld: 'ผ่านมาเกิน 3 เดือนแล้วตั้งแต่ตรวจสอบ ลองดูหมายเลขที่หน้าของหน่วยงานนั้น',
+      soon: 'เร็ว ๆ นี้',
+      crisisBtn: 'ลำบากจนอยากหายไป',
+      crisisHead: 'ถ้าตอนนี้ลำบากมาก',
+      countryHead: 'สายด่วน: {country}'
+    },
+    home: {
+      title: 'เลือก',
+      lead: 'เลือกข้อที่ใกล้กับเรื่องที่หนักใจตอนนี้ที่สุด',
+      other: 'แม้เรื่องที่หนักใจจะไม่เหมือนข้อใดเลย คุณก็ขอความช่วยเหลือได้ตามที่เป็นอยู่',
+      labels: {
+        mood: 'อารมณ์ดิ่ง ไม่มีแรง',
+        anxiety: 'กังวลหรือตึงเครียดมาก',
+        repeat: 'หยุดเช็กหรือทำอะไรซ้ำ ๆ ได้ยาก',
+        after: 'ยังได้รับผลกระทบหลังเหตุการณ์ที่หนักหนา',
+        sleep: 'ปัญหาเรื่องการนอน',
+        eating: 'ปัญหาเรื่องการกิน',
+        habit: 'เลิกดื่ม เล่นพนัน หรือเล่นเกมได้ยาก',
+        attention: 'ปัญหาเรื่องสมาธิหรือการวางแผน',
+        social: 'ปัญหาเรื่องการเข้าสังคม กิจวัตร หรือประสาทสัมผัส',
+        reading: 'ปัญหาเรื่องการอ่าน การเขียน หรือตัวเลข',
+        wave: 'อารมณ์ขึ้นลงมาก'
+      }
+    },
+    flow: {
+      step: '{n} / {m}',
+      close: 'ปิด',
+      back: 'กลับ',
+      next: 'ถัดไป',
+      ownPh: 'เขียนเอง (หนึ่งบรรทัด ไม่บังคับ)',
+      linePh: 'หนึ่งบรรทัด (ไม่บังคับ)',
+      optional: 'ไม่ต้องเขียนอะไรก็ได้',
+      qScenes: 'เลือกสิ่งที่เกิดขึ้นบ่อย (เลือกได้หลายข้อ)',
+      qRecent: 'ครั้งล่าสุดที่เกิดขึ้นคือเมื่อไร',
+      qRecentNo: 'ช่วงไหนที่ไม่เกิดขึ้น',
+      qSince: 'เริ่มตั้งแต่เมื่อไร',
+      since: {
+        w2: '1 ถึง 2 สัปดาห์ที่ผ่านมา',
+        m1: 'ประมาณหนึ่งเดือน',
+        m6: 'ประมาณครึ่งปี',
+        y1: 'มากกว่าหนึ่งปี',
+        small: 'ตั้งแต่ยังเล็ก',
+        school: 'ตอนยังเรียนหนังสือก็มีแล้ว',
+        unknown: 'ไม่แน่ใจ'
+      },
+      qSpread: 'เกิดขึ้นที่ไหน',
+      spread: { one:'ที่เดียวหรือแบบเดียว', many:'หลายที่ (บ้าน ที่เรียนหรือที่ทำงาน นอกบ้าน)', unknown:'ไม่แน่ใจ' },
+      qDegree: 'กวนใจมากแค่ไหน',
+      degree: { bit:'นิดหน่อย', much:'ค่อนข้างมาก', very:'มากจริง ๆ (ชีวิตประจำวันไปต่อไม่ได้)', effort:'ฝืนทนอยู่ด้วยความพยายามอย่างมาก' },
+      qAsks: 'มีอะไรที่อยากให้คนที่คุณไปปรึกษาช่วยไหม (เลือกได้หลายข้อ)',
+      qOthers: 'คนรอบตัวเคยบอกไหมว่าดูต่างไปจากเดิม หรือดูเหมือนกำลังลำบาก',
+      others: { yes:'เคย', no:'ไม่เคย', unknown:'ไม่แน่ใจ' },
+      gone: 'เลือกเรื่องที่หนักใจที่หน้าแรกอีกครั้ง',
+      toHome: 'ไปหน้าแรก'
+    },
+    result: {
+      r1Head: 'เรื่องที่หนักใจ',
+      card: {
+        trouble: 'สิ่งที่ลำบากอยู่',
+        recent: 'ครั้งล่าสุดที่เกิดขึ้น',
+        recentNo: 'ช่วงที่ไม่เกิดขึ้น',
+        since: 'ตั้งแต่เมื่อไร',
+        spread: 'เกิดขึ้นที่ไหน',
+        degree: 'กระทบมากแค่ไหน',
+        others: 'สิ่งที่คนรอบตัวบอก',
+        asks: 'สิ่งที่อยากให้ช่วย'
+      },
+      cardSince: {
+        w2: '1 ถึง 2 สัปดาห์ที่ผ่านมา',
+        m1: 'ประมาณหนึ่งเดือน',
+        m6: 'ประมาณครึ่งปี',
+        y1: 'มากกว่าหนึ่งปี',
+        small: 'ตั้งแต่ยังเล็ก',
+        school: 'ตอนยังเรียนหนังสือก็มีอยู่แล้ว',
+        unknown: 'ไม่แน่ใจ'
+      },
+      cardSpread: { one:'ในสถานการณ์แบบเดียว', many:'ในหลายสถานการณ์ (บ้าน ที่เรียนหรือที่ทำงาน นอกบ้าน)', unknown:'ไม่แน่ใจ' },
+      cardDegree: { bit:'นิดหน่อย', much:'ค่อนข้างมาก', very:'มากจริง ๆ (ชีวิตประจำวันไปต่อไม่ได้)', effort:'ฝืนทนอยู่ด้วยความพยายามอย่างมาก' },
+      cardOthers: { yes:'คนรอบตัวเคยบอกว่าดูต่างไปจากเดิม หรือดูเหมือนกำลังลำบาก', no:'ไม่มีใครเคยบอก', unknown:'ไม่แน่ใจ' },
+      empty: 'ยังไม่ได้เลือก',
+      copy: 'คัดลอก',
+      show: 'แสดงตัวใหญ่',
+      read: 'อ่านออกเสียง',
+      readStop: 'หยุด',
+      copied: 'คัดลอกแล้ว หลังจากวางในแอปอื่นแล้ว ลบได้',
+      noName: 'แม้ไม่มีชื่อโรค คุณก็เล่าเรื่องที่หนักใจแบบนี้ได้',
+      mainLang: 'แสดงเป็น{lang}',
+      backLang: 'กลับไปภาษาเดิม',
+      junbi: 'เตรียมตัวก่อนไปพบด้วย "Before the Visit" (บันทึกเรื่องที่หนักใจ ลำดับเหตุการณ์ บันทึกเก่า)',
+      back: 'กลับ',
+      next: 'ถัดไป',
+      prev: 'ก่อนหน้า',
+      home: 'ไปหน้าแรก',
+      r2Head: 'ที่ขอความช่วยเหลือ',
+      meyasuHead: 'แนวทางการขอความช่วยเหลือ จากหน้าของหน่วยงานรัฐ',
+      generalHead: 'จากหน้าของหน่วยงานรัฐ',
+      yourAns: 'คำตอบที่เลือกไว้',
+      ansSince: 'ตั้งแต่เมื่อไร: {v}',
+      ansDegree: 'กวนใจมากแค่ไหน: {v}',
+      notChosen: 'ไม่ได้เลือก',
+      same: 'ถ้ารู้สึกว่าใกล้กับแนวทางนี้ ลองพิจารณาขอความช่วยเหลือ แม้ไม่แน่ใจ ถ้ากำลังลำบาก คุณก็ขอความช่วยเหลือได้',
+      winHead: 'ที่ขอความช่วยเหลือ',
+      toNames: 'ดูรายการชื่อ',
+      r3Head: 'ชื่อที่อาจถูกพิจารณาเมื่อคุณขอความช่วยเหลือ',
+      toLearn: 'อ่าน: “{h}”',
+      toLearnNote: 'มีตัวอย่างวิธีขอให้คนอื่นช่วยปรับให้ด้วย'
+    },
+    names: {
+      title: 'คู่มือชื่อ',
+      lead: 'เลือกกลุ่มเรื่องที่หนักใจ เพื่อดูรายการชื่อที่อาจถูกพิจารณาเมื่อคุณขอความช่วยเหลือ ดูได้โดยไม่ต้องตอบคำถาม',
+      back: 'กลับไปที่กลุ่ม',
+      pre: 'ชื่อเหล่านี้เป็นชื่อที่แพทย์หรือผู้เชี่ยวชาญอื่นอาจพิจารณาในที่ที่คุณไปขอความช่วยเหลือ เรื่องที่หนักใจแบบเดียวกันอาจมาจากสาเหตุได้หลายอย่าง รายการนี้ไม่ได้หมายความว่าคุณได้รับการวินิจฉัยแล้ว แม้ไปขอความช่วยเหลือแล้ว ก็อาจไม่ได้รับชื่อใดเลย',
+      howLead: 'เรื่องการให้ชื่อ (การวินิจฉัย) หน้าหนึ่งของ National Center of Neurology and Psychiatry เขียนว่า:',
+      notHere: 'อาจเป็นชื่อที่ไม่อยู่ในรายการนี้ก็ได้',
+      noDoubt: 'อย่าใช้รายการนี้เพื่อสงสัยคนรอบตัว'
+    },
+    madoguchi: { title:'ที่ขอความช่วยเหลือ', nowHead:'เมื่อตอนนี้ลำบากมาก (24 ชั่วโมง)', textHead:'ถ้าโทรลำบาก ใช้ข้อความ', dayHead:'ขอความช่วยเหลือในเวลากลางวัน' },
+    learn: { title:'ควรรู้', step:'{n} / {m}', prev:'ก่อนหน้า', next:'ถัดไป', srcHead:'แหล่งที่มา', allSrcHead:'แหล่งที่มาทั้งหมด' }
+  }
+};
+
+/* ポーランド語(pl・pl-PL)。PL07 表6 の案(2026-12-03)。ty・性の語尾なし・Pan/Pani なし・app.name は英語のまま(全部の表と同じ)。ネイティブの点検なし。 */
+var pl = {
+  app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Opisz swoje trudności słowami i zrób krok bliżej do pomocy.' },
+  nav: { home:'Wybierz', names:'Nazwy', madoguchi:'Gdzie pytać', learn:'Warto wiedzieć', set:'Ustawienia' },
+  langName: {
+    ja: 'japoński',
+    en: 'angielski',
+    fr: 'francuski',
+    de: 'niemiecki',
+    dech: 'niemiecki (Szwajcaria)',
+    es: 'hiszpański (Hiszpania)',
+    esmx: 'hiszpański (Meksyk)',
+    escl: 'hiszpański (Chile)',
+    esar: 'hiszpański (Argentyna)',
+    esuy: 'hiszpański (Urugwaj)',
+    esco: 'hiszpański (Kolumbia)',
+    nl: 'niderlandzki',
+    ko: 'koreański',
+    zh: 'chiński',
+    zhhk: 'chiński (Hongkong)',
+    it: 'włoski',
+    sv: 'szwedzki',
+    pt: 'portugalski (Brazylia)',
+    ptpt: 'portugalski (Portugalia)',
+    ar: 'arabski',
+    hi: 'hindi',
+    th: 'tajski',
+    pl: 'polski',
+    fil: 'filipiński'
+  },
+  common: {
+    ok: 'OK',
+    cancel: 'Anuluj',
+    save: 'Zapisz',
+    del: 'Usuń',
+    back: 'Wstecz',
+    close: 'Zamknij',
+    yes: 'Tak',
+    no: 'Nie',
+    add: 'Dodaj',
+    edit: 'Edytuj',
+    next: 'Dalej',
+    prev: 'Poprzednie',
+    done: 'Gotowe',
+    saved: 'Zapisano ✓',
+    saveFail: 'Nie udało się zapisać',
+    storageFull: 'Pamięć jest pełna, nie udało się zapisać',
+    deleted: 'Usunięto',
+    delConfirm: 'Na pewno usunąć?',
+    empty: 'Na razie nic tu nie ma',
+    optional: 'Nie musisz wypełniać wszystkiego.',
+    today: 'Dziś',
+    photo: {
+      camera: 'Zrób zdjęcie',
+      roll: 'Wybierz ze zdjęć',
+      cropTitle: 'Przytnij zdjęcie',
+      cropHint: 'Przesuń palcem albo użyj strzałek, a potem zmień rozmiar suwakiem.',
+      zoom: 'Rozmiar',
+      panUp: 'W górę',
+      panDown: 'W dół',
+      panLeft: 'W lewo',
+      panRight: 'W prawo',
+      make: 'Użyj tego',
+      fail: 'Nie udało się wczytać zdjęcia'
+    }
+  },
+  set: {
+    hNormal: 'Ustawienia codzienne',
+    hBackup: 'Zmiana telefonu (kopia zapasowa)',
+    fs: 'Wielkość tekstu',
+    fsSizes: [
+      'Zwykły',
+      'Duży',
+      'Bardzo duży'
+    ],
+    lang: 'ことば / Język',
+    theme: 'Motyw',
+    themes: [
+      'Zielony',
+      'Jasnoniebieski',
+      'Biały',
+      'Czarny'
+    ],
+    bgm: 'Muzyka',
+    bgms: [
+      'Bez muzyki',
+      'Zielony ton',
+      'Niebieski ton'
+    ],
+    sound: 'Dźwięk dotknięcia',
+    on: 'WŁ.',
+    off: 'WYŁ.',
+    country: 'Kraj lub region',
+    countryPick: 'Wybierz',
+    bkHint: 'Gdy przenosisz się na nowy telefon, dotknij „Eksportuj”, żeby zapisać plik, a potem dotknij „Importuj” na nowym telefonie. Plik zawiera tylko ustawienia, takie jak kraj, język i wielkość tekstu. Nie ma w nim twoich odpowiedzi ani tego, co piszesz.',
+    bkExport: 'Eksportuj',
+    bkImport: 'Importuj',
+    exported: 'Wyeksportowano ✓',
+    imported: 'Zaimportowano ✓',
+    importFail: 'Nie udało się zaimportować',
+    note: 'Twoje odpowiedzi i to, co piszesz, nie są zapisywane (znikają po zamknięciu aplikacji albo po powrocie do ekranu głównego). Zapisywane są tylko ustawienia. Nic nie jest nigdzie wysyłane.',
+    privacy: 'Polityka prywatności',
+    credit: 'Aplikację przygotowało SOYOGI, grupa wolontariuszy z Japonii działająca non-profit'
+  },
+  guide: {
+    title: 'Jak korzystać',
+    step: '{n} / {m}',
+    start: 'Rozumiem',
+    again: 'Pokaż jeszcze raz',
+    countryNote: 'Aplikacja pokazuje miejsca, gdzie można poprosić o pomoc, i informacje ze stron publicznych dla wybranego kraju lub regionu. Możesz to później zmienić w Ustawieniach.',
+    countryNeed: 'Najpierw wybierz kraj lub region',
+    urgent: 'Jest mi teraz bardzo ciężko',
+    heads: [
+      'Co robi ta aplikacja',
+      'To nie jest diagnoza',
+      'Twoje odpowiedzi nie są zapisywane',
+      'Jeśli jest ci tak źle, że chcesz zniknąć'
+    ],
+    bodies: [
+      'Opisz swoje trudności słowami i zobacz, gdzie możesz poprosić o pomoc, a także nazwy, które specjalista może sprawdzić, gdy poprosisz o pomoc.\nNa ekranie głównym wybierz to, co jest najbliższe twojej trudności. Potem pytania pojawiają się po jednym.',
+      'To, że widzisz tu nazwę, nie oznacza, że masz „diagnozę”.\nNawet bez nazwy choroby możesz poprosić o pomoc z trudnościami takimi, jakie są.',
+      'Twoje odpowiedzi nie są nigdzie wysyłane ani zapisywane na tym urządzeniu (znikają po zamknięciu aplikacji albo po powrocie do ekranu głównego).\nZapisywane są tylko ustawienia, takie jak język i wielkość tekstu.',
+      'Przyciskiem na samej górze ekranu głównego otworzysz listę miejsc, które działają całą dobę.'
+    ]
+  },
+  screen: {
+    ui: {
+      src: '{org} „{title}” {url} (sprawdzono {date})',
+      edited: ', opracowanie SOYOGI',
+      editedTr: ', opracowanie i tłumaczenie SOYOGI',
+      ref: ', tekst SOYOGI napisany własnymi słowami na podstawie tej strony',
+      quoted: ', cytat w tłumaczeniu SOYOGI',
+      quotedSame: ', cytat',
+      upd: ' (data aktualizacji strony: {upd})',
+      updNone: ' (brak daty aktualizacji na stronie)',
+      copy: 'Kopiuj',
+      copied: 'Skopiowano',
+      copyFail: 'Nie udało się skopiować',
+      close: 'Zamknij',
+      call: 'Zadzwoń: {tel}',
+      text: 'Napisz SMS: {tel}',
+      checked: 'Sprawdzono {date}. Numery i godziny mogą się zmienić.',
+      checkedOld: 'Od sprawdzenia minęły ponad 3 miesiące. Sprawdź numer na stronie instytucji.',
+      soon: 'Wkrótce',
+      crisisBtn: 'Jest mi tak źle, że chcę zniknąć',
+      crisisHead: 'Jeśli jest ci teraz bardzo ciężko',
+      countryHead: 'Gdzie szukać pomocy: {country}'
+    },
+    home: {
+      title: 'Wybierz',
+      lead: 'Wybierz to, co jest najbliższe temu, co cię teraz martwi.',
+      other: 'Nawet jeśli twoja trudność nie pasuje do żadnej z tych grup, możesz poprosić o pomoc z nią taką, jaka jest.',
+      labels: {
+        mood: 'Przygnębienie, brak energii',
+        anxiety: 'Silny niepokój lub napięcie',
+        repeat: 'Trudno przestać sprawdzać lub powtarzać',
+        after: 'Trudne przeżycie wciąż daje się we znaki',
+        sleep: 'Kłopoty ze snem',
+        eating: 'Kłopoty z jedzeniem',
+        habit: 'Trudno przestać pić, grać na pieniądze lub w gry',
+        attention: 'Kłopoty z uwagą lub planowaniem',
+        social: 'Kłopoty z kontaktami, rutyną lub bodźcami',
+        reading: 'Kłopoty z czytaniem, pisaniem lub liczeniem',
+        wave: 'Duże wahania nastroju'
+      }
+    },
+    flow: {
+      step: '{n} / {m}',
+      close: 'Zamknij',
+      back: 'Wstecz',
+      next: 'Dalej',
+      ownPh: 'Napisz po swojemu (jedna linijka, nie musisz)',
+      linePh: 'Jedna linijka (nie musisz)',
+      optional: 'Nie musisz nic pisać.',
+      qScenes: 'Wybierz, co często się zdarza (ile chcesz)',
+      qRecent: 'Kiedy ostatnio tak było?',
+      qRecentNo: 'Kiedy tak nie było?',
+      qSince: 'Od kiedy?',
+      since: {
+        w2: 'Od tygodnia lub dwóch',
+        m1: 'Od około miesiąca',
+        m6: 'Od około pół roku',
+        y1: 'Od ponad roku',
+        small: 'Od dzieciństwa',
+        school: 'Było tak już w czasach szkolnych',
+        unknown: 'Trudno powiedzieć'
+      },
+      qSpread: 'Gdzie to się dzieje?',
+      spread: { one:'Tylko w jednym rodzaju miejsc', many:'W wielu miejscach (dom, szkoła lub praca, poza domem)', unknown:'Trudno powiedzieć' },
+      qDegree: 'Jak bardzo ci to przeszkadza?',
+      degree: { bit:'Trochę', much:'Dość mocno', very:'Bardzo (codzienne życie się nie układa)', effort:'Ledwo daję radę, z dużym wysiłkiem' },
+      qAsks: 'Czy jest coś, o co chcesz poprosić osoby, z którymi rozmawiasz? (ile chcesz)',
+      qOthers: 'Czy ktoś z otoczenia zauważył u ciebie zmianę albo to, że jest ci ciężko?',
+      others: { yes:'Tak', no:'Nie', unknown:'Trudno powiedzieć' },
+      gone: 'Wybierz swoją trudność jeszcze raz na ekranie głównym.',
+      toHome: 'Na ekran główny'
+    },
+    result: {
+      r1Head: 'Moje trudności',
+      card: {
+        trouble: 'Z czym mi trudno',
+        recent: 'Kiedy ostatnio tak było',
+        recentNo: 'Kiedy tak nie było',
+        since: 'Od kiedy',
+        spread: 'Gdzie to się dzieje',
+        degree: 'Jak bardzo mi to przeszkadza',
+        others: 'Co mówią osoby z otoczenia',
+        asks: 'O co chcę poprosić'
+      },
+      cardSince: {
+        w2: 'Od tygodnia lub dwóch',
+        m1: 'Od około miesiąca',
+        m6: 'Od około pół roku',
+        y1: 'Od ponad roku',
+        small: 'Od dzieciństwa',
+        school: 'Tak było też w czasach szkolnych',
+        unknown: 'Trudno powiedzieć'
+      },
+      cardSpread: { one:'Tylko w jednym rodzaju sytuacji', many:'W wielu sytuacjach (dom, szkoła lub praca, poza domem)', unknown:'Trudno powiedzieć' },
+      cardDegree: { bit:'Trochę', much:'Dość mocno', very:'Bardzo (codzienne życie się nie układa)', effort:'Ledwo daję radę, z dużym wysiłkiem' },
+      cardOthers: { yes:'Osoby z otoczenia mówią, że coś się zmieniło albo że jest mi ciężko', no:'Nikt tak nie mówi', unknown:'Trudno powiedzieć' },
+      empty: 'Na razie nic nie wybrano.',
+      copy: 'Kopiuj',
+      show: 'Pokaż w dużym rozmiarze',
+      read: 'Czytaj na głos',
+      readStop: 'Zatrzymaj',
+      copied: 'Skopiowano. Po wklejeniu w innej aplikacji możesz to usunąć.',
+      noName: 'Nawet bez nazwy choroby możesz opowiedzieć o swoich trudnościach właśnie tak.',
+      mainLang: 'Pokaż w języku: {lang}',
+      backLang: 'Wróć do mojego języka',
+      junbi: 'Przygotuj się do wizyty w aplikacji „Before the Visit” (notatki o trudnościach, oś czasu, dawne zapiski)',
+      back: 'Wstecz',
+      next: 'Dalej',
+      prev: 'Poprzednie',
+      home: 'Na ekran główny',
+      r2Head: 'Gdzie pytać',
+      meyasuHead: 'Wskazówka ze strony instytucji publicznej: kiedy poprosić o pomoc',
+      generalHead: 'Ze stron instytucji publicznych',
+      yourAns: 'Wybrane odpowiedzi',
+      ansSince: 'Od kiedy: {v}',
+      ansDegree: 'Jak bardzo ci to przeszkadza: {v}',
+      notChosen: 'Nie wybrano',
+      same: 'Jeśli czujesz, że to jest blisko tej wskazówki, pomyśl o tym, żeby poprosić o pomoc. Nawet jeśli nie wiesz na pewno, możesz poprosić o pomoc, gdy jest ci trudno.',
+      winHead: 'Miejsca, gdzie można pytać',
+      toNames: 'Zobacz listę nazw',
+      r3Head: 'Nazwy, które mogą zostać sprawdzone, gdy poprosisz o pomoc',
+      toLearn: 'Przeczytaj: „{h}”',
+      toLearnNote: 'Są tam też przykłady, jak poprosić innych o życzliwość.'
+    },
+    names: {
+      title: 'Nazwy',
+      lead: 'Wybierz grupę trudności, żeby zobaczyć listę nazw, które mogą zostać sprawdzone, gdy poprosisz o pomoc. Możesz ją zobaczyć bez odpowiadania na pytania.',
+      back: 'Wróć do grup',
+      pre: 'To nazwy, które lekarz lub inny specjalista może sprawdzić tam, gdzie prosisz o pomoc. Ta sama trudność może mieć wiele różnych przyczyn. Ta lista nie oznacza, że masz „diagnozę”. Nawet po poproszeniu o pomoc możesz nie usłyszeć żadnej nazwy.',
+      howLead: 'O tym, jak ustala się takie nazwy, strona japońskiego National Center of Neurology and Psychiatry mówi:',
+      notHere: 'To może być też nazwa, której nie ma na tej liście.',
+      noDoubt: 'Nie używaj tej listy, żeby podejrzewać osoby wokół ciebie.'
+    },
+    madoguchi: { title:'Gdzie pytać', nowHead:'Gdy jest ci ciężko teraz (całą dobę)', textHead:'Jeśli trudno ci zadzwonić, napisz', dayHead:'Zapytaj w ciągu dnia' },
+    learn: { title:'Warto wiedzieć', step:'{n} / {m}', prev:'Poprzednie', next:'Dalej', srcHead:'Źródła', allSrcHead:'Wszystkie źródła' }
+  }
+};
+
+/* フィリピノ語(fil・fil-PH)。PH07 表6 の案(2026-12-03)。ka・mo で穏やかに(po・opo・kayo・ninyo なし)・病名と制度名は英語。ネイティブの点検なし。 */
+var fil = {
+  app: { name:'From Worries to Help - SOYOGI', short:'From Worries to Help', tagline:'Ilagay sa salita ang iyong mga alalahanin, at humakbang nang mas malapit sa tulong.' },
+  nav: { home:'Pumili', names:'Gabay sa mga pangalan', madoguchi:'Saan magtatanong', learn:'Mabuting malaman', set:'Settings' },
+  langName: {
+    ja: 'Hapon',
+    en: 'Ingles',
+    fr: 'Pranses',
+    de: 'Aleman',
+    dech: 'Aleman (Switzerland)',
+    es: 'Espanyol (Espanya)',
+    esmx: 'Espanyol (Mexico)',
+    escl: 'Espanyol (Chile)',
+    esar: 'Espanyol (Argentina)',
+    esuy: 'Espanyol (Uruguay)',
+    esco: 'Espanyol (Colombia)',
+    nl: 'Olandes',
+    ko: 'Koreano',
+    zh: 'Tsino',
+    zhhk: 'Tsino (Hong Kong)',
+    it: 'Italyano',
+    sv: 'Swedish',
+    pt: 'Portuges (Brazil)',
+    ptpt: 'Portuges (Portugal)',
+    ar: 'Arabe',
+    hi: 'Hindi',
+    th: 'Thai',
+    pl: 'Polish',
+    fil: 'Filipino'
+  },
+  common: {
+    ok: 'OK',
+    cancel: 'Kanselahin',
+    save: 'I-save',
+    del: 'Burahin',
+    back: 'Bumalik',
+    close: 'Isara',
+    yes: 'Oo',
+    no: 'Hindi',
+    add: 'Magdagdag',
+    edit: 'I-edit',
+    next: 'Susunod',
+    prev: 'Nakaraan',
+    done: 'Tapos na',
+    saved: 'Na-save ✓',
+    saveFail: 'Hindi ma-save',
+    storageFull: 'Puno na ang storage, hindi ma-save',
+    deleted: 'Nabura na',
+    delConfirm: 'Talagang buburahin ito?',
+    empty: 'Wala pang laman',
+    optional: 'Hindi mo kailangang sagutan lahat.',
+    today: 'Ngayon',
+    photo: {
+      camera: 'Kumuha ng litrato',
+      roll: 'Pumili mula sa mga litrato',
+      cropTitle: 'I-crop ang litrato',
+      cropHint: 'I-drag gamit ang daliri o gamitin ang mga arrow, saka baguhin ang laki gamit ang slider.',
+      zoom: 'Laki',
+      panUp: 'Pataas',
+      panDown: 'Pababa',
+      panLeft: 'Pakaliwa',
+      panRight: 'Pakanan',
+      make: 'Gamitin ito',
+      fail: 'Hindi ma-load ang litrato'
+    }
+  },
+  set: {
+    hNormal: 'Mga karaniwang setting',
+    hBackup: 'Paglipat ng phone (backup)',
+    fs: 'Laki ng letra',
+    fsSizes: [
+      'Karaniwan',
+      'Malaki',
+      'Napakalaki'
+    ],
+    lang: 'ことば / Language',
+    theme: 'Tema',
+    themes: [
+      'Berde',
+      'Mapusyaw na asul',
+      'Puti',
+      'Itim'
+    ],
+    bgm: 'Musika',
+    bgms: [
+      'Wala',
+      'Berdeng tunog',
+      'Asul na tunog'
+    ],
+    sound: 'Tunog ng pag-tap',
+    on: 'ON',
+    off: 'OFF',
+    country: 'Bansa o rehiyon',
+    countryPick: 'Pumili',
+    bkHint: 'Kapag lilipat ka sa bagong phone, i-tap ang "Export" para mag-save ng file, saka i-tap ang "Import" sa bagong phone. Settings lang ang laman ng file, gaya ng bansa, wika at laki ng letra. Wala rito ang mga sagot mo at anumang isinulat mo.',
+    bkExport: 'Export',
+    bkImport: 'Import',
+    exported: 'Na-export ✓',
+    imported: 'Na-import ✓',
+    importFail: 'Hindi ma-import',
+    note: 'Hindi sine-save ang mga sagot mo at ang isinusulat mo (nawawala ang mga ito kapag isinara mo ang app o bumalik ka sa Home). Settings lang ang sine-save. Walang ipinapadala kahit saan.',
+    privacy: 'Privacy policy',
+    credit: 'Gawa ng SOYOGI (isang nonprofit na volunteer group na nakabase sa Japan)'
+  },
+  guide: {
+    title: 'Paano gamitin',
+    step: '{n} / {m}',
+    start: 'Sige',
+    again: 'Ipakita ulit',
+    countryNote: 'Ipinapakita ng app ang mga help line at impormasyon mula sa mga pampublikong pahina ng bansa o rehiyong pipiliin mo. Puwede mo itong baguhin sa Settings.',
+    countryNeed: 'Pumili muna ng bansa o rehiyon',
+    urgent: 'Nahihirapan ako ngayon mismo',
+    heads: [
+      'Ano ang ginagawa ng app na ito',
+      'Hindi ito diagnosis',
+      'Hindi itinatago ang mga sagot mo',
+      'Kung sobrang bigat at gusto mo nang mawala'
+    ],
+    bodies: [
+      'Ilagay sa salita ang iyong mga alalahanin, at tingnan kung saan puwedeng humingi ng tulong at ang mga pangalang puwedeng tingnan ng isang propesyonal kapag humingi ka ng tulong.\nSa Home, piliin ang pinakamalapit sa alalahanin mo. Saka lalabas ang mga tanong nang isa-isa.',
+      'Ang makakita ng pangalan dito ay hindi nangangahulugang may "diagnosis" ka na.\nKahit walang pangalan ng sakit, puwede kang humingi ng tulong para sa alalahanin mo kung ano ito.',
+      'Hindi ipinapadala kahit saan ang mga sagot mo, at hindi rin ito sine-save sa device na ito (nawawala ang mga ito kapag isinara mo ang app o bumalik ka sa Home).\nSettings lang gaya ng wika at laki ng letra ang sine-save.',
+      'Mula sa button sa pinakaitaas ng Home, makikita mo ang mga help line na bukas nang 24 oras.'
+    ]
+  },
+  screen: {
+    ui: {
+      src: '{org} "{title}" {url} (tiningnan noong {date})',
+      edited: ', inangkop ng SOYOGI',
+      editedTr: ', inangkop at isinalin ng SOYOGI',
+      ref: ', isinulat ng SOYOGI sa sarili nitong salita batay sa pahinang ito',
+      quoted: ', sinipi sa salin ng SOYOGI',
+      quotedSame: ', sinipi',
+      upd: ' (na-update ang pahina noong {upd})',
+      updNone: ' (walang petsa ng update sa pahina)',
+      copy: 'Kopyahin',
+      copied: 'Nakopya',
+      copyFail: 'Hindi makopya',
+      close: 'Isara',
+      call: 'Tumawag sa {tel}',
+      text: 'Mag-text sa {tel}',
+      checked: 'Tiningnan noong {date}. Puwedeng magbago ang mga numero at oras.',
+      checkedOld: 'Mahigit 3 buwan na mula nang tingnan ito. Pakitingnan ang numero sa pahina ng pinagmulan.',
+      soon: 'Malapit na',
+      crisisBtn: 'Sobrang bigat, gusto ko nang mawala',
+      crisisHead: 'Kung nahihirapan ka ngayon mismo',
+      countryHead: 'Mga help line: {country}'
+    },
+    home: {
+      title: 'Pumili',
+      lead: 'Piliin ang pinakamalapit sa bumabagabag sa iyo ngayon.',
+      other: 'Kahit hindi tugma sa alinman dito ang alalahanin mo, puwede kang humingi ng tulong para rito kung ano ito.',
+      labels: {
+        mood: 'Malungkot, walang gana',
+        anxiety: 'Matinding pag-aalala o kaba',
+        repeat: 'Hirap tumigil sa pag-check o pag-uulit',
+        after: 'Apektado pa rin pagkatapos ng mabigat na karanasan',
+        sleep: 'Problema sa pagtulog',
+        eating: 'Problema sa pagkain',
+        habit: 'Hirap tumigil sa pag-inom, pagsusugal o paglalaro',
+        attention: 'Problema sa pagtuon ng pansin o pagpaplano',
+        social: 'Problema sa pakikisama, mga routine o mga pandama',
+        reading: 'Problema sa pagbasa, pagsulat o mga numero',
+        wave: 'Malalaking taas at baba ng mood'
+      }
+    },
+    flow: {
+      step: '{n} / {m}',
+      close: 'Isara',
+      back: 'Bumalik',
+      next: 'Susunod',
+      ownPh: 'Isulat ang sarili mo (isang linya, hindi kailangan)',
+      linePh: 'Isang linya (hindi kailangan)',
+      optional: 'Hindi mo kailangang magsulat.',
+      qScenes: 'Piliin ang madalas mangyari (kahit ilan)',
+      qRecent: 'Kailan ito nangyari kamakailan?',
+      qRecentNo: 'Kailan ito hindi nangyari?',
+      qSince: 'Mula kailan?',
+      since: {
+        w2: 'Nitong nakaraang 1 hanggang 2 linggo',
+        m1: 'Mga isang buwan',
+        m6: 'Mga kalahating taon',
+        y1: 'Mahigit isang taon',
+        small: 'Mula noong maliit pa ako',
+        school: 'Nandoon na rin noong nag-aaral ako',
+        unknown: 'Hindi ako sigurado'
+      },
+      qSpread: 'Saan ito nangyayari?',
+      spread: { one:'Sa isang uri lang ng lugar', many:'Sa maraming lugar (bahay, paaralan o trabaho, labas)', unknown:'Hindi ako sigurado' },
+      qDegree: 'Gaano ka ito naaabala?',
+      degree: { bit:'Kaunti', much:'Medyo marami', very:'Sobra (hindi na umaandar ang araw-araw na buhay)', effort:'Kumakapit na lang ako sa sobrang pagsisikap' },
+      qAsks: 'May gusto ka bang gawin ng mga taong kakausapin mo? (kahit ilan)',
+      qOthers: 'May nagsabi na ba sa paligid mo na parang iba ka kaysa dati, o parang nahihirapan ka?',
+      others: { yes:'Oo', no:'Wala', unknown:'Hindi ako sigurado' },
+      gone: 'Piliin ulit ang alalahanin mo sa Home.',
+      toHome: 'Pumunta sa Home'
+    },
+    result: {
+      r1Head: 'Ang mga alalahanin ko',
+      card: {
+        trouble: 'Ang pinahihirapan ko',
+        recent: 'Isang pagkakataon kamakailan na nangyari ito',
+        recentNo: 'Isang pagkakataon na hindi ito nangyari',
+        since: 'Mula kailan',
+        spread: 'Saan ito nangyayari',
+        degree: 'Gaano ako naaapektuhan',
+        others: 'Ang sinabi ng mga tao sa paligid ko',
+        asks: 'Ang gusto ko'
+      },
+      cardSince: {
+        w2: 'Nitong nakaraang 1 hanggang 2 linggo',
+        m1: 'Mga isang buwan',
+        m6: 'Mga kalahating taon',
+        y1: 'Mahigit isang taon',
+        small: 'Mula noong maliit pa ako',
+        school: 'Nandoon na rin noong nag-aaral ako',
+        unknown: 'Hindi sigurado'
+      },
+      cardSpread: { one:'Sa isang uri lang ng sitwasyon', many:'Sa maraming sitwasyon (bahay, paaralan o trabaho, labas)', unknown:'Hindi sigurado' },
+      cardDegree: { bit:'Kaunti', much:'Medyo marami', very:'Sobra (hindi na umaandar ang araw-araw na buhay)', effort:'Kumakapit na lang sa sobrang pagsisikap' },
+      cardOthers: { yes:'Sinabi ng mga tao na parang iba ako kaysa dati o parang nahihirapan ako', no:'Walang nagsabi nang ganoon', unknown:'Hindi sigurado' },
+      empty: 'Wala pang napili.',
+      copy: 'Kopyahin',
+      show: 'Ipakita nang malaki',
+      read: 'Basahin nang malakas',
+      readStop: 'Itigil',
+      copied: 'Nakopya na. Pagkatapos mong i-paste sa ibang app, puwede mo na itong burahin.',
+      noName: 'Kahit walang pangalan ng sakit, puwede mong ibahagi ang mga alalahanin mo nang ganito.',
+      mainLang: 'Ipakita sa {lang}',
+      backLang: 'Bumalik sa wika ko',
+      junbi: 'Maghanda para sa pagpunta gamit ang "Before the Visit" (mga tala tungkol sa alalahanin mo, timeline, mga lumang record)',
+      back: 'Bumalik',
+      next: 'Susunod',
+      prev: 'Nakaraan',
+      home: 'Pumunta sa Home',
+      r2Head: 'Saan magtatanong',
+      meyasuHead: 'Isang gabay sa paghingi ng tulong, mula sa pahina ng isang pampublikong institusyon',
+      generalHead: 'Mula sa mga pahina ng mga pampublikong institusyon',
+      yourAns: 'Ang mga sagot na pinili mo',
+      ansSince: 'Mula kailan: {v}',
+      ansDegree: 'Gaano ka ito naaabala: {v}',
+      notChosen: 'Hindi pinili',
+      same: 'Kung pakiramdam mo ay malapit ito sa gabay, pag-isipang humingi ng tulong. Kahit hindi ka sigurado, puwede kang magtanong kung nahihirapan ka.',
+      winHead: 'Mga lugar na mapagtatanungan',
+      toNames: 'Tingnan ang listahan ng mga pangalan',
+      r3Head: 'Mga pangalang puwedeng tingnan kapag humingi ka ng tulong',
+      toLearn: 'Basahin: “{h}”',
+      toLearnNote: 'May mga halimbawa rin ito kung paano hilingin sa iba na maging mabait sa iyo.'
+    },
+    names: {
+      title: 'Gabay sa mga pangalan',
+      lead: 'Pumili ng grupo ng alalahanin para makita ang listahan ng mga pangalang puwedeng tingnan kapag humingi ka ng tulong. Makikita mo ito nang hindi sumasagot sa anumang tanong.',
+      back: 'Bumalik sa mga grupo',
+      pre: 'Ito ang mga pangalang puwedeng tingnan ng doktor o ibang propesyonal sa lugar kung saan ka hihingi ng tulong. Iba-iba ang puwedeng pinagmulan ng parehong alalahanin. Hindi ibig sabihin ng listahang ito na may "diagnosis" ka na. Kahit humingi ka na ng tulong, puwedeng walang ibigay na pangalan sa iyo.',
+      howLead: 'Tungkol sa kung paano ibinibigay ang mga pangalan (diagnosis), sinasabi ng isang pahina ng National Center of Neurology and Psychiatry:',
+      notHere: 'Puwede ring wala sa listahang ito ang pangalan.',
+      noDoubt: 'Huwag gamitin ang listahang ito para pagdudahan ang mga tao sa paligid mo.'
+    },
+    madoguchi: { title:'Saan magtatanong', nowHead:'Kung nahihirapan ka ngayon mismo (24 oras)', textHead:'Kung mahirap tumawag, mag-text', dayHead:'Magtanong sa araw' },
+    learn: { title:'Mabuting malaman', step:'{n} / {m}', prev:'Nakaraan', next:'Susunod', srcHead:'Mga pinagmulan', allSrcHead:'Lahat ng pinagmulan' }
+  }
+};
+
+window.KOMARI_I18N = { ja: ja, en: en, fr: fr, de: de, dech: dech, es: es, esmx: esmx, escl: escl, esar: esar, esuy: esuy, esco: esco, nl: nl, ko: ko, zh: zh, zhhk: zhhk, it: it, sv: sv, pt: pt, ptpt: ptpt, ar: ar, hi: hi, th: th, pl: pl, fil: fil };
 })();
