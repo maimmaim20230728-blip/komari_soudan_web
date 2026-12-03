@@ -57,7 +57,9 @@ window.KOMARI_DATA = {
   "uy",
   "th",
   "pl",
-  "ph"
+  "ph",
+  "tr",
+  "idn"
  ],
  "c": {
   "jp": {
@@ -86,7 +88,9 @@ window.KOMARI_DATA = {
     "hi": "जापान",
     "th": "ญี่ปุ่น",
     "pl": "Japonia",
-    "fil": "Japan"
+    "fil": "Japan",
+    "tr": "Japonya",
+    "idn": "Jepang"
    },
    "langs": [
     "ja",
@@ -3217,7 +3221,9 @@ window.KOMARI_DATA = {
     "hi": "संयुक्त राज्य अमेरिका",
     "th": "สหรัฐอเมริกา",
     "pl": "Stany Zjednoczone",
-    "fil": "United States"
+    "fil": "United States",
+    "tr": "Amerika Birleşik Devletleri",
+    "idn": "Amerika Serikat"
    },
    "langs": [
     "en"
@@ -4951,7 +4957,9 @@ window.KOMARI_DATA = {
     "hi": "फ़्रांस",
     "th": "ฝรั่งเศส",
     "pl": "Francja",
-    "fil": "France"
+    "fil": "France",
+    "tr": "Fransa",
+    "idn": "Prancis"
    },
    "langs": [
     "fr",
@@ -8351,7 +8359,9 @@ window.KOMARI_DATA = {
     "hi": "जर्मनी",
     "th": "เยอรมนี",
     "pl": "Niemcy",
-    "fil": "Germany"
+    "fil": "Germany",
+    "tr": "Almanya",
+    "idn": "Jerman"
    },
    "langs": [
     "de",
@@ -11789,7 +11799,9 @@ window.KOMARI_DATA = {
     "hi": "स्पेन",
     "th": "สเปน",
     "pl": "Hiszpania",
-    "fil": "Spain"
+    "fil": "Spain",
+    "tr": "İspanya",
+    "idn": "Spanyol"
    },
    "langs": [
     "es",
@@ -14788,7 +14800,9 @@ window.KOMARI_DATA = {
     "hi": "नीदरलैंड",
     "th": "เนเธอร์แลนด์",
     "pl": "Niderlandy",
-    "fil": "Netherlands"
+    "fil": "Netherlands",
+    "tr": "Hollanda",
+    "idn": "Belanda"
    },
    "langs": [
     "nl",
@@ -17790,7 +17804,9 @@ window.KOMARI_DATA = {
     "hi": "दक्षिण कोरिया",
     "th": "เกาหลีใต้",
     "pl": "Korea Południowa",
-    "fil": "South Korea"
+    "fil": "South Korea",
+    "tr": "Güney Kore",
+    "idn": "Korea Selatan"
    },
    "langs": [
     "ko",
@@ -20966,7 +20982,9 @@ window.KOMARI_DATA = {
     "hi": "ताइवान",
     "th": "ไต้หวัน",
     "pl": "Tajwan",
-    "fil": "Taiwan"
+    "fil": "Taiwan",
+    "tr": "Tayvan",
+    "idn": "Taiwan"
    },
    "langs": [
     "zh",
@@ -23942,7 +23960,9 @@ window.KOMARI_DATA = {
     "hi": "इटली",
     "th": "อิตาลี",
     "pl": "Włochy",
-    "fil": "Italy"
+    "fil": "Italy",
+    "tr": "İtalya",
+    "idn": "Italia"
    },
    "langs": [
     "it",
@@ -26973,7 +26993,9 @@ window.KOMARI_DATA = {
     "hi": "स्वीडन",
     "th": "สวีเดน",
     "pl": "Szwecja",
-    "fil": "Sweden"
+    "fil": "Sweden",
+    "tr": "İsveç",
+    "idn": "Swedia"
    },
    "langs": [
     "sv",
@@ -30436,7 +30458,9 @@ window.KOMARI_DATA = {
     "hi": "ब्राज़ील",
     "th": "บราซิล",
     "pl": "Brazylia",
-    "fil": "Brazil"
+    "fil": "Brazil",
+    "tr": "Brezilya",
+    "idn": "Brasil"
    },
    "langs": [
     "pt",
@@ -33177,7 +33201,9 @@ window.KOMARI_DATA = {
     "hi": "सऊदी अरब",
     "th": "ซาอุดีอาระเบีย",
     "pl": "Arabia Saudyjska",
-    "fil": "Saudi Arabia"
+    "fil": "Saudi Arabia",
+    "tr": "Suudi Arabistan",
+    "idn": "Arab Saudi"
    },
    "langs": [
     "ar",
@@ -35157,7 +35183,9 @@ window.KOMARI_DATA = {
     "hi": "यूनाइटेड किंगडम",
     "th": "สหราชอาณาจักร",
     "pl": "Wielka Brytania",
-    "fil": "United Kingdom"
+    "fil": "United Kingdom",
+    "tr": "Birleşik Krallık",
+    "idn": "Inggris Raya"
    },
    "langs": [
     "en"
@@ -36941,7 +36969,9 @@ window.KOMARI_DATA = {
     "hi": "ऑस्ट्रेलिया",
     "th": "ออสเตรเลีย",
     "pl": "Australia",
-    "fil": "Australia"
+    "fil": "Australia",
+    "tr": "Avustralya",
+    "idn": "Australia"
    },
    "langs": [
     "en"
@@ -38601,7 +38631,9 @@ window.KOMARI_DATA = {
     "hi": "न्यूज़ीलैंड",
     "th": "นิวซีแลนด์",
     "pl": "Nowa Zelandia",
-    "fil": "New Zealand"
+    "fil": "New Zealand",
+    "tr": "Yeni Zelanda",
+    "idn": "Selandia Baru"
    },
    "langs": [
     "en"
@@ -39904,7 +39936,9 @@ window.KOMARI_DATA = {
     "hi": "आयरलैंड",
     "th": "ไอร์แลนด์",
     "pl": "Irlandia",
-    "fil": "Ireland"
+    "fil": "Ireland",
+    "tr": "İrlanda",
+    "idn": "Irlandia"
    },
    "langs": [
     "en"
@@ -41298,7 +41332,9 @@ window.KOMARI_DATA = {
     "hi": "ऑस्ट्रिया",
     "th": "ออสเตรีย",
     "pl": "Austria",
-    "fil": "Austria"
+    "fil": "Austria",
+    "tr": "Avusturya",
+    "idn": "Austria"
    },
    "langs": [
     "de",
@@ -44361,7 +44397,9 @@ window.KOMARI_DATA = {
     "hi": "कनाडा",
     "th": "แคนาดา",
     "pl": "Kanada",
-    "fil": "Canada"
+    "fil": "Canada",
+    "tr": "Kanada",
+    "idn": "Kanada"
    },
    "langs": [
     "fr",
@@ -47400,7 +47438,9 @@ window.KOMARI_DATA = {
     "hi": "पुर्तगाल",
     "th": "โปรตุเกส",
     "pl": "Portugalia",
-    "fil": "Portugal"
+    "fil": "Portugal",
+    "tr": "Portekiz",
+    "idn": "Portugal"
    },
    "langs": [
     "ptpt",
@@ -49661,7 +49701,9 @@ window.KOMARI_DATA = {
     "hi": "मेक्सिको",
     "th": "เม็กซิโก",
     "pl": "Meksyk",
-    "fil": "Mexico"
+    "fil": "Mexico",
+    "tr": "Meksika",
+    "idn": "Meksiko"
    },
    "langs": [
     "esmx",
@@ -52493,7 +52535,9 @@ window.KOMARI_DATA = {
     "hi": "सिंगापुर",
     "th": "สิงคโปร์",
     "pl": "Singapur",
-    "fil": "Singapore"
+    "fil": "Singapore",
+    "tr": "Singapur",
+    "idn": "Singapura"
    },
    "langs": [
     "en"
@@ -53675,7 +53719,9 @@ window.KOMARI_DATA = {
     "hi": "हांगकांग",
     "th": "ฮ่องกง",
     "pl": "Hongkong",
-    "fil": "Hong Kong"
+    "fil": "Hong Kong",
+    "tr": "Hong Kong",
+    "idn": "Hong Kong"
    },
    "langs": [
     "zhhk",
@@ -56208,7 +56254,9 @@ window.KOMARI_DATA = {
     "hi": "संयुक्त अरब अमीरात",
     "th": "สหรัฐอาหรับเอมิเรตส์",
     "pl": "Zjednoczone Emiraty Arabskie",
-    "fil": "United Arab Emirates"
+    "fil": "United Arab Emirates",
+    "tr": "Birleşik Arap Emirlikleri",
+    "idn": "Uni Emirat Arab"
    },
    "langs": [
     "ar",
@@ -58284,7 +58332,9 @@ window.KOMARI_DATA = {
     "hi": "चिली",
     "th": "ชิลี",
     "pl": "Chile",
-    "fil": "Chile"
+    "fil": "Chile",
+    "tr": "Şili",
+    "idn": "Cile"
    },
    "langs": [
     "escl",
@@ -60062,7 +60112,9 @@ window.KOMARI_DATA = {
     "hi": "भारत",
     "th": "อินเดีย",
     "pl": "Indie",
-    "fil": "India"
+    "fil": "India",
+    "tr": "Hindistan",
+    "idn": "India"
    },
    "langs": [
     "hi",
@@ -61749,7 +61801,9 @@ window.KOMARI_DATA = {
     "hi": "अर्जेंटीना",
     "th": "อาร์เจนตินา",
     "pl": "Argentyna",
-    "fil": "Argentina"
+    "fil": "Argentina",
+    "tr": "Arjantin",
+    "idn": "Argentina"
    },
    "langs": [
     "esar",
@@ -63895,7 +63949,9 @@ window.KOMARI_DATA = {
     "hi": "बेल्जियम",
     "th": "เบลเยียม",
     "pl": "Belgia",
-    "fil": "Belgium"
+    "fil": "Belgium",
+    "tr": "Belçika",
+    "idn": "Belgia"
    },
    "langs": [
     "nl",
@@ -68192,7 +68248,9 @@ window.KOMARI_DATA = {
     "hi": "स्विट्ज़रलैंड",
     "th": "สวิตเซอร์แลนด์",
     "pl": "Szwajcaria",
-    "fil": "Switzerland"
+    "fil": "Switzerland",
+    "tr": "İsviçre",
+    "idn": "Swiss"
    },
    "langs": [
     "dech",
@@ -72411,7 +72469,9 @@ window.KOMARI_DATA = {
     "hi": "कोलंबिया",
     "th": "โคลอมเบีย",
     "pl": "Kolumbia",
-    "fil": "Colombia"
+    "fil": "Colombia",
+    "tr": "Kolombiya",
+    "idn": "Kolombia"
    },
    "langs": [
     "esco",
@@ -74074,7 +74134,9 @@ window.KOMARI_DATA = {
     "hi": "उरुग्वे",
     "th": "อุรุกวัย",
     "pl": "Urugwaj",
-    "fil": "Uruguay"
+    "fil": "Uruguay",
+    "tr": "Uruguay",
+    "idn": "Uruguay"
    },
    "langs": [
     "esuy",
@@ -76192,7 +76254,9 @@ window.KOMARI_DATA = {
     "hi": "थाईलैंड",
     "th": "ไทย",
     "pl": "Tajlandia",
-    "fil": "Thailand"
+    "fil": "Thailand",
+    "tr": "Tayland",
+    "idn": "Thailand"
    },
    "langs": [
     "th",
@@ -77997,7 +78061,9 @@ window.KOMARI_DATA = {
     "hi": "पोलैंड",
     "th": "โปแลนด์",
     "pl": "Polska",
-    "fil": "Poland"
+    "fil": "Poland",
+    "tr": "Polonya",
+    "idn": "Polandia"
    },
    "langs": [
     "pl",
@@ -80110,7 +80176,9 @@ window.KOMARI_DATA = {
     "hi": "फ़िलीपींस",
     "th": "ฟิลิปปินส์",
     "pl": "Filipiny",
-    "fil": "Pilipinas"
+    "fil": "Pilipinas",
+    "tr": "Filipinler",
+    "idn": "Filipina"
    },
    "langs": [
     "fil",
@@ -81591,6 +81659,4082 @@ window.KOMARI_DATA = {
        "url": "https://www.officialgazette.gov.ph/downloads/2019/01jan/20190122-IRR-RA-11036-RRD.pdf",
        "kind": "fact",
        "upd": "2019-01-22"
+      }
+     },
+     "fewNote": "Only a few names could be confirmed on public health pages.",
+     "noNames": "We could not confirm names for this group on public health pages, so no list of names is shown here. You can still find places to get help in this app."
+    }
+   }
+  },
+  "tr": {
+   "id": "tr",
+   "name": {
+    "ja": "トルコ",
+    "en": "Türkiye",
+    "fr": "Turquie",
+    "de": "Türkei",
+    "dech": "Türkei",
+    "es": "Turquía",
+    "esmx": "Turquía",
+    "escl": "Turquía",
+    "esar": "Turquía",
+    "esuy": "Turquía",
+    "esco": "Turquía",
+    "nl": "Turkije",
+    "ko": "튀르키예",
+    "zh": "土耳其",
+    "zhhk": "土耳其",
+    "it": "Turchia",
+    "sv": "Turkiet",
+    "pt": "Turquia",
+    "ptpt": "Turquia",
+    "ar": "تركيا",
+    "hi": "तुर्किये",
+    "th": "ตุรกี",
+    "pl": "Turcja",
+    "fil": "Turkey",
+    "tr": "Türkiye",
+    "idn": "Turki"
+   },
+   "langs": [
+    "tr",
+    "en"
+   ],
+   "main": "tr",
+   "fallback": "tr",
+   "srcLang": "tr",
+   "freeHosts": [],
+   "adaptHosts": [],
+   "srcNote": {},
+   "factRef": true,
+   "ver": "2026-12-03",
+   "order": [
+    "mood",
+    "anxiety",
+    "repeat",
+    "after",
+    "sleep",
+    "eating",
+    "habit",
+    "attention",
+    "social",
+    "reading",
+    "wave"
+   ],
+   "links": {
+    "junbi": ""
+   },
+   "windows": [
+    {
+     "id": "tr112",
+     "band": "now",
+     "tel": "112",
+     "tel2": "",
+     "url": "https://www.112.gov.tr/hakkimizda",
+     "linkOk": false,
+     "tr": {
+      "name": "112 Acil Çağrı Merkezi",
+      "desc": "Acil durumlarda aranacak numara.",
+      "hours": "Acil durumlar için.",
+      "src": {
+       "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+       "title": "Hakkımızda",
+       "url": "https://www.112.gov.tr/hakkimizda",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "112 Acil Çağrı Merkezi",
+      "desc": "The number to call in an emergency.",
+      "hours": "For emergencies.",
+      "src": {
+       "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+       "title": "Hakkımızda",
+       "url": "https://www.112.gov.tr/hakkimizda",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+      "title": "Hakkımızda",
+      "url": "https://www.112.gov.tr/hakkimizda",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "tr183",
+     "band": "now",
+     "tel": "183",
+     "tel2": "",
+     "url": "https://www.aile.gov.tr/alo-183/alo183pages/alo-183-hizmeti/",
+     "linkOk": false,
+     "tr": {
+      "name": "ALO 183 Sosyal Destek Hattı",
+      "desc": "Aile ve Sosyal Hizmetler Bakanlığının hattı. Yurt içinden yapılan aramalar ücretsizdir. Kürtçe ve Arapça bilen personel de vardır. WhatsApp üzerinden (0 501 183 0 183) yazarak da ulaşılabilir.",
+      "hours": "7 gün 24 saat.",
+      "src": {
+       "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+       "title": "Alo 183 Hizmeti",
+       "url": "https://www.aile.gov.tr/alo-183/alo183pages/alo-183-hizmeti/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Alo 183 Social Support Line (ALO 183 Sosyal Destek Hattı)",
+      "desc": "A line of the Ministry of Family and Social Services. Calls from within Türkiye are free. Staff who speak Kurdish and Arabic are also available. You can also reach it by writing on WhatsApp (0 501 183 0 183).",
+      "hours": "Open 7 days, 24 hours.",
+      "src": {
+       "org": "Republic of Türkiye Ministry of Family and Social Services",
+       "title": "Alo 183 Hizmeti",
+       "url": "https://www.aile.gov.tr/alo-183/alo183pages/alo-183-hizmeti/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+      "title": "Alo 183 Hizmeti",
+      "url": "https://www.aile.gov.tr/alo-183/alo183pages/alo-183-hizmeti/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "trahekim",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+     "linkOk": false,
+     "tr": {
+      "name": "Aile hekimi",
+      "desc": "Herkese, yaş ya da hastalık ayrımı yapmadan birinci basamak sağlık hizmeti verir. Gerekirse sizi uygun yere yönlendirir.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+       "title": "Aile Hekiminin Tanımı (Internet Archive kopyası, 2025)",
+       "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Family physician (Aile hekimi)",
+      "desc": "Gives first-level health care to everyone, whatever their age or illness. If needed, they will direct you to the right place.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+       "title": "Aile Hekiminin Tanımı (Internet Archive copy, 2025)",
+       "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+      "title": "Aile Hekiminin Tanımı (Internet Archive kopyası, 2025)",
+      "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "trmhrs",
+     "band": "day",
+     "tel": "182",
+     "tel2": "",
+     "url": "https://web.archive.org/web/20261110085809/https://www.mhrs.gov.tr/",
+     "linkOk": false,
+     "tr": {
+      "name": "Merkezi Hekim Randevu Sistemi (MHRS)",
+      "desc": "Hastane ve hekim randevusu: mobil uygulama, web ya da 182 numaralı hat.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Merkezi Hekim Randevu Sistemi (MHRS) (Internet Archive kopyası, 2026)",
+       "url": "https://web.archive.org/web/20261110085809/https://www.mhrs.gov.tr/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Merkezi Hekim Randevu Sistemi (MHRS)",
+      "desc": "Appointments with hospitals and doctors: through the mobile app, the website or the 182 line.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Merkezi Hekim Randevu Sistemi (MHRS) (Internet Archive copy, 2026)",
+       "url": "https://web.archive.org/web/20261110085809/https://www.mhrs.gov.tr/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Sağlık Bakanlığı",
+      "title": "Merkezi Hekim Randevu Sistemi (MHRS) (Internet Archive kopyası, 2026)",
+      "url": "https://web.archive.org/web/20261110085809/https://www.mhrs.gov.tr/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "tr191",
+     "band": "day",
+     "tel": "191",
+     "tel2": "",
+     "url": "https://alo191.saglik.gov.tr/TR-100479/alo-191-uyusturucu-ile-mucadele-danisma-ve-destek-hatti-nedir.html",
+     "linkOk": false,
+     "tr": {
+      "name": "ALO 191 Uyuşturucu ile Mücadele Danışma ve Destek Hattı",
+      "desc": "Uyuşturucu konusunda danışma ve destek hizmeti verilen, gerektiğinde kişiye uygun yönlendirme yapılan hat. Sabit hatlardan ücretsizdir.",
+      "hours": "7 gün 24 saat.",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "ALO 191 Uyuşturucu İle Mücadele Danışma ve Destek Hattı Nedir?",
+       "url": "https://alo191.saglik.gov.tr/TR-100479/alo-191-uyusturucu-ile-mucadele-danisma-ve-destek-hatti-nedir.html",
+       "kind": "fact",
+       "upd": "2023-11-02"
+      }
+     },
+     "en": {
+      "name": "ALO 191 Uyuşturucu ile Mücadele Danışma ve Destek Hattı",
+      "desc": "A line that gives advice and support about drugs and, where needed, refers people to suitable services. Free from landlines.",
+      "hours": "Open 7 days, 24 hours.",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "ALO 191 Uyuşturucu İle Mücadele Danışma ve Destek Hattı Nedir?",
+       "url": "https://alo191.saglik.gov.tr/TR-100479/alo-191-uyusturucu-ile-mucadele-danisma-ve-destek-hatti-nedir.html",
+       "kind": "fact",
+       "upd": "2023-11-02"
+      }
+     },
+     "src": {
+      "org": "T.C. Sağlık Bakanlığı",
+      "title": "ALO 191 Uyuşturucu İle Mücadele Danışma ve Destek Hattı Nedir?",
+      "url": "https://alo191.saglik.gov.tr/TR-100479/alo-191-uyusturucu-ile-mucadele-danisma-ve-destek-hatti-nedir.html",
+      "kind": "fact",
+      "upd": "2023-11-02"
+     }
+    },
+    {
+     "id": "tramatem",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://alo191.saglik.gov.tr/TR-50331/acil-durumlarda-nereye-muracaat-etmeliyim.html",
+     "linkOk": false,
+     "tr": {
+      "name": "AMATEM (Alkol ve Uyuşturucu Madde Bağımlıları Tedavi ve Araştırma Merkezi)",
+      "desc": "Acil servisi yoktur. Acil bir durumda 112'yi arayın ya da bir hastanenin acil servisine gidin.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Acil Durumlarda Nereye Müracaat Etmeliyim?",
+       "url": "https://alo191.saglik.gov.tr/TR-50331/acil-durumlarda-nereye-muracaat-etmeliyim.html",
+       "kind": "fact",
+       "upd": "2023-10-12"
+      }
+     },
+     "en": {
+      "name": "AMATEM (Alkol ve Uyuşturucu Madde Bağımlıları Tedavi ve Araştırma Merkezi)",
+      "desc": "These units have no emergency service. In an emergency, call 112 or go to a hospital emergency department.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Acil Durumlarda Nereye Müracaat Etmeliyim?",
+       "url": "https://alo191.saglik.gov.tr/TR-50331/acil-durumlarda-nereye-muracaat-etmeliyim.html",
+       "kind": "fact",
+       "upd": "2023-10-12"
+      }
+     },
+     "src": {
+      "org": "T.C. Sağlık Bakanlığı",
+      "title": "Acil Durumlarda Nereye Müracaat Etmeliyim?",
+      "url": "https://alo191.saglik.gov.tr/TR-50331/acil-durumlarda-nereye-muracaat-etmeliyim.html",
+      "kind": "fact",
+      "upd": "2023-10-12"
+     }
+    },
+    {
+     "id": "trsgk170",
+     "band": "day",
+     "tel": "170",
+     "tel2": "",
+     "url": "https://www.sgk.gov.tr/iletisim/alo170form",
+     "linkOk": false,
+     "tr": {
+      "name": "ALO 170",
+      "desc": "Çalışma ve Sosyal Güvenlik Bakanlığı, Sosyal Güvenlik Kurumu ve Türkiye İş Kurumu hizmetleri hakkında bilgi alabileceğiniz hat.",
+      "hours": "7 gün 24 saat.",
+      "src": {
+       "org": "Sosyal Güvenlik Kurumu (SGK)",
+       "title": "Alo 170",
+       "url": "https://www.sgk.gov.tr/iletisim/alo170form",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "ALO 170",
+      "desc": "A line where you can get information about the services of the Ministry of Labour and Social Security, the Social Security Institution and the Turkish Employment Agency (Türkiye İş Kurumu).",
+      "hours": "Open 7 days, 24 hours.",
+      "src": {
+       "org": "Sosyal Güvenlik Kurumu (SGK)",
+       "title": "Alo 170",
+       "url": "https://www.sgk.gov.tr/iletisim/alo170form",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Sosyal Güvenlik Kurumu (SGK)",
+      "title": "Alo 170",
+      "url": "https://www.sgk.gov.tr/iletisim/alo170form",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "trdisab",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+     "linkOk": false,
+     "tr": {
+      "name": "Engelliler için sağlık kurulu raporu",
+      "desc": "Engellilere yönelik hak ve hizmetler için istenen rapor, Sağlık Bakanlığının yetkilendirdiği hastanelerden alınır.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+       "title": "Engelliler İçin Sağlık Kurulu Raporları",
+       "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Health board report for persons with disabilities (Engelliler için sağlık kurulu raporu)",
+      "desc": "The report asked for rights and services for persons with disabilities is obtained from hospitals authorized by the Ministry of Health.",
+      "hours": "",
+      "src": {
+       "org": "Republic of Türkiye Ministry of Family and Social Services",
+       "title": "Engelliler İçin Sağlık Kurulu Raporları",
+       "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+      "title": "Engelliler İçin Sağlık Kurulu Raporları",
+      "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "trsonim",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sonim/",
+     "linkOk": false,
+     "tr": {
+      "name": "Şiddet Önleme ve İzleme Merkezleri (ŞÖNİM)",
+      "desc": "Aile ve Sosyal Hizmetler Bakanlığının sayfasında, illerdeki merkezlerin adresleri ve telefon numaraları yer alır.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+       "title": "Şiddet Önleme ve İzleme Merkezi (ŞÖNİM)",
+       "url": "https://aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sonim/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Şiddet Önleme ve İzleme Merkezleri (ŞÖNİM)",
+      "desc": "The page of the Ministry of Family and Social Services lists the addresses and phone numbers of the centres in the provinces.",
+      "hours": "",
+      "src": {
+       "org": "Republic of Türkiye Ministry of Family and Social Services",
+       "title": "Şiddet Önleme ve İzleme Merkezi (ŞÖNİM)",
+       "url": "https://aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sonim/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+      "title": "Şiddet Önleme ve İzleme Merkezi (ŞÖNİM)",
+      "url": "https://aile.gov.tr/iletisim/bakanlik-iletisim-bilgileri/sonim/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "trkades",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.112.gov.tr/hayat-112-acil-mobil-uygulamasi",
+     "linkOk": false,
+     "tr": {
+      "name": "KADES (Kadın Destek Uygulaması)",
+      "desc": "KADES, 'Hayat 112 Acil' uygulamasının içine taşındı. Uygulama, e-Devlet bilgileriyle kullanılmaya başlanır.",
+      "hours": "",
+      "src": {
+       "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+       "title": "Hayat 112 Acil Mobil Uygulaması",
+       "url": "https://www.112.gov.tr/hayat-112-acil-mobil-uygulamasi",
+       "kind": "fact",
+       "upd": "2026-10-12"
+      }
+     },
+     "en": {
+      "name": "KADES (Kadın Destek Uygulaması)",
+      "desc": "KADES has moved inside the 'Hayat 112 Acil' app. You start using the app with your e-Devlet details.",
+      "hours": "",
+      "src": {
+       "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+       "title": "Hayat 112 Acil Mobil Uygulaması",
+       "url": "https://www.112.gov.tr/hayat-112-acil-mobil-uygulamasi",
+       "kind": "fact",
+       "upd": "2026-10-12"
+      }
+     },
+     "src": {
+      "org": "T.C. İçişleri Bakanlığı 112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+      "title": "Hayat 112 Acil Mobil Uygulaması",
+      "url": "https://www.112.gov.tr/hayat-112-acil-mobil-uygulamasi",
+      "kind": "fact",
+      "upd": "2026-10-12"
+     }
+    },
+    {
+     "id": "trtrsm",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.saglik.gov.tr/TR-11269/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge.html",
+     "linkOk": false,
+     "tr": {
+      "name": "Toplum Ruh Sağlığı Merkezi (TRSM)",
+      "desc": "Yönergeye göre, ağır ruhsal bozukluğu olan kişilere yönelik merkezlerdir; herkesin başvurduğu genel bir yer değildir.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Toplum Ruh Sağlığı Merkezleri Hakkında Yönerge",
+       "url": "https://www.saglik.gov.tr/TR-11269/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge.html",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Toplum Ruh Sağlığı Merkezi (TRSM)",
+      "desc": "According to the directive, these centres are for people with severe mental disorders; they are not a general place for everyone to go.",
+      "hours": "",
+      "src": {
+       "org": "T.C. Sağlık Bakanlığı",
+       "title": "Toplum Ruh Sağlığı Merkezleri Hakkında Yönerge",
+       "url": "https://www.saglik.gov.tr/TR-11269/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge.html",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "T.C. Sağlık Bakanlığı",
+      "title": "Toplum Ruh Sağlığı Merkezleri Hakkında Yönerge",
+      "url": "https://www.saglik.gov.tr/TR-11269/toplum-ruh-sagligi-merkezleri-hakkinda-yonerge.html",
+      "kind": "fact",
+      "upd": "none"
+     }
+    }
+   ],
+   "tr": {
+    "groups": {
+     "mood": {
+      "label": "Çökkün hissetmek, enerjisiz olmak",
+      "lead": "Ruh hâliniz uzun süre düşük kaldığında ve hiçbir şeye güç bulmak zor geldiğinde.",
+      "scenes": [
+       "Sabahtan akşama kadar ruh hâlim düşük.",
+       "Eskiden bana keyif veren şeyler artık keyif vermiyor.",
+       "Gücüm yok ve dikkatimi toplamak zor geliyor; bu yüzden işler ve ev işleri yarım kalıyor.",
+       "Her şey için kendimi suçluyorum ve hep en kötüsünü bekliyorum.",
+       "Geceleri uyuyamıyorum ya da çok uzun uyuyorum. İştahım yok ve bedenim ağır geliyor.",
+       "Bazen ortadan kaybolmak ya da artık burada olmamak istiyorum."
+      ],
+      "asks": [
+       "Yapılması gerekenlerin birer birer anlatılması bana iyi geliyor.",
+       "Düşünmek için zamana ihtiyacım var; bu yüzden cevap vermem ya da karar vermem için acele ettirilmemeyi tercih ederim.",
+       "Önemli şeylerin yazılı olarak verilmesi bana iyi geliyor.",
+       "“Neşelen!” ya da “Kendini toparla!” sözlerini duymadan önce birinin beni dinlemesi bana iyi geliyor.",
+       "Dinlenmemin tembellik sayılmaması bana iyi geliyor.",
+       "Bedensel bir rahatsızlığın ya da kullandığım bir ilacın etkisi olup olmadığına birlikte bakmamız bana iyi geliyor."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "İşitme kaybı",
+        "why": "Bu sayfa, yetişkinlikte sonradan gelişen işitme kaybının kişiyi sosyal çevresinden uzaklaştırabildiğini ve depresyon gibi sorunlarla ilişkili olduğunu anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Haseki Eğitim ve Araştırma Hastanesi",
+         "title": "İşitme Kayıpları",
+         "url": "https://hasekieah.saglik.gov.tr/TR-515270/isitme-kayiplari-odyolog-nurcan-unal.html",
+         "kind": "fact",
+         "upd": "2022-03-03"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, çökkün ruh hâli ya da hayattan keyif alamama uzun sürüp günlük yaşamı etkilediğinde “depresyon” açısından değerlendirme gerekebileceğini söylüyor.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Bipolar bozukluk",
+        "why": "Bu sayfa, duygu durumunda, enerji düzeyinde ve günlük işlevsellikte belirgin değişiklikler olduğunda “bipolar bozukluk” adını kullanıyor.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trsgk170",
+       "trdisab"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Yoğun endişe ya da gerginlik",
+      "lead": "Peşinizi bırakmayan endişeler, hızlı çarpan kalp ve huzursuzluk, başkalarının yanında ya da evden çıkarken yaşanan zorluklar ve benzerleri.",
+      "scenes": [
+       "Başkalarının önünde konuşmam gerektiğinde ya da beni izlediklerinde o kadar kaygılanıyorum ki aklım boşalıyor.",
+       "Kalbim birden çok hızlı atmaya başlıyor ve yeterince nefes alamıyorum. Yine olmasından korkuyorum; bu yüzden evden çıkmak zor geliyor.",
+       "Belirgin bir neden olmadan bir şeyin ardından başka bir şey için endişeleniyorum, çok huzursuz oluyorum ve gücüm kalmıyor.",
+       "Toplu taşıma, alışveriş merkezi ya da kalabalık gibi çıkması zor yerlerde ve yanımda kimse olmadan evden çıktığımda zorlanıyorum. Bu yüzden oralardan kaçınıyorum.",
+       "Beni korkutan şeylerden kaçındığım için gittiğim yerler ve gördüğüm kişiler giderek azalıyor. Hayatım küçüldü.",
+       "Endişeler aklımdan çıkmıyor ve geceleri uykuya dalmak zor geliyor."
+      ],
+      "asks": [
+       "Konuşurken bana zaman tanınması ve acele ettirilmemem bana iyi geliyor.",
+       "Görüşmenin planının ve nasıl ilerleyeceğinin önceden anlatılması bana iyi geliyor.",
+       "Başkalarının önünde birdenbire fikrimin sorulmasını istemem; yazılı olarak cevap verebilmek de bana iyi geliyor.",
+       "Kendimi kötü hissettiğimde kısa bir süre dışarı çıkıp dinlenebilmek bana iyi geliyor.",
+       "Sessiz bir yerde, birkaç kişiyle konuşmayı tercih ederim.",
+       "Fazla endişelendiğimin söylenmesinden önce, beni neyin zorladığının dinlenmesi bana iyi geliyor."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anksiyete bozuklukları",
+        "why": "Bu sayfa, kaygı yüzünden günlük yaşamı sürdürmekte ve başkalarıyla ilişkilerde zorlanıldığında “anksiyete bozuklukları” adını kullanıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Panik bozukluk",
+        "why": "Bu sayfa, beklenmedik anda gelen panik ataklar tekrar tekrar yaşandığında ve yeni bir atağın endişesi sürdüğünde “panik bozukluk” adını kullanıyor.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Travma sonrası stres bozukluğu",
+        "why": "Bu sayfa, zor bir olaydan sonra uykusuzluk, anıların sürekli hatırlanması, kolay irkilme ya da kabus görme yaşandığında “travma sonrası stres bozukluğu” adını kullanıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trsgk170",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Kontrol etmeyi ya da tekrarlamayı bırakmak zor",
+      "lead": "Kapıyı ya da gazı defalarca kontrol ettiğinizde, ellerinizi yıkadığınızda ya da başka hareketleri tekrarladığınızda ve istediğiniz hâlde durmak zor geldiğinde.",
+      "scenes": [
+       "Evden çıkarken kapının ve gaz vanasının gerçekten kapalı olduğunu defalarca kontrol etmem gerekiyor. Bunu yapmadan içim rahat etmiyor ve evden çıkamıyorum.",
+       "Ellerimi ya da bütün bedenimi giderek daha sık yıkıyorum; bırakmak istesem de bırakamıyorum.",
+       "Aynı endişe defalarca aklıma geliyor ve istesem de düşünmeyi bırakamıyorum.",
+       "Her şey düzenli değilse ya da belirlediğim sırayla yapılmadıysa içimi huzursuzluk basıyor ve yeniden düzeltiyorum ya da en baştan başlıyorum.",
+       "Kontrol etmek o kadar uzun sürüyor ki evden planladığımdan geç çıkıyorum; randevulara ve işe geç kalıyorum.",
+       "İstemeden ses çıkarıyorum ya da bedenimi hareket ettiriyorum; denesem de durdurmak zor."
+      ],
+      "asks": [
+       "Abarttığımın söylenmesini istemem; önce birinin beni dinlemesi bana iyi geliyor.",
+       "Kontrol etmek bana zaman alıyor; bunun için ek süre tanınması bana iyi geliyor.",
+       "Planlar ya da sonraki adımlar değişince önceden haber verilmesi bana iyi geliyor.",
+       "Bir şeyi kontrol ettiğim ya da ellerimi yıkadığım için başkalarının önünde işaret edilmeyi ya da gülünmeyi istemem.",
+       "Açıklamaların ve yönergelerin tek tek ve yazılı olarak verilmesi bana iyi geliyor.",
+       "Sıradaki adıma karar vermeden önce endişelerimin dinlenmesi ve birlikte, sakin bir şekilde karar vermemiz bana iyi geliyor."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsesif kompulsif bozukluk (OKB)",
+        "why": "Bu sayfa, rahatsız edici düşüncelerin ve onları yatıştırmak için tekrar tekrar yapılan davranışların birlikte görüldüğü durumu “obsesif kompulsif bozukluk” adıyla anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       },
+       {
+        "name": "Anksiyete bozuklukları",
+        "why": "Bu sayfa, tekrarlayan davranışların kaygıyı yatıştırmak için yapıldığı bu tabloyu bir “anksiyete bozukluğu” olarak anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "Zor bir yaşantı hâlâ beni etkiliyor",
+      "lead": "Zor bir yaşantıdan sonra geri gelen anılar, kötü uyku ya da geçmeyen gerginlik.",
+      "scenes": [
+       "Küçücük bir şey bile o çok zor anın görüntüsünü ve duygularını birden geri getirebiliyor.",
+       "Birbirine benzeyen kâbuslar görmeye devam ediyorum ve çoğu gece derin uyuyamıyorum.",
+       "Sürekli gergin hissediyorum; küçük bir ses ya da beklenmedik bir şey bile beni irkiltiyor.",
+       "Elimden geldiğince bana bunu hatırlatan yerlerden, kişilerden ve konulardan kaçınıyorum; günlük hayatım giderek daralıyor.",
+       "İçimde bir şey kapanmış gibi; aileme ve arkadaşlarıma karşı eskisi gibi hissedemiyorum.",
+       "Kendimi giderek daha çok suçluyorum ya da çevremdeki insanlara güvenmek daha zor geliyor."
+      ],
+      "asks": [
+       "Olanların her ayrıntısının sorulmasını istemem; kendi hızımda ve anlatabildiğim kadarını anlatmak istiyorum.",
+       "Bazı sesler, yerler ve konular her şeyi geri getiriyor. Bunlardan kaçınmayı tercih ettiğimin anlaşılması bana iyi geliyor.",
+       "Kimsenin arkamdan birdenbire seslenmemesi ya da yanımda yüksek ses çıkarmaması bana iyi geliyor.",
+       "Konuşmak çok zor geldiğinde yazılı bir şey verebilmek isterim.",
+       "Uyuyamadığım ya da yorgunluğun geçmediği günler oluyor. Bunun tembellik sayılmamasını tercih ederim.",
+       "“Unut gitsin” ya da “Düşünmeyi bırak” gibi sözlerle acele ettirilmemeyi tercih ederim. Sakince konuşabileceğim bir yer olması bana iyi geliyor."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Travma sonrası stres bozukluğu",
+        "why": "Bu sayfa, zor bir olaydan sonra uykusuzluk, anıların sürekli hatırlanması ya da kabus görme yaşandığında “travma sonrası stres bozukluğu” adını kullanıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Akut stres tepkisi",
+        "why": "Bu sayfa, zor bir olayın ardından ortaya çıkabilen durumlar arasında “akut stres tepkisi” adını sayıyor.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+         "title": "Ruhsal Travma Nedir? (Internet Archive kopyası, 2025)",
+         "url": "https://web.archive.org/web/20250923213157/https://tektiklabilgielinde.saglik.gov.tr/ruh-sagligi/ruhsal-travma-nedir.html",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Özgül fobiler",
+        "why": "Bu sayfa, belirli durumlardan, canlılardan ya da nesnelerden duyulan aşırı korkuyu “özgül fobiler” adıyla anlatıyor.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Anksiyete Bozuklukları",
+         "url": "https://erenkoyruhsinireah.saglik.gov.tr/TR-127745/anksiyete-bozukluklari.html",
+         "kind": "fact",
+         "upd": "2018-02-27"
+        }
+       },
+       {
+        "name": "Anksiyete bozuklukları",
+        "why": "Bu sayfa, travma sonrası stres bozukluğuna bazı durumlarda anksiyete bozukluklarının da eşlik edebildiğini anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, travma sonrası stres bozukluğuna bazı durumlarda depresyonun da eşlik edebildiğini anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "tr183",
+       "trsonim",
+       "trkades",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Uyku sorunları",
+      "lead": "Uykuya dalmakta zorlanma, geceleri uyanma, sabahları kalkmakta zorlanma ya da gün içinde güçlü uyku hâli.",
+      "scenes": [
+       "Yatağa girsem bile uykuya dalmam çok uzun sürüyor.",
+       "Geceleri defalarca uyanıyorum ve sabaha kadar kesintisiz uyuyamıyorum.",
+       "Kalkma vakti geldiğinde kalkamıyorum ve işe ya da derse defalarca geç kalıyorum.",
+       "Gündüz çok güçlü bir uyku bastırıyor; toplantıda ya da araba kullanırken neredeyse uyuyakalıyorum.",
+       "Yakınlarım çok yüksek sesle horladığımı ve uyurken nefesimin durmuş gibi göründüğünü söylüyor.",
+       "İkindi ve gece saatlerinde bacaklarımda dinlenmeme ya da uyumama izin vermeyen tatsız bir his oluyor."
+      ],
+      "asks": [
+       "Uykum hakkında sormak için zaman ayrılması bana iyi geliyor: uykuya dalmam ne kadar sürüyor, geceleri uyanıyor muyum, kalkmak ne kadar zor, gün içinde ne kadar uykum geliyor.",
+       "Kullandığım ilaçlara ve kahve, alkol, sigara alışkanlıklarıma birlikte bakıp neyin etkili olabileceğini görmemiz bana iyi geliyor.",
+       "Bunun bir tutum meselesi olduğunun varsayılmaması, bedensel sağlığıma ve ruh hâlime de bakılması bana iyi geliyor.",
+       "Yattığım ve kalktığım saatleri gösteren bir not verebilmem ve birinin buna sakince bakması bana iyi geliyor.",
+       "Bir ilaç kullanmam gerekirse, nasıl etki ettiğinin ve nelere dikkat etmem gerektiğinin basit sözlerle anlatılması bana iyi geliyor.",
+       "Sabahları çok zorlanıyorum; bu yüzden öğleden sonraya bir randevu tercih ederim."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Uyku apnesi",
+        "why": "Bu sayfa, horlama, gündüz uykululuk ve uykuda nefesin durması gibi belirtileri “uyku apnesi” adıyla anlatıyor.",
+        "src": {
+         "org": "Denizli İl Sağlık Müdürlüğü / Denizli Devlet Hastanesi",
+         "title": "UYKU APNESİ İLERLER İSE CİDDİ RAHATSIZLIKLARA SEBEP OLABİLİR!",
+         "url": "https://denizlidh.saglik.gov.tr/TR,37156/uyku-apnesi-ilerler-ise-ciddi-rahatsizliklara-sebep-olabilir.html",
+         "kind": "fact",
+         "upd": "2023-12-07"
+        }
+       },
+       {
+        "name": "Huzursuz bacaklar sendromu",
+        "why": "Bu sayfa, uykuya dalmaya çalışırken bacaklarda ya da ayaklarda hissedilen huzursuzluğu “huzursuz bacaklar sendromu” adıyla anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Koşuyolu Yüksek İhtisas Eğitim ve Araştırma Hastanesi",
+         "title": "HUZURSUZ BACAKLAR SENDROMU",
+         "url": "https://kosuyolueah.saglik.gov.tr/TR,546589/huzursuz-bacaklar-sendromu.html",
+         "kind": "fact",
+         "upd": "2021-08-20"
+        }
+       },
+       {
+        "name": "İnsomnia",
+        "why": "Bu sayfa, uykuya dalmakta ya da uykuyu sürdürmekte zorlanmayı “insomnia” adıyla anlatıyor.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Sirkadiyen ritim uyku-uyanıklık bozuklukları",
+        "why": "Bu sayfa, en çok vardiyalı çalışanlarda görülen ve aşırı uykululuğun eşlik ettiği uyku-uyanıklık düzeni sorununu bu adla anlatıyor.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Kronik uyku yoksunluğu",
+        "why": "Bu sayfa, iş ve sosyal yaşam gibi nedenlerle kısalan uykunun “kronik uyku yoksunluğu” adı verilen duruma yol açtığını anlatıyor.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, depresyonda görülebilen sorunlar arasında uyku düzeninin bozulmasını da sayıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Yemek yemekle ilgili zorluk",
+      "lead": "Yemek yemek zorlaştığında: neredeyse hiçbir şey yiyemediğinizde, duramadığınızda ya da yemek sizi korkuttuğunda.",
+      "scenes": [
+       "Yemek yemek istemiyorum ve günlerdir yemek boğazımdan zor geçiyor.",
+       "Yemeye başlayınca duramıyorum ve bazen kendimi kötü hissedecek kadar çok yiyorum.",
+       "İstemeden sürekli yemeği düşünüyorum ve başka bir şeye odaklanmak zor geliyor.",
+       "Çok az şey yiyebiliyorum ve pek çok yiyecekten kaçınıyorum; çünkü tadı, kokusu ya da dokusu bana çok rahatsız edici geliyor.",
+       "Boğazıma yemek takıldığından ya da kusmaya başladığımdan beri yemek yemekten korkuyorum.",
+       "Geceleri bazen yarı uykulu yemek yiyorum ve sabah bazen hiçbir şey hatırlamıyorum."
+      ],
+      "asks": [
+       "Bedenim ya da görünüşüm hakkında yorum yapılmasını istemem.",
+       "Kimsenin beni yemeye zorlamaması ya da acele ettirmemesi bana iyi geliyor.",
+       "Grupla yemek yerken başka bir yer ya da başka bir zaman seçebilmem bana iyi geliyor.",
+       "Neleri yiyebildiğimin, hangi kokuların ya da dokuların beni zorladığının önceden sorulması bana iyi geliyor.",
+       "Randevunun nasıl geçeceğinin ve hangi işlemlerin yapılacağının önceden anlatılması bana iyi geliyor.",
+       "Söylemesi zor olanı yazılı olarak verebilmeyi tercih ederim."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Yeme bozuklukları",
+        "why": "Bu sayfa, beden algısı ve benlik saygısındaki düşüşle ilgili yeme sorunlarını (anoreksiya nervoza, bulimiya nervoza) “yeme bozuklukları” adıyla anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, depresyonda görülebilen sorunlar arasında iştah kaybını da sayıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Alkolü, kumarı ya da oyun oynamayı bırakmakta zorlanıyorum",
+      "lead": "Bırakmak ya da azaltmak istediğiniz hâlde bir türlü olmadığında.",
+      "scenes": [
+       "Bırakmaya ya da azaltmaya karar veriyorum, ama sonra her şeyin eskisi gibi sürdüğünü görüyorum.",
+       "Gün için kendime koyduğum süre, miktar ya da para sınırlarına uymakta zorlanıyorum.",
+       "Yakınlarımdan alkol içtiğimi, kumar ya da oyun oynadığımı saklıyorum ya da bahaneler buluyorum.",
+       "Geceleri oyun başında kalıyorum, sabahları kalkmakta zorlanıyorum ve işe ya da okula giderek daha sık geç kalıyorum ya da hiç gidemiyorum.",
+       "Bahislerde, çevrimiçi oyunlarda ya da kumar makinelerinde para kaybedince, kaybettiğimi geri kazanmak için yeniden oynuyorum.",
+       "Bunun bedenime zarar verdiğini biliyorum ama daha az içmeyi başaramıyorum."
+      ],
+      "asks": [
+       "Önce beni suçlamadan ve hemen sonuca varmadan dinlerseniz bana çok yardımcı olur.",
+       "Bu sorunla günümün nasıl geçtiğine ve bana hangi zorlukları yaşattığına birlikte adım adım bakarsanız bana yardımcı olur.",
+       "Uykuma ve bedensel sağlığıma da bakılırsa iyi olur.",
+       "Nereden destek alabileceğimi ve hangi yerlere başvurabileceğimi somut olarak söylerseniz bana yardımcı olur.",
+       "Ailemden ya da yakınımdan birinin benimle birlikte randevuya gelip gelemeyeceğini bilmek isterim.",
+       "Önce, söylediklerimin kime ve ne ölçüde aktarılacağını söylemenizi tercih ederim."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Alkol bağımlılığı",
+        "why": "Bu sayfa, içme davranışı üzerindeki kontrol kaybını “alkol bağımlılığı” adıyla anlatıyor.",
+        "src": {
+         "org": "Antalya İl Sağlık Müdürlüğü / Gazipaşa İlçe Sağlık Müdürlüğü",
+         "title": "Alkol Bağımlılığı",
+         "url": "https://gazipasasm.saglik.gov.tr/TR-274370/alkol-bagimliligi.html",
+         "kind": "fact",
+         "upd": "2023-03-10"
+        }
+       },
+       {
+        "name": "Zararlı alkol kullanımı",
+        "why": "Bu sayfa, kontrol kaybına varmadan zarar veren alkol kullanımını “zararlı alkol kullanımı” adıyla ayırıyor.",
+        "src": {
+         "org": "Antalya İl Sağlık Müdürlüğü / Gazipaşa İlçe Sağlık Müdürlüğü",
+         "title": "Alkol Bağımlılığı",
+         "url": "https://gazipasasm.saglik.gov.tr/TR-274370/alkol-bagimliligi.html",
+         "kind": "fact",
+         "upd": "2023-03-10"
+        }
+       },
+       {
+        "name": "Kumar bağımlılığı",
+        "why": "Bu sayfa, kumar oynamanın tekrarlayıcı ve sorunlu hâle gelip sıkıntıya yol açmasını “kumar bağımlılığı” adıyla anlatıyor.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Yozgat Şehir Hastanesi",
+         "title": "Kumar Bağımlılığı Hakkında Bilgilendirme (Yozgat Şehir Hastanesi)",
+         "url": "https://yozgatsehir.saglik.gov.tr/TR-376551/psikiyatri-uzmanimiz-uzm-dr-nihan-coskun-kumar-bagimliligi-hakkinda-bilgilendirmede-bulundu.html",
+         "kind": "fact",
+         "upd": "2019-09-27"
+        }
+       },
+       {
+        "name": "Oyun bağımlılığı",
+        "why": "Bu sayfa, oyun oynamanın sürekli ve tekrarlayıcı hâle gelip sıkıntıya yol açmasını “oyun bağımlılığı” adıyla anlatıyor.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erzurum İl Sağlık Müdürlüğü",
+         "title": "Bilişim Haftası",
+         "url": "https://erzurumism.saglik.gov.tr/TR,182585/bilisim-haftasi.html",
+         "kind": "fact",
+         "upd": "2020-05-06"
+        }
+       }
+      ],
+      "windows": [
+       "tr191",
+       "tramatem",
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Dikkat ya da planlama konusunda zorlanma",
+      "lead": "Dikkati toplamakta, işleri adım adım ilerletmekte ya da bir şeyleri hatırlamakta zorlandığınızda.",
+      "scenes": [
+       "Biri benimle konuşurken bile, fark etmeden aklım başka bir yere gidiyor.",
+       "İşlerimi ya da ev işlerimi sırayla yapamıyorum ve teslim tarihlerini kaçırıyorum.",
+       "Bana söylenen ya da yapılması gereken şeyi sık sık unutuyorum, eşyalarımı kaybediyorum.",
+       "Bir işle uzun süre uğraşınca küçük dikkatsizlik hataları yapmaya başlıyorum ve bunlar giderek artıyor.",
+       "Uzun süre yerimde oturmakta zorlanıyorum ve içimde durmama izin vermeyen bir huzursuzluk hissediyorum.",
+       "Çevremdekiler sık sık bir şeyleri unuttuğumu ya da geç kaldığımı söylüyor."
+      ],
+      "asks": [
+       "Bana talimatlar tek tek verilirse yardımcı olur.",
+       "Önemli şeyleri yazılı olarak almayı tercih ederim.",
+       "Teslim tarihlerini ve randevuları bana zamanında hatırlatırsanız yardımcı olur.",
+       "Benden aynı anda çok şey istenmeyip işler küçük parçalara bölünürse yardımcı olur.",
+       "Dikkatimi dağıtacak hiçbir şeyin olmadığı sessiz bir yerde konuşmayı tercih ederim.",
+       "Neyin yürümediğini göstermek yerine, nelerin yürüdüğünü fark ederseniz bana yardımcı olur."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Uyku bozuklukları",
+        "why": "Bu sayfa, uyku bozuklukları için başvuranların şikâyetleri arasında dikkat ve konsantrasyon güçlüğünü sayıyor.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Anksiyete bozuklukları",
+        "why": "Bu sayfa, kaygıya huzursuzluk, gerginlik ve dikkat verememenin eşlik edebildiğini “anksiyete bozukluğu” adıyla anlatıyor.",
+        "src": {
+         "org": "Balıkesir İl Sağlık Müdürlüğü / Burhaniye Devlet Hastanesi",
+         "title": "Sıkça Sorulan Sorular",
+         "url": "https://burhaniyedh.saglik.gov.tr/TR-1389731/sikca-sorulan-sorular.html",
+         "kind": "fact",
+         "upd": "2025-12-09"
+        }
+       },
+       {
+        "name": "Dikkat eksikliği ve hiperaktivite bozukluğu (DEHB)",
+        "why": "Bu sayfa, dikkatsizlik ve dürtüsellik sorunlarının yetişkinlikte de sürüp iş ve sosyal ilişkilerde zorluk çıkarabildiğini “dikkat eksikliği ve hiperaktivite bozukluğu” adıyla anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab",
+       "trsgk170"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "İnsanlarla ilişkilerde, günlük düzende ya da duyularda zorlanma",
+      "lead": "İnsanlarla konuşmakta ya da birlikte olmakta zorlandığınızda, işleri kendi düzeninizde yapma ihtiyacınız çok güçlü olduğunda ya da seslere, ışığa ve kokulara katlanmak zor geldiğinde.",
+      "scenes": [
+       "Bir sohbette karşımdakinin ne hissettiğini ya da ortamın havasını sezmekte zorlanıyorum ve sık sık birbirimizi anlamadığımız izlenimine kapılıyorum.",
+       "Başkalarının önünde konuşmam gerektiğinde ya da bütün gözler bana çevrildiğinde çok geriliyorum ve bundan kaçınıyorum.",
+       "Yakınlarımla konuşabiliyorum, ama başkalarının yanında sesim boğazımda düğümleniyor.",
+       "Alıştığım yöntem, adımların sırası ya da eşyalarımın yeri değiştiğinde çok güçlü bir huzursuzluk duyuyorum.",
+       "Sesler, ışık ve kokular bana fazla yoğun geliyor, kalabalık yerler beni çok zorluyor.",
+       "Başkalarının söylediklerini duymakta zorlanıyorum ya da ruh hâlim düşük ve insanlarla görüşmek, konuşmak çok zor geliyor."
+      ],
+      "asks": [
+       "Benimle yavaş ve net konuşursanız yardımcı olur.",
+       "Önemli şeyler benim için yazılırsa yardımcı olur.",
+       "Sessiz bir yerde konuşmayı tercih ederim.",
+       "Planlar ya da yapılış biçimleri değişecekse bunu önceden söylerseniz yardımcı olur.",
+       "Acele ettirilmemeyi ve yanıtlamak için zamanımın olmasını tercih ederim.",
+       "Konuşmak yerine yazılı olarak ya da kısa bir notla yanıt verebilmeyi tercih ederim."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "İşitme kaybı",
+        "why": "Bu sayfa, yetişkinlikte sonradan gelişen işitme kaybının kişiyi sosyal çevresinden uzaklaştırabildiğini anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Haseki Eğitim ve Araştırma Hastanesi",
+         "title": "İşitme Kayıpları",
+         "url": "https://hasekieah.saglik.gov.tr/TR-515270/isitme-kayiplari-odyolog-nurcan-unal.html",
+         "kind": "fact",
+         "upd": "2022-03-03"
+        }
+       },
+       {
+        "name": "Sosyal fobi",
+        "why": "Bu sayfa, başkalarınca yargılanma korkusuyla sosyal ortamlardan kaçınmak istenmesini “sosyal fobi” adıyla anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, depresyonun günlük işlevselliği ve ilişkileri ciddi şekilde etkileyebildiğini anlatıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab",
+       "trsgk170"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Okuma, yazma ya da sayılarla zorlanma",
+      "lead": "Çaba göstermenize rağmen okumak, yazmak ya da sayılarla çalışmak hâlâ zor geldiğinde.",
+      "scenes": [
+       "Bir metni okumam başkalarından daha uzun sürüyor ve sık sık yeniden okumam gerekiyor.",
+       "Okusam bile içerik aklımda kalmıyor, belgelerde ya da mektuplarda yazanları anlamak zor geliyor.",
+       "Yazımda zorlanıyorum: çok hata yapıyorum ya da yazarken harfler ya da sözcükler eksik kalıyor.",
+       "El yazım düzensiz çıkıyor ve yazmak çok zamanımı ve emeğimi alıyor.",
+       "Basit hesaplarda ve metinle verilmiş problemlerde takılıp kalıyorum.",
+       "Konuşup dinlemekte güçlük çekmiyorum, ama okuma, yazma ve hesapta çok zaman ayırsam bile beklediğim ilerlemeyi gösteremiyorum."
+      ],
+      "asks": [
+       "Metinlerin iri puntolu, satır araları geniş ya da kolay okunur bir sürümde verilmesi bana yardımcı olur.",
+       "Önemli şeylerin bana yüksek sesle okunmasını ya da yüz yüze anlatılmasını tercih ederim.",
+       "El yazısı yerine bilgisayarda ya da telefonda yazabilmem veya fotoğraf ve ses kaydıyla not alabilmem bana yardımcı olur.",
+       "Hesaplarda hesap makinesi kullanabilmem bana yardımcı olur.",
+       "Okumak, yazmak ve hesap yapmak için daha çok zamanım olursa bana yardımcı olur.",
+       "İşlerin hepsinin bir anda değil, tek tek verilmesini tercih ederim."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Katarakt",
+        "why": "Bu sayfa, katarakta bağlı görme bulanıklığı günlük işleri, örneğin okumayı, zorlaştırdığında “katarakt” adını kullanıyor.",
+        "src": {
+         "org": "Sakarya İl Sağlık Müdürlüğü / Ferizli İlçe Devlet Hastanesi",
+         "title": "Göz Hastalıkları",
+         "url": "https://ferizlidh.saglik.gov.tr/TR,285028/goz-hastaliklari.html",
+         "kind": "fact",
+         "upd": "2021-04-01"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, depresyonda okunanı ve söylenenleri anlamakta güçlük çekilebildiğini anlatıyor.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Duygudurum Bozuklukları",
+         "url": "https://erenkoyruhsinireah.saglik.gov.tr/TR-127751/duygudurum-bozukluklari.html",
+         "kind": "fact",
+         "upd": "2018-02-27"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "wave": {
+      "label": "Ruh hâlinde büyük iniş çıkışlar",
+      "lead": "Ruh hâliniz çok inip çıktığında ve kendi duygularınıza yetişmek zor geldiğinde.",
+      "scenes": [
+       "Enerjimin çok yüksek olduğu dönemlerle, ruh hâlimin neredeyse kımıldayamayacak kadar düştüğü dönemler birbirini izliyor.",
+       "Çok az uyuduğum, buna rağmen enerjimin çok yüksek olduğu ve duramadığım dönemler oluyor.",
+       "Aklıma art arda fikirler geliyor ve her şey yarım kalıyor.",
+       "Çok coşkulu dönemlerde o kadar çok para harcıyorum ki sonradan bu yüzden sıkıntı yaşıyorum.",
+       "En küçük şeye bile sinirleniyorum ve duygularımı tutmak zor geliyor.",
+       "Ruh hâlimin çok yüksek olduğu dönemlerde yaptıklarım ilişkilerimi ya da işimi etkiliyor."
+      ],
+      "asks": [
+       "Alışılmadık ölçüde enerjik hissettiğim dönemleri de sorarsanız bana yardımcı olur.",
+       "Ruh hâlimdeki iniş çıkışları benimle birlikte zaman ayırıp gözden geçirirseniz bana yardımcı olur.",
+       "Para ya da iş konusunda önemli kararlardan önce durup düşünmem için beni teşvik ederseniz bana yardımcı olur.",
+       "Uyku, ilaçlar ve alkol dâhil bedensel nedenlerin de hesaba katılmasını tercih ederim.",
+       "Bende bir şeyin değiştiğini fark ederseniz, beni suçlamadan söylemenizi tercih ederim.",
+       "Ruh hâlim hem yüksekken hem düşükken beni dinlerseniz bana yardımcı olur."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Bipolar bozukluk",
+        "why": "Bu sayfa, duygu durumunda ve enerji düzeyinde belirgin değişikliklerin dönemler hâlinde görülebildiğini “bipolar bozukluk” adıyla anlatıyor.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Depresyon",
+        "why": "Bu sayfa, çökkün ruh hâli uzun sürüp günlük yaşamı etkilediğinde “depresyon” açısından değerlendirme gerekebileceğini söylüyor.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Premenstrüel disforik bozukluk",
+        "why": "Bu sayfa, “premenstrüel disforik bozukluk” adını, hormonal değişikliklerin katkısıyla görülen durumlar arasında sayıyor.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Bakırköy Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Kadın Ruh Sağlığı Merkezi",
+         "url": "https://bakirkoyruhsinireah.saglik.gov.tr/TR,101681/kadin-ruh-sagligi-merkezi.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Bir adı bilmek, olağan iniş çıkışları belirti gibi gösterebilir",
+       "body": "Bir hastalığın ya da gelişimsel bir durumun adını bildiğinizde, geçici bir yorgunluk ya da günlük bir aksaklık gözünüzde belirti gibi görünmeye başlayabilir.\n\nDuygular, bedeninizde ve ruh hâlinizde hissettiklerinizi değiştirebilir; bu bir hayal değildir, gerçekten olur. Ama az uyumak, stres, telefon kullanımı ya da çevrenizde olup bitenler de benzer şeyler yaşatabilir.\n\nBir adı okuyunca “belki de budur” diye düşünüyorsanız, orada durmayın: başka nedenleri de düşünün. Sizin için zor olan şey sürüyorsa, bir adı olmasa da olduğu gibi anlatabilirsiniz.",
+       "srcs": []
+      },
+      {
+       "h": "Herkesin zaman zaman iniş çıkışları olur",
+       "body": "Üzgün, hüzünlü ya da karamsar hissetmek zaman zaman herkesin başına gelebilir. Bir hastalığın adını doktor koyar; bunun için yaşadığınız belirtiler, öykünüz ve yaşam koşullarınız sorulur. Zorluk sürüyorsa, bir adı olmasa da olduğu gibi anlatabilirsiniz.",
+       "srcs": [
+        {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        },
+        {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+         "title": "Sıkça Sorulan Sorular",
+         "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       ]
+      },
+      {
+       "h": "Konuşmaya başlamak için bir ad bilmeniz gerekmez",
+       "body": "Bir hastalık adı olmadan da, yaşadığınız zorluğu olduğu gibi aile hekiminize anlatabilirsiniz. Aile hekimliği muayenesi için katılım payı alınmaz. Devlet hastanelerine aile hekiminin sevkiyle gidildiğinde katılım payı daha düşüktür. İş yerinde bir düzenleme isterken, yaşadığınız zorluğu ve hangi durumda neyin zor olduğunu anlatabilirsiniz. Bazı hak ve düzenlemeler ise engelli sağlık kurulu raporuna bağlıdır.",
+       "srcs": [
+        {
+         "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+         "title": "Aile Hekiminin Tanımı (Internet Archive kopyası, 2025)",
+         "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Sağlık Uygulama Tebliği",
+         "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=17229&mevzuatTur=Teblig&mevzuatTertip=5",
+         "kind": "fact",
+         "upd": "2026-07-01"
+        },
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Engelliler Hakkında Kanun",
+         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5378.pdf",
+         "kind": "fact",
+         "upd": "2005-07-07"
+        },
+        {
+         "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+         "title": "Engelliler İçin Sağlık Kurulu Raporları",
+         "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "h": "Bazı işlemler için rapor gerekir",
+       "body": "Sigortalı çalışanlarda, hastalık nedeniyle çalışılamayan günler için SGK'nın geçici iş göremezlik ödeneği, SGK'nın yetkilendirdiği hekim ya da sağlık kurulundan alınan istirahat raporuna bağlıdır. Engellilere yönelik hak ve hizmetler için, Sağlık Bakanlığının yetkilendirdiği hastanelerden alınan sağlık kurulu raporu istenir. Yükseköğretime geçişteki ÖSYM sınavlarında engellilere yönelik düzenlemeler için de bu tür bir sağlık kurulu raporu gerekir. Rapor gerekip gerekmediği işleme göre değişir; başvurmadan önce ilgili kuruma sorabilirsiniz.",
+       "srcs": [
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+         "kind": "fact",
+         "upd": "2006-06-16"
+        },
+        {
+         "org": "T.C. Aile ve Sosyal Hizmetler Bakanlığı",
+         "title": "Engelliler İçin Sağlık Kurulu Raporları",
+         "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Resmî Gazete",
+         "title": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelik",
+         "url": "https://www.resmigazete.gov.tr/eskiler/2022/03/20220308-13.htm",
+         "kind": "fact",
+         "upd": "2022-03-08"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "Hastalık adı, kendinizi başkalarının üstüne koymak için bir araç değildir",
+       "body": "Hastalık adı, kendinizi kimsenin üstüne koymak ya da başkalarına yukarıdan bakmak için bir araç değildir.\nBazı insanlar yaşadıkları şeye bir ad bulunca rahatlar. Bu önemlidir.\nÇevremizdeki insanların bizi anlamasını ve bize nazik davranmasını istemek de doğaldır.\n\nBirinin size nazik davranmasını istediğinizde, hiçbir hastalık adı söylemeden bunu doğrudan isteyebilirsiniz.\nİki şeyi birlikte söylerseniz daha kolay anlaşılır: nelerin sizin için zor olduğunu ve karşınızdaki kişinin ne yapmasını istediğinizi.\n\nÖrneğin:\n“Bugün enerjim yok, bu yüzden biri benimle yavaş konuşursa bana yardımcı olur.”\n“Aynı anda birçok şey söylenince kafam karışıyor; biri bunları bana tek tek açıklarsa yardımcı olur.”\n“Duyduklarımı aklımda tutmak benim için zor; önemli şeyleri yazılı olarak, kâğıtta ya da e-postayla almayı tercih ederim.”\n“Kalabalık yerler benim için zor; sessiz bir yerde konuşmayı tercih ederim.”\n“Yanıt vermek için biraz zamana ihtiyacım var; biri biraz bekleyince bana yardımcı olur.”\n“Şu anda içimde aynı anda çok fazla duygu var; biri önce beni dinlerse yardımcı olur. Öğütler sonra gelebilir.”\n“Bugün kendimi iyi hissetmiyorum; bir süre dinlenebilirsem yardımcı olur.”\n“Planların birden değişmesi dengemi bozuyor; biri bunu önceden söylerse yardımcı olur.”\n“Biri bana yüksek sesle konuşunca korkuyorum; biri sakin konuşursa yardımcı olur.”\n\nBunu sözle anlatmak zor geliyorsa, bir kâğıda yazıp verebilirsiniz. “Zorlandıklarım” ekranını “Büyük göster” düğmesiyle de gösterebilirsiniz; bu ekran, bir zorluk seçip soruları yanıtladığınızda bu uygulamada çıkar.\nZaten bildiğiniz bir hastalığın ya da durumun adını söylemek isterseniz söyleyebilirsiniz. O zaman da karşınızdaki kişi, neyin sizin için zor olduğunu ve ne yapmasını istediğinizi hemen bilirse yardımcı olur.\nBazen karşınızdaki kişi, kendi durumu yüzünden istediğinizi yapamayabilir. O zaman ikiniz birlikte başka bir yol arayabilirsiniz.\n\nİş yerinde de aynı sözlerle isteyebilirsiniz: “Birden fazla talimatı aynı anda izlemek benim için zor; yazılı olarak almayı tercih ederim.”\n\nLütfen bu uygulamadaki ad listesini çevrenizdeki insanlara inanmamak için kullanmayın.",
+       "srcs": []
+      },
+      {
+       "h": "Bu uygulama hakkında",
+       "body": "Bu bir tanı değildir. Bu liste, size tanı konduğu anlamına gelmez. Bu uygulama tıbbi cihaz değildir; hastalıkları teşhis etmez, tedavi etmez, hafifletmez ve önlemez. Bir doktorla görüşmenin yerini tutmaz.\n\nYanıtlarınız hiçbir yere gönderilmez ve bu cihazda saklanmaz. Uygulamayı kapattığınızda silinir.\n\nSOYOGI, Japonya merkezli, kâr amacı gütmeyen bir gönüllü gruptur. Bu uygulamanın Türkiye Cumhuriyeti hükümetiyle ya da burada adı geçen herhangi bir kurumla bir bağlantısı yoktur. Kurumların adları yalnızca bilgilerin nereden geldiğini gösterir.\n\nBilgiler kamu kurumlarının sayfalarından alınmış ve SOYOGI tarafından kendi sözcükleriyle yazılmıştır. Kaynaklar ve tarihler her ekranda gösterilir. 3 Aralık 2026 tarihinde kontrol edildi. Numaralar ve saatler değişebilir.\n\nAcil bir durumda 112'yi arayın.\n\nYardım isteyip istemeyeceğinize uygulama değil, siz karar verirsiniz.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "Günlük hayatınızı zorlaştıran bir durum yaşıyorsanız, bir uzmana danışabilirsiniz. Bunun için yaşadığınız şeyin adını bilmeniz gerekmez.",
+      "src": {
+       "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+       "title": "Sıkça Sorulan Sorular",
+       "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+       "kind": "fact",
+       "upd": "2026-01-21"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "Günlük bazı işler size zor geliyorsa, bunu aile hekiminize anlatabilirsiniz. Hangi uzmana gitmeniz gerektiğini bilmeseniz de aile hekimi birinci basamak sağlık hizmetini verir; gerekirse sizi uygun yere yönlendirir.",
+       "src": {
+        "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+        "title": "Aile Hekiminin Tanımı (Internet Archive kopyası, 2025)",
+        "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+        "kind": "fact",
+        "upd": "none"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "Aşağıdaki adlar hakkında kısa bir not:",
+      "text": "Aşağıda, Türkiye'deki kamu kurumlarının sayfalarının benzer zorluklarla ilişkilendirdiği adlar yer alıyor. Bu liste, size tanı konduğu anlamına gelmez. Bir adı, sizinle görüştükten sonra bir doktor koyar.",
+      "src": {
+       "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+       "title": "Sıkça Sorulan Sorular",
+       "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+       "kind": "fact",
+       "upd": "2026-01-21"
+      }
+     },
+     "fewNote": "Bu zorlukla ilgili olarak Türkiye'deki kamu kurumlarının sayfalarında şimdilik az ad bulabildik. Ad olmasa da, yaşadığınız zorluğu olduğu gibi anlatabilirsiniz.",
+     "noNames": "Bu grup için kamu kurumlarının sağlıkla ilgili sayfalarında ad doğrulayamadık; bu yüzden burada bir ad listesi gösterilmiyor. Yine de bu uygulamada nereye başvurabileceğinizi görebilirsiniz."
+    }
+   },
+   "en": {
+    "groups": {
+     "mood": {
+      "label": "Feeling down, no energy",
+      "lead": "For when your mood stays low for a long time and it is hard to find the energy to do anything.",
+      "scenes": [
+       "My mood is low from morning to night.",
+       "Things that used to bring me joy no longer do.",
+       "I have no energy and find it hard to concentrate, so work and chores at home do not get done.",
+       "I blame myself for everything and always expect the worst.",
+       "At night I cannot fall asleep, or else I sleep too long. I have no appetite and my body feels heavy.",
+       "I sometimes feel like disappearing or not being here anymore."
+      ],
+      "asks": [
+       "It helps me when someone explains what needs to be done, one thing at a time.",
+       "I need time to think, so I would rather not be pushed to answer or to decide.",
+       "It helps me when I get the important things in writing.",
+       "Before I hear “Cheer up!” or “Pull yourself together!”, it helps me when someone listens to me first.",
+       "It helps me when resting is not taken for laziness.",
+       "It helps me when we check together whether a physical illness or a medicine I take might be involved."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Hearing loss (İşitme kaybı)",
+        "why": "This page explains that hearing loss that develops in adulthood can cut a person off from the people around them, and that it is linked with problems such as depression.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Haseki Eğitim ve Araştırma Hastanesi",
+         "title": "İşitme Kayıpları",
+         "url": "https://hasekieah.saglik.gov.tr/TR-515270/isitme-kayiplari-odyolog-nurcan-unal.html",
+         "kind": "fact",
+         "upd": "2022-03-03"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page says that a low mood, or not being able to enjoy life, that goes on for a long time and affects daily life may call for a look at “depression”.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Bipolar disorder (Bipolar bozukluk)",
+        "why": "This page uses the name “bipolar disorder” when mood, energy and daily functioning change markedly.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trsgk170",
+       "trdisab"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Strong worry or tension",
+      "lead": "Worries that will not let up, a racing heart and unease, difficulties around other people or when leaving the house, and similar struggles.",
+      "scenes": [
+       "When I have to speak in front of other people or they are watching me, I feel so anxious that my mind goes blank.",
+       "My heart suddenly beats very fast and I cannot get enough air. I am afraid it will happen again, and because of that it is hard for me to leave the house.",
+       "For no clear reason, I worry about one thing after another, feel very uneasy, and lack energy.",
+       "It is hard for me in places that are hard to get out of, such as public transport, shopping centers or crowds, and also when I leave the house without company. So I avoid them.",
+       "Because I avoid what frightens me, I go to fewer and fewer places and see fewer and fewer people. My life has become smaller.",
+       "The worries will not leave my head, and at night it is hard for me to fall asleep."
+      ],
+      "asks": [
+       "When I speak, it helps me to have time and not be rushed.",
+       "It helps me when the plan and the course of the whole visit are explained in advance.",
+       "I would rather not be asked for my opinion suddenly in front of other people. It also helps me to be able to answer in writing.",
+       "When I feel unwell, it helps me to be able to step out for a moment and rest.",
+       "I prefer to talk in a quiet place with only a few people.",
+       "Before anyone says that I worry too much, it helps me when they first listen to what is hard for me."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anxiety disorders (Anksiyete bozuklukları)",
+        "why": "This page uses the name “anxiety disorders” when worry makes daily life, and relationships with other people, hard to manage.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Panic disorder (Panik bozukluk)",
+        "why": "This page uses the name “panic disorder” when unexpected panic attacks come again and again and the worry about another attack goes on.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Post-traumatic stress disorder (Travma sonrası stres bozukluğu)",
+        "why": "This page uses the name “post-traumatic stress disorder” when, after a hard event, a person has trouble sleeping, keeps remembering it, is easily startled or has nightmares.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trsgk170",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Hard to stop checking or repeating things",
+      "lead": "When you check the door or the gas again and again, wash your hands or repeat other actions, and find it hard to stop even when you want to.",
+      "scenes": [
+       "When I leave the house I have to check again and again that the door and the gas valve are really closed. Without that I cannot leave with peace of mind.",
+       "I wash my hands or my whole body more and more often, and even though I want to stop, I cannot.",
+       "The same worry comes into my head again and again and I cannot stop thinking about it, even though I want to.",
+       "When things are not tidy, or not done in the order I have set, I am overcome by unease and I tidy them again or start over from the beginning.",
+       "Checking takes me so long that I leave home later than planned, or I am late for appointments and for work.",
+       "I make sounds or move my body against my will, and it is hard to stop even when I try."
+      ],
+      "asks": [
+       "I would rather not be told that I am exaggerating. It helps me when someone listens to me first.",
+       "Checking takes me time, so it helps me when there is extra time for it.",
+       "When plans or the next steps change, it helps me when someone tells me in advance.",
+       "I would rather not be pointed at or laughed at in front of others for checking something or washing my hands.",
+       "It helps me when explanations and instructions are given to me one at a time and in writing.",
+       "Before we decide what comes next, it helps me when someone listens to my worries and when we decide together, calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive-compulsive disorder (OKB)",
+        "why": "This page describes unwanted thoughts together with behaviors repeated to ease them under the name “obsessive-compulsive disorder”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       },
+       {
+        "name": "Anxiety disorders (Anksiyete bozuklukları)",
+        "why": "This page describes this picture, in which behaviors are repeated to ease worry, as an “anxiety disorder”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "A hard experience is still affecting me",
+      "lead": "Memories that keep coming back, sleeping badly, or tension that does not go away after a hard experience.",
+      "scenes": [
+       "Any small detail can suddenly bring back the scene and the feelings of that very hard moment.",
+       "I keep having similar nightmares, and on many nights I cannot sleep deeply.",
+       "I constantly feel tense, and even a small noise or something unexpected startles me.",
+       "Whenever I can, I avoid the places, people and topics that remind me of it, and my daily life keeps getting smaller.",
+       "It is as if something inside me had switched off, and I cannot feel the same toward my family and friends as I used to.",
+       "I blame myself more and more, or it is harder for me to trust the people around me."
+      ],
+      "asks": [
+       "I would rather not be asked for every detail of what happened. I want to tell it at my own pace and only as far as I can.",
+       "Certain sounds, places and topics bring everything back. It helps me when someone understands that I prefer to avoid them.",
+       "It helps me when no one speaks to me suddenly from behind or makes loud noises near me.",
+       "When talking is too hard, I would like to be able to hand over something written.",
+       "There are days when I do not sleep or when the tiredness does not go away. I would rather this is not taken for laziness.",
+       "I would rather not be rushed with phrases like “Forget about it” or “Stop thinking about it”. It helps me to have a place where I can talk calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Post-traumatic stress disorder (Travma sonrası stres bozukluğu)",
+        "why": "This page uses the name “post-traumatic stress disorder” when sleeplessness, constant memories or nightmares occur after a hard event.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Acute stress reaction (Akut stres tepkisi)",
+        "why": "This page lists “acute stress reaction” among the conditions that can appear after a hard event.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+         "title": "Ruhsal Travma Nedir? (Internet Archive copy, 2025)",
+         "url": "https://web.archive.org/web/20250923213157/https://tektiklabilgielinde.saglik.gov.tr/ruh-sagligi/ruhsal-travma-nedir.html",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Specific phobias (Özgül fobiler)",
+        "why": "This page describes strong fear of particular situations, animals or objects under the name “specific phobias”.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Anksiyete Bozuklukları",
+         "url": "https://erenkoyruhsinireah.saglik.gov.tr/TR-127745/anksiyete-bozukluklari.html",
+         "kind": "fact",
+         "upd": "2018-02-27"
+        }
+       },
+       {
+        "name": "Anxiety disorders (Anksiyete bozuklukları)",
+        "why": "This page says that anxiety disorders can in some cases come along with post-traumatic stress disorder.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page says that depression can in some cases come along with post-traumatic stress disorder.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "tr183",
+       "trsonim",
+       "trkades",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Trouble with sleep",
+      "lead": "Trouble falling asleep, waking up in the night, trouble getting up in the morning, or strong sleepiness during the day.",
+      "scenes": [
+       "Even when I get into bed, it takes me a very long time to fall asleep.",
+       "I wake up in the night again and again and do not sleep through until morning.",
+       "When it is time to get up I cannot manage it, and I am late for work or class again and again.",
+       "During the day a very strong sleepiness comes over me, and I almost nod off in a meeting or while driving.",
+       "People close to me tell me that I snore very loudly and that my breathing seems to stop while I sleep.",
+       "In the late afternoon and at night I feel an unpleasant sensation in my legs that does not let me rest or sleep."
+      ],
+      "asks": [
+       "It helps me when someone takes the time to ask about my sleep: how long it takes me to fall asleep, whether I wake up at night, how hard it is for me to get up, and how sleepy I feel during the day.",
+       "It helps me when we go over together the medicines I take and my habits with coffee, alcohol and cigarettes, to see what may have an influence.",
+       "It helps me when no one assumes that it is a matter of attitude, and when my physical health and my mood are looked at as well.",
+       "It helps me when I can hand over a note with the times I go to bed and get up, and when someone looks at it calmly.",
+       "If I have to take a medicine, it helps me when someone explains in simple words how it works and what to be careful about.",
+       "Mornings are very hard for me, so I would prefer an appointment in the afternoon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Sleep apnea (Uyku apnesi)",
+        "why": "This page describes snoring, sleepiness in the daytime and breathing that stops during sleep under the name “sleep apnea”.",
+        "src": {
+         "org": "Denizli İl Sağlık Müdürlüğü / Denizli Devlet Hastanesi",
+         "title": "UYKU APNESİ İLERLER İSE CİDDİ RAHATSIZLIKLARA SEBEP OLABİLİR!",
+         "url": "https://denizlidh.saglik.gov.tr/TR,37156/uyku-apnesi-ilerler-ise-ciddi-rahatsizliklara-sebep-olabilir.html",
+         "kind": "fact",
+         "upd": "2023-12-07"
+        }
+       },
+       {
+        "name": "Restless legs syndrome (Huzursuz bacaklar sendromu)",
+        "why": "This page describes restlessness in the legs or feet when trying to fall asleep under the name “restless legs syndrome”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Koşuyolu Yüksek İhtisas Eğitim ve Araştırma Hastanesi",
+         "title": "HUZURSUZ BACAKLAR SENDROMU",
+         "url": "https://kosuyolueah.saglik.gov.tr/TR,546589/huzursuz-bacaklar-sendromu.html",
+         "kind": "fact",
+         "upd": "2021-08-20"
+        }
+       },
+       {
+        "name": "Insomnia (İnsomnia)",
+        "why": "This page describes trouble falling asleep or staying asleep under the name “insomnia”.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Circadian rhythm sleep-wake disorders (Sirkadiyen ritim uyku-uyanıklık bozuklukları)",
+        "why": "This page describes a sleep-wake pattern problem, seen most in people who work shifts and accompanied by heavy sleepiness, under this name.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Chronic sleep deprivation (Kronik uyku yoksunluğu)",
+        "why": "This page says that sleep cut short by work and social life, among other things, leads to what it calls “chronic sleep deprivation”.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page lists a disturbed sleep pattern among the problems that can be seen in depression.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Trouble with eating",
+      "lead": "When eating becomes hard: you can hardly eat anything, you cannot stop, or eating frightens you.",
+      "scenes": [
+       "I do not feel like eating, and for many days food hardly goes down my throat.",
+       "When I start eating I cannot stop, and sometimes I eat so much that I feel sick.",
+       "Against my will I keep thinking about food and find it hard to concentrate on anything else.",
+       "I can eat very few things and I avoid many foods, because the taste, smell or texture is very unpleasant to me.",
+       "Ever since food got stuck in my throat or I started vomiting, I am afraid to eat.",
+       "At night I sometimes eat half asleep, and in the morning I sometimes remember nothing."
+      ],
+      "asks": [
+       "I would rather not have comments made about my body or my appearance.",
+       "It helps me when no one forces me to eat or rushes me to do it.",
+       "When we eat in a group, it helps me when I can choose another place or another time.",
+       "It helps me when someone asks beforehand what I can eat and which smells or textures are hard for me.",
+       "It helps me when someone explains beforehand how the appointment will go and what will be done.",
+       "I would rather be able to hand over in writing what is hard for me to say out loud."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Eating disorders (Yeme bozuklukları)",
+        "why": "This page describes eating problems linked to a drop in body image and self-esteem (anorexia nervosa, bulimia nervosa) under the name “eating disorders”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page lists loss of appetite among the problems that can be seen in depression.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Hard to give up alcohol, betting or video games",
+      "lead": "When you want to stop or cut down, but it does not work.",
+      "scenes": [
+       "I decide to stop or cut down, but then I see that everything stays the same as before.",
+       "I cannot keep to the limits on time, amount or money that I set for myself for the day.",
+       "I hide from people close to me that I drink alcohol, that I bet or that I play games, or I cover it up with excuses.",
+       "I stay up late into the night playing games, in the morning it is hard to get up, and more and more often I am late for work or school, or do not come at all.",
+       "When I lose money on bets, online games or slot machines, I play again to win back what I lost.",
+       "I know this is harming my body, but I cannot manage to drink less."
+      ],
+      "asks": [
+       "It helps me a lot when someone listens to me first, without blaming me or jumping to conclusions.",
+       "It helps me when someone looks with me, step by step, at what my day looks like with this problem and what difficulties it brings me.",
+       "It would be good if my sleep and my physical health were checked as well.",
+       "It helps me when someone says in concrete terms where I can get support and which places I can go to.",
+       "I would like to know whether someone from my family or a person close to me can come with me to the appointment.",
+       "I would rather be told first who will be told what I say, and how much of it."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Alcohol dependence (Alkol bağımlılığı)",
+        "why": "This page describes loss of control over drinking under the name “alcohol dependence”.",
+        "src": {
+         "org": "Antalya İl Sağlık Müdürlüğü / Gazipaşa İlçe Sağlık Müdürlüğü",
+         "title": "Alkol Bağımlılığı",
+         "url": "https://gazipasasm.saglik.gov.tr/TR-274370/alkol-bagimliligi.html",
+         "kind": "fact",
+         "upd": "2023-03-10"
+        }
+       },
+       {
+        "name": "Harmful alcohol use (Zararlı alkol kullanımı)",
+        "why": "This page sets apart alcohol use that causes harm without loss of control under the name “harmful alcohol use”.",
+        "src": {
+         "org": "Antalya İl Sağlık Müdürlüğü / Gazipaşa İlçe Sağlık Müdürlüğü",
+         "title": "Alkol Bağımlılığı",
+         "url": "https://gazipasasm.saglik.gov.tr/TR-274370/alkol-bagimliligi.html",
+         "kind": "fact",
+         "upd": "2023-03-10"
+        }
+       },
+       {
+        "name": "Gambling addiction (Kumar bağımlılığı)",
+        "why": "This page describes gambling that becomes repeated and problematic and causes distress under the name “gambling addiction”.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Yozgat Şehir Hastanesi",
+         "title": "Kumar Bağımlılığı Hakkında Bilgilendirme (Yozgat Şehir Hastanesi)",
+         "url": "https://yozgatsehir.saglik.gov.tr/TR-376551/psikiyatri-uzmanimiz-uzm-dr-nihan-coskun-kumar-bagimliligi-hakkinda-bilgilendirmede-bulundu.html",
+         "kind": "fact",
+         "upd": "2019-09-27"
+        }
+       },
+       {
+        "name": "Gaming addiction (Oyun bağımlılığı)",
+        "why": "This page describes gaming that becomes constant and repeated and causes distress under the name “gaming addiction”.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erzurum İl Sağlık Müdürlüğü",
+         "title": "Bilişim Haftası",
+         "url": "https://erzurumism.saglik.gov.tr/TR,182585/bilisim-haftasi.html",
+         "kind": "fact",
+         "upd": "2020-05-06"
+        }
+       }
+      ],
+      "windows": [
+       "tr191",
+       "tramatem",
+       "trahekim",
+       "trmhrs"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trouble with attention or getting organized",
+      "lead": "Trouble concentrating, making progress step by step, or remembering things.",
+      "scenes": [
+       "Even when someone is talking to me, my mind drifts somewhere else without my noticing.",
+       "I cannot get my work or my housework done in order, and I miss deadlines.",
+       "I often forget what I was asked to do or what was supposed to be done, or I lose things.",
+       "When I work on one task for a long time, I start making more and more small careless mistakes.",
+       "It is hard for me to sit still for long, and I feel a restlessness that will not let me stop.",
+       "People around me tell me that I often forget things or that I am late."
+      ],
+      "asks": [
+       "It helps me when I get instructions one at a time.",
+       "I would rather get important things in writing.",
+       "It helps me when someone reminds me of deadlines and appointments in good time.",
+       "It helps me when people do not ask me for many things at once, but split them into small parts.",
+       "I would rather talk in a quiet place, where nothing distracts me.",
+       "It helps me when someone notices what I have managed to do, instead of pointing out what did not work."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Sleep disorders (Uyku bozuklukları)",
+        "why": "This page lists trouble with attention and concentration among the complaints of people who come in about sleep disorders.",
+        "src": {
+         "org": "Karaman İl Sağlık Müdürlüğü / Karaman Eğitim ve Araştırma Hastanesi",
+         "title": "Uyku Ünitesi",
+         "url": "https://karamaneah.saglik.gov.tr/TR-362552/uyku-unitesi.html",
+         "kind": "fact",
+         "upd": "2023-06-06"
+        }
+       },
+       {
+        "name": "Anxiety disorders (Anksiyete bozuklukları)",
+        "why": "This page says that restlessness, tension and trouble paying attention can go along with worry, under the name “anxiety disorder”.",
+        "src": {
+         "org": "Balıkesir İl Sağlık Müdürlüğü / Burhaniye Devlet Hastanesi",
+         "title": "Sıkça Sorulan Sorular",
+         "url": "https://burhaniyedh.saglik.gov.tr/TR-1389731/sikca-sorulan-sorular.html",
+         "kind": "fact",
+         "upd": "2025-12-09"
+        }
+       },
+       {
+        "name": "Attention-deficit/hyperactivity disorder (DEHB)",
+        "why": "This page describes problems with attention and impulsivity that can continue into adulthood and cause difficulty at work and in relationships under the name “attention-deficit/hyperactivity disorder”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab",
+       "trsgk170"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Trouble with people, set routines and sensory issues",
+      "lead": "Trouble talking or being with people, a strong need to do things your own way, or sounds, light and smells that are hard to bear.",
+      "scenes": [
+       "In a conversation it is hard for me to sense what the other person feels or what the mood is, and I often have the impression that we do not understand each other.",
+       "When I have to speak in front of other people or all eyes turn to me, I feel a lot of tension and end up avoiding it.",
+       "I can talk with people close to me, but in front of others my voice gets stuck in my throat.",
+       "When my usual way of doing things, the order of the steps or the place where I keep my things changes, I feel a very strong unease.",
+       "Noises, light and smells are too intense for me, and places with a lot of people are very hard for me.",
+       "It is hard for me to hear what others say, or my mood is low, and meeting people or talking with them has become very hard."
+      ],
+      "asks": [
+       "It helps me when someone speaks to me slowly and clearly.",
+       "It helps me when the important things are written down for me.",
+       "I would rather talk in a quiet place.",
+       "It helps me when someone tells me in advance that plans or ways of doing things are changing.",
+       "I would rather not be rushed, and have time to answer.",
+       "I would rather be able to answer in writing or with a short note instead of speaking."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Hearing loss (İşitme kaybı)",
+        "why": "This page explains that hearing loss that develops in adulthood can cut a person off from the people around them.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Haseki Eğitim ve Araştırma Hastanesi",
+         "title": "İşitme Kayıpları",
+         "url": "https://hasekieah.saglik.gov.tr/TR-515270/isitme-kayiplari-odyolog-nurcan-unal.html",
+         "kind": "fact",
+         "upd": "2022-03-03"
+        }
+       },
+       {
+        "name": "Social anxiety disorder (Sosyal fobi)",
+        "why": "This page describes wanting to avoid social situations out of fear of being seen negatively or disliked by others under the name “social anxiety disorder”.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Beylikdüzü Devlet Hastanesi",
+         "title": "Ruh Sağlığı ve Hastalıkları (Psikiyatri)",
+         "url": "https://beylikduzudh.saglik.gov.tr/TR-1440355/ruh-sagligi-ve-hastaliklari-psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page says that depression can seriously affect daily functioning and relationships.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Şile Devlet Hastanesi",
+         "title": "Psikiyatri",
+         "url": "https://siledh.saglik.gov.tr/TR-86622/psikiyatri.html",
+         "kind": "fact",
+         "upd": "2026-03-02"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab",
+       "trsgk170"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Trouble with reading, writing, or calculating",
+      "lead": "For when reading, writing or working with numbers is still hard even when you try.",
+      "scenes": [
+       "Reading a text takes me longer than other people, and I often have to read it again.",
+       "Even when I read, the content does not stay in my head, and it is hard for me to understand what is in documents or letters.",
+       "I have trouble with spelling: I make many mistakes, or letters or words go missing when I write.",
+       "My handwriting comes out uneven, and writing takes me a lot of time and effort.",
+       "I get stuck on simple calculations and on problems that are set out in a text.",
+       "I can speak and listen without difficulty, but with reading, writing and calculating I do not make the progress I expect, even when I put in a lot of time."
+      ],
+      "asks": [
+       "It helps me when I get texts in large print with more space between the lines, or in an easy-to-read version.",
+       "I would rather have important things read aloud to me or explained to me in person.",
+       "It helps me when I can write on a computer or a phone, or take notes with photos and voice recordings instead of writing by hand.",
+       "It helps me when I can use a calculator for calculations.",
+       "It helps me when I have more time to read, write and calculate.",
+       "I would rather get things one at a time, not all at once."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Cataract (Katarakt)",
+        "why": "This page uses the name “cataract” when blurred vision makes daily tasks, such as reading, hard.",
+        "src": {
+         "org": "Sakarya İl Sağlık Müdürlüğü / Ferizli İlçe Devlet Hastanesi",
+         "title": "Göz Hastalıkları",
+         "url": "https://ferizlidh.saglik.gov.tr/TR,285028/goz-hastaliklari.html",
+         "kind": "fact",
+         "upd": "2021-04-01"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page says that in depression it can be hard to take in what one reads or is told.",
+        "src": {
+         "org": "T.C. Sağlık Bakanlığı / Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Duygudurum Bozuklukları",
+         "url": "https://erenkoyruhsinireah.saglik.gov.tr/TR-127751/duygudurum-bozukluklari.html",
+         "kind": "fact",
+         "upd": "2018-02-27"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab"
+      ],
+      "crisis": []
+     },
+     "wave": {
+      "label": "Big mood swings",
+      "lead": "For times when your mood goes up and down a lot and it is hard to keep up with your own emotions.",
+      "scenes": [
+       "Periods of too much energy alternate with periods when my mood is so low that I can hardly move.",
+       "There are periods when I sleep very little and still have a lot of energy and cannot stop moving.",
+       "One idea after another comes to me and everything is left unfinished.",
+       "In periods of great euphoria I spend so much money that I have trouble because of it afterwards.",
+       "I get irritated over the smallest thing, and it is hard for me to hold back my emotions.",
+       "What I do when my mood is very high affects my relationships or my work."
+      ],
+      "asks": [
+       "It helps me when someone also asks about the periods when I feel an unusual amount of energy.",
+       "It helps me when someone takes the time to go through my ups and downs in mood with me.",
+       "It helps me when, before important decisions about money or work, someone encourages me to stop and think.",
+       "I would rather have physical causes taken into account too, including sleep, medicines and alcohol.",
+       "If someone notices that something in me has changed, I would rather they tell me without blaming me.",
+       "It helps me when someone hears me out, both when my mood is high and when it is low."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Bipolar disorder (Bipolar bozukluk)",
+        "why": "This page describes marked changes in mood and energy that can come in periods under the name “bipolar disorder”.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Depression (Depresyon)",
+        "why": "This page says that a low mood that goes on for a long time and affects daily life may call for a look at “depression”.",
+        "src": {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        }
+       },
+       {
+        "name": "Premenstrual dysphoric disorder (Premenstrüel disforik bozukluk)",
+        "why": "This page lists “premenstrual dysphoric disorder” among the conditions in which hormonal changes play a part.",
+        "src": {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Bakırköy Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi",
+         "title": "Kadın Ruh Sağlığı Merkezi",
+         "url": "https://bakirkoyruhsinireah.saglik.gov.tr/TR,101681/kadin-ruh-sagligi-merkezi.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       }
+      ],
+      "windows": [
+       "trahekim",
+       "trmhrs",
+       "trdisab"
+      ],
+      "crisis": []
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Knowing a name can make ordinary ups and downs look like symptoms",
+       "body": "When you know the name of an illness or of a developmental condition, a passing tiredness or an everyday slip can start to look like a symptom to you.\n\nFeelings can change how your body and your mood feel, and that is not imagination: it really happens. But sleeping little, stress, phone use or what is going on around you can also produce something similar.\n\nIf, when you read a name, you think “maybe it is this”, do not stop there: think of other reasons too. And if what is hard for you continues, you can talk about it as it is, even without a name for it.",
+       "srcs": []
+      },
+      {
+       "h": "Everyone has ups and downs",
+       "body": "Feeling sad, low or gloomy can happen to anyone from time to time. A doctor is the one who gives the name of an illness; to do this, they ask about what you are going through, your history and your living situation. If things stay hard, you can talk about them as they are, even without a name.",
+       "srcs": [
+        {
+         "org": "Sivas İl Sağlık Müdürlüğü / Divriği Sadık Özgür Devlet Hastanesi",
+         "title": "Ruh Sağlığı",
+         "url": "https://divrigisadikozgurdh.saglik.gov.tr/TR-279678/ruh-sagligi.html",
+         "kind": "fact",
+         "upd": "2026-10-31"
+        },
+        {
+         "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+         "title": "Sıkça Sorulan Sorular",
+         "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+         "kind": "fact",
+         "upd": "2026-01-21"
+        }
+       ]
+      },
+      {
+       "h": "You do not need a name to start talking",
+       "body": "You can tell your family physician about what you are going through as it is, even without the name of an illness. No co-payment is charged for an examination by a family physician. When you go to a state hospital with a referral from your family physician, the co-payment is lower. When you ask for an adjustment at work, you can describe what is hard for you and in which situations. Some rights and arrangements, however, depend on a health board report for persons with disabilities.",
+       "srcs": [
+        {
+         "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+         "title": "Aile Hekiminin Tanımı (Internet Archive copy, 2025)",
+         "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Sağlık Uygulama Tebliği",
+         "url": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=17229&mevzuatTur=Teblig&mevzuatTertip=5",
+         "kind": "fact",
+         "upd": "2026-07-01"
+        },
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Engelliler Hakkında Kanun",
+         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5378.pdf",
+         "kind": "fact",
+         "upd": "2005-07-07"
+        },
+        {
+         "org": "Republic of Türkiye Ministry of Family and Social Services",
+         "title": "Engelliler İçin Sağlık Kurulu Raporları",
+         "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "h": "Some procedures need a report",
+       "body": "For insured employees, the SGK temporary incapacity allowance for days you cannot work because of illness depends on a sick-leave report from a doctor or health board authorized by SGK. For rights and services for persons with disabilities, a health board report from a hospital authorized by the Ministry of Health is asked for. A health board report of this kind is also needed for disability arrangements in the ÖSYM exams for entering higher education. Whether a report is needed depends on the procedure; you can ask the office concerned before you apply.",
+       "srcs": [
+        {
+         "org": "Mevzuat Bilgi Sistemi",
+         "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu",
+         "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
+         "kind": "fact",
+         "upd": "2006-06-16"
+        },
+        {
+         "org": "Republic of Türkiye Ministry of Family and Social Services",
+         "title": "Engelliler İçin Sağlık Kurulu Raporları",
+         "url": "https://www.aile.gov.tr/sss/engelli-ve-yasli-hizmetleri-genel-mudurlugu/engelliler-icin-saglik-kurulu-raporlari/",
+         "kind": "fact",
+         "upd": "none"
+        },
+        {
+         "org": "Resmî Gazete",
+         "title": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelik",
+         "url": "https://www.resmigazete.gov.tr/eskiler/2022/03/20220308-13.htm",
+         "kind": "fact",
+         "upd": "2022-03-08"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "The name of an illness is not a tool for putting yourself above anyone",
+       "body": "The name of an illness is not a tool for putting yourself above anyone or for looking down on other people.\nSome people feel relief when they find a name for what they are going through. That matters.\nIt is also natural to want the people around us to understand us and to be kind to us.\n\nWhen you want someone to be kind to you, you can ask for it directly, without naming any illness.\nIt is easier to understand when you say two things together: what you find hard and what you would like the other person to do.\n\nFor example:\n“I have no energy today, so it helps me when someone speaks to me slowly.”\n“When I am told many things at once, I get lost; it helps me when someone explains them to me one by one.”\n“It is hard for me to remember what I hear; I would rather get the important things in writing, on paper or by e-mail.”\n“Places with a lot of people are hard for me; I would rather talk in a quiet place.”\n“I need a moment to answer; it helps me when someone waits a little.”\n“Right now I have a great many emotions at once; it helps me when someone listens to me first. Advice can come later.”\n“I am not feeling well today; it helps me when I can rest for a while.”\n“Sudden changes of plan throw me off balance; it helps me when someone tells me about them in advance.”\n“When someone speaks to me loudly, I get scared; it helps me when someone speaks calmly.”\n\nIf it is hard to say it well, you can write it on a piece of paper and hand it over. You can also show the “My difficulties” screen with the “Show in large size” button; it appears in this app when you choose a difficulty and answer the questions.\nIf you want to say the name of an illness or condition that you already know about, you can. Then too, it helps the other person to know right away what you find hard and what you would like them to do.\nSometimes the other person cannot do what you ask because of their own situation. Then the two of you can look for another way together.\n\nAt work you can ask in the same words: “It is hard for me to follow several instructions at once; I would rather get them in writing.”\n\nPlease do not use the list of names in this app to doubt the people around you.",
+       "srcs": []
+      },
+      {
+       "h": "About this app",
+       "body": "This is not a diagnosis. This list does not mean you have a diagnosis. This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace talking with a doctor.\n\nYour answers are not sent anywhere or saved on this device. They are gone when you close the app.\n\nSOYOGI is a nonprofit volunteer group based in Japan. This app has no connection to the Government of the Republic of Türkiye or to any institution named in it. The names of the institutions only show where the information comes from.\n\nThe information comes from pages of public institutions and is written by SOYOGI in its own words. Sources and dates are shown on each screen. Checked on 3 December 2026. Numbers and hours may change.\n\nIn an emergency, call 112.\n\nIt is you, not the app, who decides whether to ask for help.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "If something is making your daily life hard, you can talk with a professional about it. You do not need to know what it is called to do this.",
+      "src": {
+       "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+       "title": "Sıkça Sorulan Sorular",
+       "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+       "kind": "fact",
+       "upd": "2026-01-21"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "If some everyday tasks feel hard for you, you can tell your family physician. Even if you do not know which specialist to see, the family physician gives first-level health care and, if needed, will direct you to the right place.",
+       "src": {
+        "org": "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü",
+        "title": "Aile Hekiminin Tanımı (Internet Archive copy, 2025)",
+        "url": "https://web.archive.org/web/20250909184556/https://hsgm.saglik.gov.tr/tr/aile-hekimi-tanimi.html",
+        "kind": "fact",
+        "upd": "none"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "A short note about the names below:",
+      "text": "Below are names that pages of public institutions in Türkiye connect with similar difficulties. This list does not mean that you have a diagnosis. A doctor gives a name after talking with you.",
+      "src": {
+       "org": "İstanbul İl Sağlık Müdürlüğü / Büyükçekmece Mimar Sinan Devlet Hastanesi",
+       "title": "Sıkça Sorulan Sorular",
+       "url": "https://buyukcekmecedh.saglik.gov.tr/TR-1433782/sikca-sorulan-sorular.html",
+       "kind": "fact",
+       "upd": "2026-01-21"
+      }
+     },
+     "fewNote": "Only a few names could be confirmed on public health pages.",
+     "noNames": "We could not confirm names for this group on public health pages, so no list of names is shown here. You can still find places to get help in this app."
+    }
+   }
+  },
+  "idn": {
+   "id": "idn",
+   "name": {
+    "ja": "インドネシア",
+    "en": "Indonesia",
+    "fr": "Indonésie",
+    "de": "Indonesien",
+    "dech": "Indonesien",
+    "es": "Indonesia",
+    "esmx": "Indonesia",
+    "escl": "Indonesia",
+    "esar": "Indonesia",
+    "esuy": "Indonesia",
+    "esco": "Indonesia",
+    "nl": "Indonesië",
+    "ko": "인도네시아",
+    "zh": "印尼",
+    "zhhk": "印尼",
+    "it": "Indonesia",
+    "sv": "Indonesien",
+    "pt": "Indonésia",
+    "ptpt": "Indonésia",
+    "ar": "إندونيسيا",
+    "hi": "इंडोनेशिया",
+    "th": "อินโดนีเซีย",
+    "pl": "Indonezja",
+    "fil": "Indonesia",
+    "tr": "Endonezya",
+    "idn": "Indonesia"
+   },
+   "langs": [
+    "idn",
+    "en"
+   ],
+   "main": "idn",
+   "fallback": "idn",
+   "srcLang": "idn",
+   "freeHosts": [],
+   "adaptHosts": [],
+   "srcNote": {},
+   "factRef": true,
+   "ver": "2026-12-03",
+   "order": [
+    "mood",
+    "anxiety",
+    "repeat",
+    "after",
+    "sleep",
+    "eating",
+    "habit",
+    "attention",
+    "social",
+    "reading",
+    "wave"
+   ],
+   "links": {
+    "junbi": ""
+   },
+   "windows": [
+    {
+     "id": "idnurg",
+     "band": "now",
+     "tel": "112",
+     "tel2": "119",
+     "url": "",
+     "linkOk": false,
+     "idn": {
+      "name": "Nomor darurat 112 dan 119",
+      "desc": "Untuk keadaan darurat. 112 dijalankan oleh pemerintah daerah dan belum tersedia di semua daerah. 119 adalah nomor untuk ambulans.",
+      "hours": "Untuk keadaan darurat.",
+      "src": {
+       "org": "Kementerian Komunikasi dan Digital (Komdigi)",
+       "title": "Tentang Call Center 112 (salinan di Internet Archive 2026)",
+       "url": "https://web.archive.org/web/20260814034944/https://layanan112.komdigi.go.id/tentang",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Emergency numbers 112 and 119",
+      "desc": "For emergencies. 112 is run by local governments and is not yet available in every area. 119 is the ambulance number.",
+      "hours": "For emergencies.",
+      "src": {
+       "org": "Ministry of Communication and Digital Affairs (Komdigi)",
+       "title": "Tentang Call Center 112 (Internet Archive copy, 2026)",
+       "url": "https://web.archive.org/web/20260814034944/https://layanan112.komdigi.go.id/tentang",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Komunikasi dan Digital (Komdigi)",
+      "title": "Tentang Call Center 112 (salinan di Internet Archive 2026)",
+      "url": "https://web.archive.org/web/20260814034944/https://layanan112.komdigi.go.id/tentang",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnhealing",
+     "band": "now",
+     "tel": "119",
+     "tel2": "",
+     "url": "https://www.healing119.id/",
+     "linkOk": false,
+     "idn": {
+      "name": "Healing119 (Kemenkes)",
+      "desc": "Layanan Kemenkes untuk berbicara saat Anda merasa tertekan atau putus asa. Telepon 119 ekstensi 8, atau kirim pesan lewat tombol WhatsApp di www.healing119.id. Menurut FAQ Kemenkes, layanan ini berlangsung 24 jam, gratis, tidak perlu mendaftar, dan terbuka bagi siapa pun tanpa batas usia. Menurut FAQ yang sama, seluruh percakapan dijaga kerahasiaannya sesuai dengan prinsip privasi dan etika profesi. Jika belum terhubung, antrean mungkin sedang penuh; coba lagi atau gunakan chat WhatsApp.",
+      "hours": "24 jam",
+      "src": {
+       "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Healing119 (Ministry of Health)",
+      "desc": "A Ministry of Health service to talk to when you feel under pressure or hopeless. Call 119 extension 8, or send a message through the WhatsApp button at www.healing119.id. According to the Ministry of Health FAQ, the service runs 24 hours, is free, needs no registration, and is open to anyone with no age limit. The same FAQ says all conversations are kept confidential in line with privacy principles and professional ethics. If you cannot get through, the queue may be full; try again or use the WhatsApp chat.",
+      "hours": "24 hours",
+      "src": {
+       "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+      "title": "FAQ Layanan Hotline Healing119.id",
+      "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnsapa",
+     "band": "day",
+     "tel": "129",
+     "tel2": "",
+     "url": "https://laporsapa129.kemenpppa.go.id/",
+     "linkOk": false,
+     "idn": {
+      "name": "SAPA 129 (KemenPPPA)",
+      "desc": "Layanan KemenPPPA untuk pengaduan kekerasan terhadap perempuan dan anak. Telepon 129 atau WhatsApp 08111129129.",
+      "hours": "",
+      "src": {
+       "org": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+       "title": "SAPA 129",
+       "url": "https://laporsapa129.kemenpppa.go.id/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "SAPA 129 (KemenPPPA)",
+      "desc": "A KemenPPPA service for reporting violence against women and against anyone under 18. Call 129 or WhatsApp 08111129129.",
+      "hours": "",
+      "src": {
+       "org": "Ministry of Women’s Empowerment and Child Protection (KemenPPPA)",
+       "title": "SAPA 129",
+       "url": "https://laporsapa129.kemenpppa.go.id/",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+      "title": "SAPA 129",
+      "url": "https://laporsapa129.kemenpppa.go.id/",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnuptdppa",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "https://www.kemenpppa.go.id/data-dan-informasi/dinas-pppa-dan-uptd-ppa/uptd-ppa",
+     "linkOk": false,
+     "idn": {
+      "name": "UPTD PPA di provinsi dan kabupaten/kota",
+      "desc": "Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD PPA) ada di tingkat provinsi dan kabupaten/kota, tetapi belum ada di semua daerah.",
+      "hours": "",
+      "src": {
+       "org": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+       "title": "Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD PPA)",
+       "url": "https://www.kemenpppa.go.id/data-dan-informasi/dinas-pppa-dan-uptd-ppa/uptd-ppa",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "UPTD PPA (regional units)",
+      "desc": "Regional units for the protection of women and of anyone under 18 (UPTD PPA) exist at provincial and regency or city level, but not yet in every area.",
+      "hours": "",
+      "src": {
+       "org": "Ministry of Women’s Empowerment and Child Protection (KemenPPPA)",
+       "title": "Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD PPA)",
+       "url": "https://www.kemenpppa.go.id/data-dan-informasi/dinas-pppa-dan-uptd-ppa/uptd-ppa",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+      "title": "Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD PPA)",
+      "url": "https://www.kemenpppa.go.id/data-dan-informasi/dinas-pppa-dan-uptd-ppa/uptd-ppa",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnpuskesmas",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "",
+     "linkOk": false,
+     "idn": {
+      "name": "Puskesmas terdekat",
+      "desc": "Puskesmas terdekat. Anda dapat bertanya apakah tersedia layanan kesehatan jiwa.",
+      "hours": "",
+      "src": {
+       "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Your nearest Puskesmas",
+      "desc": "Your nearest Puskesmas (community health centre). You can ask whether mental health services are available.",
+      "hours": "",
+      "src": {
+       "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+      "title": "FAQ Layanan Hotline Healing119.id",
+      "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnrsj",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "",
+     "linkOk": false,
+     "idn": {
+      "name": "Rumah sakit dengan layanan kesehatan jiwa",
+      "desc": "Rumah sakit yang memiliki layanan kesehatan jiwa dan dokter spesialis jiwa. FAQ Healing119 menyebut rumah sakit seperti ini sebagai salah satu tempat yang dapat didatangi setelah sesi Healing119, bila Anda masih membutuhkan layanan lanjutan.",
+      "hours": "",
+      "src": {
+       "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "en": {
+      "name": "Hospitals with mental health services",
+      "desc": "A hospital with mental health services and a specialist doctor in mental health. The Healing119 FAQ names such a hospital as one of the places you can visit after a Healing119 session if you still need further support.",
+      "hours": "",
+      "src": {
+       "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "src": {
+      "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+      "title": "FAQ Layanan Hotline Healing119.id",
+      "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+      "kind": "fact",
+      "upd": "none"
+     }
+    },
+    {
+     "id": "idnkpd",
+     "band": "day",
+     "tel": "",
+     "tel2": "",
+     "url": "",
+     "linkOk": false,
+     "idn": {
+      "name": "Kartu Penyandang Disabilitas (KPD)",
+      "desc": "Kartu Penyandang Disabilitas dari Kementerian Sosial (Permensos 2/2021) diterbitkan bagi Penyandang Disabilitas yang sudah terdata dalam data nasional. Pendaftaran data dapat dilakukan langsung kepada lurah atau kepala desa di tempat tinggal, atau lewat laman resmi Kementerian Sosial.",
+      "hours": "",
+      "src": {
+       "org": "JDIH BPK",
+       "title": "Peraturan Menteri Sosial Republik Indonesia Nomor 2 Tahun 2021 tentang Kartu Penyandang Disabilitas",
+       "url": "https://peraturan.bpk.go.id/Download/164699/PERMENSOS%20NOMOR%202%20TAHUN%202021.pdf",
+       "kind": "fact",
+       "upd": "2021-04-22"
+      }
+     },
+     "en": {
+      "name": "Disability Card (KPD)",
+      "desc": "The Disability Card from the Ministry of Social Affairs (Social Affairs Ministry Regulation 2/2021) is issued to persons with disabilities who are already in the national data. Registering in that data can be done directly with the lurah or village head where one lives, or through the website of the Ministry of Social Affairs.",
+      "hours": "",
+      "src": {
+       "org": "JDIH BPK (Audit Board of the Republic of Indonesia legal database)",
+       "title": "Peraturan Menteri Sosial Republik Indonesia Nomor 2 Tahun 2021 tentang Kartu Penyandang Disabilitas",
+       "url": "https://peraturan.bpk.go.id/Download/164699/PERMENSOS%20NOMOR%202%20TAHUN%202021.pdf",
+       "kind": "fact",
+       "upd": "2021-04-22"
+      }
+     },
+     "src": {
+      "org": "JDIH BPK",
+      "title": "Peraturan Menteri Sosial Republik Indonesia Nomor 2 Tahun 2021 tentang Kartu Penyandang Disabilitas",
+      "url": "https://peraturan.bpk.go.id/Download/164699/PERMENSOS%20NOMOR%202%20TAHUN%202021.pdf",
+      "kind": "fact",
+      "upd": "2021-04-22"
+     }
+    }
+   ],
+   "idn": {
+    "groups": {
+     "mood": {
+      "label": "Murung, tidak bertenaga",
+      "lead": "Saat suasana hati lama terasa murung dan sulit menemukan tenaga untuk melakukan apa pun.",
+      "scenes": [
+       "Sepanjang hari, dari pagi sampai malam, suasana hati saya murung.",
+       "Hal-hal yang dulu membuat saya senang, sekarang tidak lagi terasa menyenangkan.",
+       "Saya tidak punya tenaga dan sulit berkonsentrasi, sehingga pekerjaan dan urusan rumah tidak terselesaikan.",
+       "Saya menyalahkan diri sendiri atas segalanya dan selalu membayangkan yang terburuk.",
+       "Pada malam hari saya tidak bisa tidur, atau justru tidur terlalu lama. Nafsu makan saya hilang dan tubuh saya terasa berat.",
+       "Kadang saya ingin menghilang atau tidak ada lagi di sini."
+      ],
+      "asks": [
+       "Saya terbantu bila ada yang menjelaskan apa yang perlu dilakukan, satu hal demi satu hal.",
+       "Saya perlu waktu untuk berpikir, jadi saya lebih suka tidak didesak untuk menjawab atau memutuskan.",
+       "Saya terbantu bila hal-hal penting diberikan secara tertulis.",
+       "Sebelum mendengar “Ayo semangat!” atau “Jangan lemah!”, saya terbantu bila ada yang lebih dulu mendengarkan saya.",
+       "Saya terbantu bila istirahat tidak dianggap sebagai kemalasan.",
+       "Saya terbantu bila kita memeriksa bersama apakah ada penyakit fisik atau obat yang saya minum yang ikut berpengaruh."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Burnout Syndrome (kelelahan kerja)",
+        "why": "Halaman ini memakai nama “Burnout Syndrome” untuk keadaan ketika seseorang merasa stres serta lelah secara emosional dan fisik. Judul halaman ini juga menyebutnya “Kelelahan Kerja”.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Pelayanan Kesehatan)",
+         "title": "Burnout Syndrome / Kelelahan Kerja (salinan di Internet Archive 2025)",
+         "url": "https://web.archive.org/web/20250117041305/https://yankes.kemkes.go.id/view_artikel/115/burnout-syndrome-kelelahan-kerja",
+         "kind": "fact",
+         "upd": "2022-06-24"
+        }
+       },
+       {
+        "name": "Depresi",
+        "why": "Halaman ini memakai nama “Depresi” untuk gangguan kesehatan mental dengan rasa sedih yang berlangsung lama, disertai hilangnya minat pada kegiatan sehari-hari yang biasa dilakukan.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Gangguan Bipolar",
+        "why": "Halaman ini memakai nama “Gangguan Bipolar” untuk suasana hati yang berubah secara ekstrem dan drastis, dari sangat gembira menjadi sangat sedih.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Kekhawatiran atau ketegangan yang kuat",
+      "lead": "Kekhawatiran yang tidak mau reda, jantung berdebar dan rasa gelisah, kesulitan di dekat orang lain atau saat keluar rumah, dan hal-hal serupa.",
+      "scenes": [
+       "Saat harus berbicara di depan orang lain atau diperhatikan mereka, saya sangat cemas sampai pikiran saya kosong.",
+       "Tiba-tiba jantung saya berdetak sangat cepat dan saya sulit bernapas. Saya takut hal itu terulang, dan karena itu saya sulit keluar rumah.",
+       "Tanpa alasan yang jelas, saya mengkhawatirkan satu hal demi satu hal, merasa sangat gelisah, dan kekurangan tenaga.",
+       "Saya merasa sulit berada di tempat yang sulit ditinggalkan, seperti angkutan umum, pusat perbelanjaan, atau keramaian, dan juga saat keluar rumah tanpa ditemani. Jadi saya menghindarinya.",
+       "Karena menghindari hal yang saya takuti, tempat yang saya datangi dan orang yang saya temui makin sedikit. Hidup saya terasa makin sempit.",
+       "Kekhawatiran itu tidak mau pergi dari kepala saya, dan pada malam hari saya sulit tertidur."
+      ],
+      "asks": [
+       "Saat berbicara, saya terbantu bila diberi waktu dan tidak diburu-buru.",
+       "Saya terbantu bila rencana dan jalannya seluruh kunjungan dijelaskan lebih dulu.",
+       "Saya lebih suka tidak ditanya pendapat secara mendadak di depan orang lain. Saya juga terbantu bila boleh menjawab secara tertulis.",
+       "Saat tidak enak badan, saya terbantu bila boleh keluar sebentar untuk beristirahat.",
+       "Saya lebih suka berbicara di tempat yang tenang dengan hanya sedikit orang.",
+       "Sebelum ada yang mengatakan bahwa saya terlalu banyak khawatir, saya terbantu bila mereka lebih dulu mendengarkan apa yang sulit bagi saya."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Kecemasan Umum (GAD)",
+        "why": "Halaman ini memakai nama “Gangguan Kecemasan Umum (GAD)” untuk gangguan mental berupa rasa cemas berlebihan yang terus berlanjut dan sulit dikendalikan.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Gangguan Kecemasan Sosial",
+        "why": "Halaman ini memakai nama “Gangguan Kecemasan Sosial” untuk rasa cemas yang berlebihan ketika berada di keramaian atau dalam situasi sosial, karena takut dihakimi, diejek, atau merasa malu di depan orang lain.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Fobia",
+        "why": "Halaman ini memakai nama “Fobia” untuk ketakutan dan kecemasan berlebihan yang muncul karena hal tertentu, misalnya ruang tertutup, atau karena pengalaman di masa lalu.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Gangguan Panik (panic disorder)",
+        "why": "Halaman ini memakai nama “Panic Disorder” untuk serangan panik yang muncul mendadak, tanpa tanda apa pun sebelumnya, dan bisa berulang.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Sulit berhenti memeriksa atau mengulang",
+      "lead": "Saat Anda memeriksa pintu atau kompor berulang kali, mencuci tangan atau mengulang tindakan lain, dan sulit berhenti meski ingin.",
+      "scenes": [
+       "Saat keluar rumah, saya harus memeriksa berulang kali bahwa pintu sudah terkunci dan api kompor sudah padam. Tanpa itu, saya tidak bisa pergi dengan tenang.",
+       "Saya mencuci tangan atau seluruh badan makin sering, dan meskipun ingin berhenti, saya tidak bisa.",
+       "Kekhawatiran yang sama masuk ke kepala saya berulang kali dan saya tidak bisa berhenti memikirkannya, padahal saya ingin.",
+       "Bila barang tidak rapi, atau tidak dikerjakan menurut urutan yang saya tetapkan, saya dikuasai rasa gelisah lalu merapikannya lagi atau mengulang dari awal.",
+       "Memeriksa memakan waktu begitu lama sehingga saya berangkat lebih lambat dari rencana, atau terlambat ke janji temu dan ke tempat kerja.",
+       "Saya mengeluarkan suara atau menggerakkan badan di luar kehendak saya, dan sulit berhenti meski saya berusaha."
+      ],
+      "asks": [
+       "Saya lebih suka tidak dikatakan berlebihan. Saya terbantu bila ada yang lebih dulu mendengarkan saya.",
+       "Memeriksa memakan waktu, jadi saya terbantu bila ada waktu tambahan untuk itu.",
+       "Saat rencana atau langkah berikutnya berubah, saya terbantu bila diberi tahu lebih dulu.",
+       "Saya lebih suka tidak ditunjuk-tunjuk atau ditertawakan di depan orang lain karena memeriksa sesuatu atau mencuci tangan.",
+       "Saya terbantu bila penjelasan dan petunjuk diberikan satu per satu dan secara tertulis.",
+       "Sebelum kita memutuskan langkah berikutnya, saya terbantu bila ada yang mendengarkan kekhawatiran saya dan bila kita memutuskannya bersama dengan tenang."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Obsesif Kompulsif (OCD)",
+        "why": "Halaman ini memakai nama “Obsessive Compulsive Disorder (OCD)” untuk keadaan ketika seseorang mengulang-ulang tindakan tertentu agar rasa cemas di pikirannya berkurang, misalnya berkali-kali mencuci tangan atau memeriksa kunci pintu.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Autism Spectrum Disorder (ASD)",
+        "why": "Halaman ini memakai nama “Autism Spectrum Disorder (ASD)” untuk sekelompok gangguan perkembangan otak yang menyangkut interaksi sosial, komunikasi dengan dan tanpa kata-kata, serta perilaku yang terbatas dan berulang.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Ayo Sehat)",
+         "title": "Autisme (salinan di Internet Archive 2023)",
+         "url": "https://web.archive.org/web/20231014005537/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/autisme",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "Masih terpengaruh setelah pengalaman yang berat",
+      "lead": "Kenangan yang terus datang kembali, tidur yang buruk, atau ketegangan yang tidak hilang setelah pengalaman yang berat.",
+      "scenes": [
+       "Hal sekecil apa pun bisa tiba-tiba menghidupkan kembali kejadian dan perasaan pada saat yang sangat berat itu.",
+       "Saya terus mengalami mimpi buruk yang mirip, dan pada banyak malam saya tidak bisa tidur nyenyak.",
+       "Saya selalu merasa tegang, dan suara kecil atau hal tak terduga pun membuat saya terkejut.",
+       "Bila bisa, saya menghindari tempat, orang, dan pembicaraan yang mengingatkan saya pada kejadian itu, dan hidup sehari-hari saya terus menyempit.",
+       "Rasanya seperti ada sesuatu di dalam diri saya yang padam, dan saya tidak bisa merasakan hal yang sama terhadap keluarga dan teman seperti dulu.",
+       "Saya makin menyalahkan diri sendiri, atau makin sulit mempercayai orang di sekitar saya."
+      ],
+      "asks": [
+       "Saya lebih suka tidak ditanya setiap detail dari apa yang terjadi. Saya ingin menceritakannya dengan kecepatan saya sendiri dan hanya sejauh yang saya sanggup.",
+       "Suara, tempat, dan pembicaraan tertentu membuat semuanya kembali. Saya terbantu bila ada yang memahami bahwa saya lebih suka menghindarinya.",
+       "Saya terbantu bila tidak ada yang berbicara kepada saya secara tiba-tiba dari belakang atau membuat suara keras di dekat saya.",
+       "Saat berbicara terlalu sulit, saya ingin bisa menyerahkan sesuatu yang tertulis.",
+       "Ada hari ketika saya tidak tidur atau kelelahan tidak hilang. Saya lebih suka hal ini tidak dianggap sebagai kemalasan.",
+       "Saya lebih suka tidak didesak dengan kata-kata seperti “Lupakan saja” atau “Jangan dipikirkan lagi”. Saya terbantu bila ada tempat untuk berbicara dengan tenang."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Stres Pasca Trauma (PTSD)",
+        "why": "Halaman ini memakai nama “Gangguan Stres Pasca Trauma (PTSD)” untuk gangguan mental yang muncul setelah seseorang mengalami atau melihat langsung peristiwa yang mengerikan, bahkan yang membahayakan jiwa, dan menimbulkan trauma.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Fobia",
+        "why": "Halaman ini memakai nama “Fobia” untuk ketakutan dan kecemasan berlebihan, dan menyebut bahwa hal itu dapat muncul karena pengalaman di masa lalu.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnsapa",
+       "idnuptdppa",
+       "idnpuskesmas"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Sulit tidur",
+      "lead": "Sulit tertidur, terbangun pada malam hari, sulit bangun pagi, atau rasa kantuk yang kuat pada siang hari.",
+      "scenes": [
+       "Meski sudah berbaring di tempat tidur, saya butuh waktu sangat lama untuk bisa tertidur.",
+       "Saya terbangun berulang kali pada malam hari dan tidak tidur nyenyak sampai pagi.",
+       "Saat waktunya bangun, saya tidak sanggup, dan saya berulang kali terlambat ke tempat kerja atau kelas.",
+       "Pada siang hari rasa kantuk yang sangat kuat menyerang saya, dan saya hampir tertidur saat rapat atau saat mengemudi.",
+       "Orang terdekat saya mengatakan bahwa saya mendengkur sangat keras dan napas saya seperti terhenti saat tidur.",
+       "Pada sore dan malam hari, kaki saya terasa tidak nyaman sehingga saya tidak bisa beristirahat atau tidur."
+      ],
+      "asks": [
+       "Saya terbantu bila ada yang meluangkan waktu menanyakan tidur saya: berapa lama saya butuh untuk tertidur, apakah saya terbangun pada malam hari, seberapa sulit saya bangun, dan seberapa mengantuk saya pada siang hari.",
+       "Saya terbantu bila kita bersama-sama menelusuri obat yang saya minum serta kebiasaan saya dengan kopi, alkohol, dan rokok, untuk melihat apakah ada yang ikut berpengaruh.",
+       "Saya terbantu bila tidak ada yang menganggap ini soal sikap, dan bila kesehatan fisik serta suasana hati saya juga diperhatikan.",
+       "Saya terbantu bila saya bisa menyerahkan catatan jam tidur dan jam bangun saya, dan bila ada yang melihatnya dengan tenang.",
+       "Jika saya harus minum obat, saya terbantu bila ada yang menjelaskan dengan kata-kata sederhana cara kerjanya dan hal yang perlu diperhatikan.",
+       "Pagi hari sangat berat bagi saya, jadi saya lebih suka janji temu pada sore hari."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Insomnia",
+        "why": "Halaman ini memakai nama “Insomnia” untuk keadaan ketika seseorang susah tidur, atau tidurnya tidak nyenyak.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "5 Tips Mengatasi Insomnia",
+         "url": "https://kemkes.go.id/id/5-tips-mengatasi-insomnia",
+         "kind": "fact",
+         "upd": "2022-09-17"
+        }
+       },
+       {
+        "name": "Gangguan Tidur",
+        "why": "Halaman ini memakai nama “Gangguan Tidur” untuk sekelompok kondisi ketika jumlah, kualitas, atau waktu tidur terganggu.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Pelayanan Kesehatan)",
+         "title": "Yuks… Mengenal Gangguan Tidur (salinan di Internet Archive 2024)",
+         "url": "https://web.archive.org/web/20240809185051/https://yankes.kemkes.go.id/view_artikel/502/yuks-mengenal-gangguan-tidur",
+         "kind": "fact",
+         "upd": "2022-07-26"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Kesulitan makan",
+      "lead": "Saat makan menjadi sulit: nyaris tidak bisa makan, tidak bisa berhenti, atau makan terasa menakutkan.",
+      "scenes": [
+       "Saya tidak ingin makan, dan sudah berhari-hari makanan nyaris tidak bisa masuk.",
+       "Saat mulai makan, saya tidak bisa berhenti, dan kadang saya makan sampai merasa mual.",
+       "Di luar kehendak saya, saya terus memikirkan makanan dan sulit berkonsentrasi pada hal lain.",
+       "Saya hanya bisa makan sedikit jenis makanan dan menghindari banyak makanan, karena rasa, bau, atau teksturnya sangat tidak enak bagi saya.",
+       "Sejak makanan pernah tersangkut di tenggorokan atau sejak saya mulai muntah, saya takut makan.",
+       "Pada malam hari kadang saya makan dalam keadaan setengah tidur, dan paginya kadang saya tidak ingat apa-apa."
+      ],
+      "asks": [
+       "Saya lebih suka tidak ada komentar tentang tubuh atau penampilan saya.",
+       "Saya terbantu bila tidak ada yang memaksa atau mendesak saya untuk makan.",
+       "Saat makan bersama dalam kelompok, saya terbantu bila bisa memilih tempat atau waktu lain.",
+       "Saya terbantu bila ada yang lebih dulu menanyakan apa yang bisa saya makan dan bau atau tekstur apa yang sulit bagi saya.",
+       "Saya terbantu bila ada yang menjelaskan lebih dulu bagaimana janji temu akan berjalan dan pemeriksaan apa yang akan dilakukan.",
+       "Saya lebih suka bisa menyerahkan secara tertulis hal yang sulit saya ucapkan dengan lantang."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anoreksia Nervosa",
+        "why": "Halaman ini memakai nama “Anoreksia Nervosa” untuk gangguan mental ketika seseorang makan kurang dari yang diperlukan tubuhnya, karena terobsesi menjadi kurus dan terus menurunkan berat badan.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Bulimia",
+        "why": "Halaman ini memakai nama “Bulimia” untuk pola makan sangat banyak dalam waktu singkat, lalu disusul upaya “pembersihan” agar berat badan tidak naik.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Ayo Sehat)",
+         "title": "Bulimia (salinan di Internet Archive 2023)",
+         "url": "https://web.archive.org/web/20231014043522/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/bulimia",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Binge Eating Disorder",
+        "why": "Halaman ini memakai nama “Binge Eating Disorder” (gangguan makan berlebihan) untuk keadaan ketika seseorang tidak bisa mengendalikan cara makannya, sehingga makan lebih cepat dan lebih banyak, bahkan ketika tidak lapar dan sudah kenyang.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Sulit berhenti minum, berjudi, atau bermain gim",
+      "lead": "Saat Anda ingin berhenti atau mengurangi, tetapi belum berhasil.",
+      "scenes": [
+       "Saya memutuskan untuk berhenti atau mengurangi, tetapi kemudian sadar bahwa semuanya tetap sama seperti dulu.",
+       "Saya tidak bisa menepati batas waktu, jumlah, atau uang yang saya tetapkan sendiri untuk hari itu.",
+       "Saya menyembunyikan dari orang terdekat bahwa saya minum alkohol, berjudi, atau bermain gim, atau saya berdalih dengan berbagai alasan.",
+       "Saya begadang bermain gim, pagi hari sulit bangun, dan makin sering terlambat ke tempat kerja atau sekolah, atau tidak datang sama sekali.",
+       "Saat saya kalah uang dalam taruhan olahraga, gim daring, atau mesin slot, saya ingin mendapatkannya kembali dan bermain lagi.",
+       "Saya tahu ini merugikan tubuh saya, tetapi saya tidak berhasil minum lebih sedikit."
+      ],
+      "asks": [
+       "Saya terbantu jika lebih dulu ada yang mendengarkan saya, tanpa menyalahkan dan tanpa cepat menyimpulkan.",
+       "Saya terbantu jika ada yang bersama saya melihat langkah demi langkah seperti apa hari-hari saya dengan masalah ini dan kesulitan apa yang ditimbulkannya.",
+       "Alangkah baiknya jika tidur dan kesehatan fisik saya juga diperiksa.",
+       "Saya terbantu jika ada yang menyebutkan dengan jelas ke mana saya bisa mencari dukungan dan tempat mana yang bisa saya datangi.",
+       "Akan baik jika saya tahu apakah anggota keluarga atau orang terdekat dapat ikut menemani saya saat janji temu.",
+       "Saya lebih suka jika lebih dulu diberi tahu siapa saja yang akan mengetahui apa yang saya ceritakan, dan sejauh mana."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Perjudian (gambling disorder)",
+        "why": "Halaman ini memakai nama “Gangguan Perjudian” untuk pola perilaku berjudi yang berulang, baik secara luring maupun daring lewat internet.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Tingkat Candu Judi Online Seperti Zat Adiktif",
+         "url": "https://kemkes.go.id/eng/tingkat-candu-judi-online-seperti-zat-adiktif",
+         "kind": "fact",
+         "upd": "2024-07-10"
+        }
+       },
+       {
+        "name": "Kecanduan Game (game disorder)",
+        "why": "Halaman ini dari tahun 2018 memakai nama “Kecanduan Game” dan menyebut bahwa bermain game baru dimasukkan ke kategori gangguan mental bila sampai menyebabkan distress dan disfungsi.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Bermain Game Online: Mengisi Waktu Luang, Bersenang-senang atau Ketergantungan",
+         "url": "https://kemkes.go.id/id/%20bermain-game-online-mengisi-waktu-luang-bersenang-senang-ketergantungan",
+         "kind": "fact",
+         "upd": "2018-07-06"
+        }
+       },
+       {
+        "name": "Gangguan Bipolar",
+        "why": "Halaman ini memakai nama “Gangguan Bipolar” dan menjelaskan bahwa dalam keadaan mania, seseorang dapat melakukan hal yang merugikan dirinya, seperti menghamburkan uang atau berjudi.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Sulit memusatkan perhatian atau menyusun rencana",
+      "lead": "Sulit fokus, mengerjakan sesuatu selangkah demi selangkah, atau mengingat berbagai hal.",
+      "scenes": [
+       "Bahkan saat seseorang berbicara kepada saya, pikiran saya melayang ke tempat lain tanpa saya sadari.",
+       "Saya tidak bisa menyelesaikan pekerjaan atau urusan rumah secara berurutan, dan saya sering melewatkan tenggat waktu.",
+       "Saya sering lupa apa yang diminta atau apa yang seharusnya dikerjakan, atau saya menghilangkan barang.",
+       "Saat saya mengerjakan satu tugas dalam waktu lama, saya mulai membuat semakin banyak kesalahan kecil karena kurang teliti.",
+       "Saya sulit duduk diam lama-lama, dan merasa gelisah sehingga tidak bisa berhenti bergerak.",
+       "Orang-orang di sekitar saya mengatakan bahwa saya sering lupa sesuatu atau terlambat."
+      ],
+      "asks": [
+       "Saya terbantu jika instruksi diberikan satu per satu.",
+       "Saya lebih suka menerima hal-hal penting secara tertulis.",
+       "Saya terbantu jika ada yang mengingatkan saya tentang tenggat waktu dan janji temu jauh-jauh hari.",
+       "Saya terbantu jika orang tidak meminta banyak hal sekaligus, tetapi membaginya menjadi bagian-bagian kecil.",
+       "Saya lebih suka berbicara di tempat yang tenang, tanpa hal yang mengganggu.",
+       "Saya terbantu jika ada yang memperhatikan apa yang berhasil saya lakukan, bukan menunjuk apa yang tidak berjalan."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Kesulitan dalam pergaulan, rutinitas, atau indra",
+      "lead": "Sulit berbicara atau bersama orang lain, sangat perlu melakukan sesuatu dengan cara sendiri, atau suara, cahaya, dan bau terasa sulit ditahan.",
+      "scenes": [
+       "Dalam percakapan, saya sulit merasakan apa yang dirasakan orang lain atau bagaimana suasananya, dan saya sering merasa kami tidak saling memahami.",
+       "Saat harus berbicara di depan orang lain atau semua mata tertuju pada saya, saya merasa sangat tegang dan akhirnya menghindarinya.",
+       "Dengan orang terdekat saya bisa berbicara, tetapi di depan orang lain suara saya seperti tertahan di tenggorokan.",
+       "Saat cara saya biasa melakukan sesuatu, urutan langkahnya, atau tempat saya menyimpan barang berubah, saya merasa sangat gelisah.",
+       "Suara bising, cahaya, dan bau terlalu kuat bagi saya, dan tempat yang ramai sangat sulit bagi saya.",
+       "Saya sulit mendengar apa yang dikatakan orang lain, atau suasana hati saya sedang rendah, dan bertemu atau berbicara dengan orang menjadi sangat sulit."
+      ],
+      "asks": [
+       "Saya terbantu jika orang berbicara kepada saya dengan pelan dan jelas.",
+       "Saya terbantu jika hal-hal penting dituliskan untuk saya.",
+       "Saya lebih suka berbicara di tempat yang tenang.",
+       "Saya terbantu jika ada yang memberi tahu saya sebelumnya bahwa rencana atau cara kerja akan berubah.",
+       "Saya lebih suka tidak diburu-buru dan diberi waktu untuk menjawab.",
+       "Saya lebih suka bisa menjawab secara tertulis atau dengan catatan singkat, bukan berbicara."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Kecemasan Sosial",
+        "why": "Halaman ini memakai nama “Gangguan Kecemasan Sosial” untuk rasa cemas yang berlebihan ketika berada di keramaian atau dalam situasi sosial, karena takut dihakimi, diejek, atau merasa malu di depan orang lain.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Autism Spectrum Disorder (ASD)",
+        "why": "Halaman ini memakai nama “Autism Spectrum Disorder (ASD)” untuk sekelompok gangguan perkembangan otak yang menyangkut interaksi sosial, komunikasi dengan dan tanpa kata-kata, serta perilaku yang terbatas dan berulang.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Ayo Sehat)",
+         "title": "Autisme (salinan di Internet Archive 2023)",
+         "url": "https://web.archive.org/web/20231014005537/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/autisme",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Kesulitan membaca, menulis, atau berhitung",
+      "lead": "Saat membaca, menulis, atau berhitung masih terasa sulit meskipun sudah berusaha.",
+      "scenes": [
+       "Membaca teks memerlukan waktu lebih lama bagi saya daripada bagi orang lain, dan saya sering harus membacanya lagi.",
+       "Meski sudah membaca, isinya tidak tertinggal di kepala saya, dan saya sulit memahami isi dokumen atau surat.",
+       "Saya kesulitan dalam ejaan: saya banyak membuat kesalahan, atau huruf dan kata hilang saat saya menulis.",
+       "Tulisan tangan saya tidak rata, dan menulis memerlukan banyak waktu dan tenaga bagi saya.",
+       "Saya tersendat pada hitungan sederhana dan pada soal yang dijelaskan dalam bentuk teks.",
+       "Saya bisa berbicara dan mendengarkan tanpa kesulitan, tetapi dalam membaca, menulis, dan berhitung saya tidak maju sebagaimana yang saya harapkan, meski sudah banyak waktu yang saya berikan."
+      ],
+      "asks": [
+       "Saya terbantu jika menerima teks dengan huruf besar dan jarak antarbaris yang lebih lebar, atau dalam versi yang mudah dibaca.",
+       "Saya lebih suka jika hal-hal penting dibacakan atau dijelaskan langsung kepada saya.",
+       "Saya terbantu jika bisa menulis di komputer atau ponsel, atau mencatat dengan foto dan rekaman suara, bukan menulis dengan tangan.",
+       "Saya terbantu jika bisa memakai kalkulator untuk menghitung.",
+       "Saya terbantu jika punya lebih banyak waktu untuk membaca, menulis, dan berhitung.",
+       "Saya lebih suka menerima hal satu per satu, bukan sekaligus."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Disleksia",
+        "why": "Halaman ini memakai nama “Disleksia” untuk gangguan dalam proses belajar yang ditandai dengan kesulitan membaca, menulis, atau mengeja, dan menyebut bahwa disleksia dapat dijumpai pada orang dewasa.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Pelayanan Kesehatan)",
+         "title": "Mengenal Disleksia (salinan di Internet Archive 2024)",
+         "url": "https://web.archive.org/web/20241209110313/https://yankes.kemkes.go.id/view_artikel/1434/mengenal-disleksia",
+         "kind": "fact",
+         "upd": "2022-08-31"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "Suasana hati naik turun dengan besar",
+      "lead": "Saat suasana hati naik dan turun dengan tajam, dan sulit mengimbangi perasaan sendiri.",
+      "scenes": [
+       "Masa penuh energi yang berlebihan silih berganti dengan masa ketika suasana hati saya begitu rendah sehingga saya nyaris tidak bisa bergerak.",
+       "Ada masa ketika saya tidur sangat sedikit, tetapi masih penuh energi dan tidak bisa berhenti bergerak.",
+       "Satu gagasan datang setelah gagasan lain, dan semuanya tidak terselesaikan.",
+       "Pada masa ketika saya sangat gembira, saya menghabiskan begitu banyak uang sehingga sesudahnya saya kesulitan karenanya.",
+       "Saya mudah jengkel karena hal sekecil apa pun, dan sulit bagi saya menahan emosi.",
+       "Apa yang saya lakukan saat suasana hati saya sangat tinggi berdampak pada hubungan atau pekerjaan saya."
+      ],
+      "asks": [
+       "Saya terbantu jika ada yang juga bertanya tentang masa ketika saya merasa memiliki energi yang tidak seperti biasanya.",
+       "Saya terbantu jika ada yang meluangkan waktu untuk melewati naik turunnya suasana hati saya bersama saya.",
+       "Saya terbantu jika, sebelum keputusan penting soal uang atau pekerjaan, ada yang mengajak saya berhenti sejenak dan berpikir.",
+       "Saya lebih suka jika penyebab fisik juga dipertimbangkan, termasuk tidur, obat, dan alkohol.",
+       "Jika ada yang melihat bahwa sesuatu pada diri saya berubah, saya lebih suka jika dia mengatakannya tanpa menyalahkan.",
+       "Saya terbantu jika ada yang mendengarkan saya, baik saat suasana hati saya tinggi maupun saat rendah."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gangguan Bipolar",
+        "why": "Halaman ini memakai nama “Gangguan Bipolar” untuk suasana hati yang berubah secara ekstrem dan drastis, dari sangat gembira menjadi sangat sedih.",
+        "src": {
+         "org": "Kementerian Kesehatan Republik Indonesia",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": [],
+      "fewNote": true
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Mengetahui sebuah nama dapat membuat naik turun yang biasa tampak seperti gejala",
+       "body": "Saat Anda mengetahui nama suatu penyakit atau gangguan perkembangan, rasa lelah sesaat atau kekeliruan kecil sehari-hari bisa mulai tampak seperti gejala.\n\nPerasaan dapat mengubah cara tubuh dan suasana hati terasa, dan itu bukan khayalan: hal itu memang terjadi. Tetapi kurang tidur, stres, pemakaian ponsel, atau hal-hal yang sedang terjadi di sekitar Anda juga dapat menimbulkan rasa yang mirip.\n\nJika setelah membaca sebuah nama Anda berpikir “jangan-jangan ini”, jangan berhenti di situ: pikirkan juga alasan lain. Dan jika hal yang sulit bagi Anda terus berlanjut, Anda dapat membicarakannya apa adanya, bahkan tanpa sebuah nama.",
+       "srcs": []
+      },
+      {
+       "h": "Siapa pun bisa mengalami naik turun",
+       "body": "Siapa pun dapat merasa lelah karena tekanan. Salah satu peraturan pemerintah di bidang kesehatan menyebut seseorang mengalami gangguan jiwa bila ada gangguan dalam pikiran, perilaku, dan perasaan yang berbentuk sekumpulan gejala dan/atau perubahan perilaku bermakna, serta dapat menimbulkan penderitaan dan hambatan dalam menjalankan fungsi, dan terdiagnosis sebagai gangguan jiwa sesuai kriteria diagnosis yang ditetapkan. Satu jawaban di aplikasi ini bukan diagnosis.",
+       "srcs": [
+        {
+         "org": "JDIH BPK",
+         "title": "Peraturan Pemerintah Republik Indonesia Nomor 28 Tahun 2024 tentang Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan",
+         "url": "https://peraturan.bpk.go.id/Download/353434/PP%20Nomor%2028%20Tahun%202024.pdf",
+         "kind": "fact",
+         "upd": "2024-07-26"
+        }
+       ]
+      },
+      {
+       "h": "Anda dapat membicarakan apa yang Anda alami",
+       "body": "Undang-undang tentang penyandang disabilitas menyebut akomodasi yang layak, yaitu modifikasi dan penyesuaian yang tepat dan diperlukan. Untuk pekerja penyandang disabilitas, undang-undang yang sama menyebut hal yang dapat diberikan pemberi kerja, seperti waktu istirahat, jadwal kerja yang fleksibel, dan asistensi. Anda dapat menjelaskan apa yang sulit dan bantuan apa yang diperlukan. Tidak semua permintaan selalu dapat dipenuhi.",
+       "srcs": [
+        {
+         "org": "JDIH BPK",
+         "title": "Undang-Undang Republik Indonesia Nomor 8 Tahun 2016 tentang Penyandang Disabilitas",
+         "url": "https://peraturan.bpk.go.id/Download/26352/UU%20Nomor%208%20Tahun%202016.pdf",
+         "kind": "fact",
+         "upd": "2016-04-15"
+        }
+       ]
+      },
+      {
+       "h": "Beberapa urusan meminta surat keterangan",
+       "body": "Untuk upah saat sakit, undang-undang tentang perlindungan ketenagakerjaan menyebut pemberi kerja wajib membayar upah bila pekerja sakit sehingga tidak dapat melakukan pekerjaan, dan penjelasannya menyebut sakit menurut keterangan dokter. Untuk Kartu Penyandang Disabilitas, peraturan Menteri Sosial menyebut bahwa orang yang mendaftar secara langsung kepada lurah atau kepala desa melampirkan surat keterangan bukti disabilitas yang ditandatangani petugas kesehatan setempat atau pekerja sosial. Healing119 tidak memberikan surat keterangan. Sebelum memulai suatu urusan, tanyakan dulu surat apa yang diperlukan kepada kantor yang mengurusnya.",
+       "srcs": [
+        {
+         "org": "JDIH BPK",
+         "title": "Undang-Undang Republik Indonesia Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan",
+         "url": "https://peraturan.bpk.go.id/Download/425330/UU%20Nomor%2027%20Tahun%202026.pdf",
+         "kind": "fact",
+         "upd": "2026-10-28"
+        },
+        {
+         "org": "JDIH BPK",
+         "title": "Peraturan Menteri Sosial Republik Indonesia Nomor 2 Tahun 2021 tentang Kartu Penyandang Disabilitas",
+         "url": "https://peraturan.bpk.go.id/Download/164699/PERMENSOS%20NOMOR%202%20TAHUN%202021.pdf",
+         "kind": "fact",
+         "upd": "2021-04-22"
+        },
+        {
+         "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+         "title": "FAQ Layanan Hotline Healing119.id",
+         "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "Nama penyakit bukan alat untuk merasa lebih tinggi dari siapa pun",
+       "body": "Nama suatu penyakit bukan alat untuk menempatkan diri di atas siapa pun atau memandang rendah orang lain.\nBagi sebagian orang, menemukan nama untuk apa yang mereka alami terasa melegakan. Itu penting.\nWajar juga jika kita ingin orang di sekitar kita memahami kita dan bersikap baik kepada kita.\n\nSaat Anda ingin seseorang bersikap baik kepada Anda, Anda dapat memintanya langsung, tanpa menyebut nama penyakit apa pun.\nLebih mudah dipahami jika Anda menyampaikan dua hal sekaligus: apa yang sulit bagi Anda dan apa yang Anda harapkan dilakukan orang itu.\n\nMisalnya:\n“Hari ini saya kurang bertenaga, jadi saya terbantu jika ada yang berbicara pelan kepada saya.”\n“Saat banyak hal disampaikan sekaligus, saya kebingungan; saya terbantu jika ada yang menjelaskannya satu per satu.”\n“Saya sulit mengingat apa yang saya dengar; saya lebih suka menerima hal penting secara tertulis, di atas kertas atau lewat e-mail.”\n“Tempat yang ramai sulit bagi saya; saya lebih suka berbicara di tempat yang tenang.”\n“Saya butuh waktu sebentar untuk menjawab; saya terbantu jika ada yang menunggu sebentar.”\n“Saat ini ada banyak sekali perasaan dalam diri saya sekaligus; saya terbantu jika ada yang mendengarkan saya lebih dulu. Nasihat bisa menyusul nanti.”\n“Hari ini saya kurang sehat; saya terbantu jika bisa beristirahat sebentar.”\n“Perubahan rencana yang mendadak membuat saya goyah; saya terbantu jika ada yang memberi tahu saya lebih dulu.”\n“Saat ada yang berbicara keras kepada saya, saya takut; saya terbantu jika ada yang berbicara dengan tenang.”\n\nJika sulit mengatakannya dengan baik, Anda dapat menuliskannya di secarik kertas dan menyerahkannya. Anda juga dapat menunjukkan layar “Kekhawatiran saya” dengan tombol “Tampilkan besar”; layar itu muncul di aplikasi ini saat Anda memilih satu kesulitan dan menjawab pertanyaannya.\nJika Anda ingin menyebut nama penyakit atau gangguan yang sudah Anda ketahui, Anda boleh melakukannya. Dalam hal itu pun, orang lain terbantu jika langsung tahu apa yang sulit bagi Anda dan apa yang Anda harapkan dilakukannya.\nKadang orang lain tidak dapat melakukan apa yang Anda minta karena keadaannya sendiri. Jika begitu, Anda berdua dapat mencari cara lain bersama-sama.\n\nDi tempat kerja Anda dapat meminta dengan kata-kata yang sama: “Saya sulit mengikuti beberapa instruksi sekaligus; saya lebih suka menerimanya secara tertulis.”\n\nMohon jangan gunakan daftar nama di aplikasi ini untuk meragukan orang di sekitar Anda.",
+       "srcs": []
+      },
+      {
+       "h": "Tentang aplikasi ini",
+       "body": "Ini bukan diagnosis. Daftar ini tidak memutuskan ada atau tidaknya penyakit atau gangguan pada diri Anda.\n\nSOYOGI adalah kelompok relawan nirlaba yang berbasis di Jepang. Aplikasi ini tidak memiliki hubungan dengan Pemerintah Republik Indonesia atau dengan lembaga mana pun yang disebut di dalamnya. Aplikasi ini bukan alat kesehatan, dan tidak mendiagnosis, mengobati, menyembuhkan, atau mencegah penyakit apa pun. Aplikasi ini tidak menggantikan konsultasi dengan tenaga kesehatan.\n\nJawaban Anda tidak dikirim ke mana pun dan tidak disimpan di perangkat ini. Jawaban hilang saat Anda menutup aplikasi.\n\nInformasi di sini berasal dari halaman publik dan ditulis oleh SOYOGI dengan kata-katanya sendiri. Setiap sumber ditampilkan di layarnya, bersama tanggal yang tertera di halaman itu bila ada. Dilihat pada 3 Desember 2026. Nomor dan jam dapat berubah.\n\nAnda sendiri, bukan aplikasi ini, yang memutuskan apakah akan meminta bantuan.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "Jika Anda merasa tertekan, Anda dapat menghubungi Healing119 dari Kemenkes. Menurut FAQ Healing119, Anda tidak harus menjelaskan masalah Anda secara rinci; Anda dapat bercerita sebatas yang terasa nyaman bagi Anda. Jika Anda ingin berbicara lebih lama, FAQ yang sama menyarankan pergi ke fasilitas pelayanan kesehatan, seperti Puskesmas, rumah sakit, atau tempat lain yang menyediakan layanan kesehatan jiwa.",
+      "src": {
+       "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "Menurut FAQ Healing119, jika setelah sesi Healing119 Anda masih membutuhkan dukungan lebih lanjut, Anda dapat mengunjungi fasilitas layanan kesehatan, seperti Puskesmas, rumah sakit, atau tempat lain yang memiliki dokter spesialis jiwa.",
+       "src": {
+        "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+        "title": "FAQ Layanan Hotline Healing119.id",
+        "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+        "kind": "fact",
+        "upd": "none"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "Catatan singkat tentang nama-nama di bawah:",
+      "text": "Nama-nama ini kadang dikaitkan dengan keadaan seperti yang Anda pilih. Daftar ini sama untuk semua orang dan tidak memutuskan apa pun tentang Anda. Anda boleh berbicara tentang apa yang sulit tanpa memakai nama-nama ini.",
+      "src": {
+       "org": "Kementerian Kesehatan Republik Indonesia (Direktorat Jenderal Kesehatan Primer dan Komunitas)",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "fewNote": "Hanya sedikit nama yang dapat dikonfirmasi di halaman kesehatan publik.",
+     "noNames": "Kami tidak dapat mengonfirmasi nama untuk kelompok ini di halaman kesehatan publik, sehingga daftar nama tidak ditampilkan di sini. Anda tetap dapat menemukan tempat untuk meminta bantuan di aplikasi ini."
+    }
+   },
+   "en": {
+    "groups": {
+     "mood": {
+      "label": "Feeling down, no energy",
+      "lead": "For when your mood stays low for a long time and it is hard to find the energy to do anything.",
+      "scenes": [
+       "My mood is low from morning to night.",
+       "Things that used to bring me joy no longer do.",
+       "I have no energy and find it hard to concentrate, so work and chores at home do not get done.",
+       "I blame myself for everything and always expect the worst.",
+       "At night I cannot fall asleep, or else I sleep too long. I have no appetite and my body feels heavy.",
+       "I sometimes feel like disappearing or not being here anymore."
+      ],
+      "asks": [
+       "It helps me when someone explains what needs to be done, one thing at a time.",
+       "I need time to think, so I would rather not be pushed to answer or to decide.",
+       "It helps me when I get the important things in writing.",
+       "Before I hear “Cheer up!” or “Pull yourself together!”, it helps me when someone listens to me first.",
+       "It helps me when resting is not taken for laziness.",
+       "It helps me when we check together whether a physical illness or a medicine I take might be involved."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Burnout syndrome",
+        "why": "This page uses the name “burnout syndrome” for a state in which a person feels stressed and worn out emotionally and physically. The page title also calls it “Kelelahan Kerja” (work exhaustion).",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Health Services",
+         "title": "Burnout Syndrome / Kelelahan Kerja (Internet Archive copy, 2025)",
+         "url": "https://web.archive.org/web/20250117041305/https://yankes.kemkes.go.id/view_artikel/115/burnout-syndrome-kelelahan-kerja",
+         "kind": "fact",
+         "upd": "2022-06-24"
+        }
+       },
+       {
+        "name": "Depression",
+        "why": "This page uses the name “depression” for a mental health condition in which a person feels sad for a long time and loses interest in the everyday activities they usually do.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Bipolar disorder",
+        "why": "This page uses the name “bipolar disorder” for extreme changes in mood, from feeling very happy to then changing sharply to feeling very sad.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": [
+       5
+      ]
+     },
+     "anxiety": {
+      "label": "Strong worry or tension",
+      "lead": "Worries that will not let up, a racing heart and unease, difficulties around other people or when leaving the house, and similar struggles.",
+      "scenes": [
+       "When I have to speak in front of other people or they are watching me, I feel so anxious that my mind goes blank.",
+       "My heart suddenly beats very fast and I cannot get enough air. I am afraid it will happen again, and because of that it is hard for me to leave the house.",
+       "For no clear reason, I worry about one thing after another, feel very uneasy, and lack energy.",
+       "It is hard for me in places that are hard to get out of, such as public transport, shopping centers or crowds, and also when I leave the house without company. So I avoid them.",
+       "Because I avoid what frightens me, I go to fewer and fewer places and see fewer and fewer people. My life has become smaller.",
+       "The worries will not leave my head, and at night it is hard for me to fall asleep."
+      ],
+      "asks": [
+       "When I speak, it helps me to have time and not be rushed.",
+       "It helps me when the plan and the course of the whole visit are explained in advance.",
+       "I would rather not be asked for my opinion suddenly in front of other people. It also helps me to be able to answer in writing.",
+       "When I feel unwell, it helps me to be able to step out for a moment and rest.",
+       "I prefer to talk in a quiet place with only a few people.",
+       "Before anyone says that I worry too much, it helps me when they first listen to what is hard for me."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Generalized anxiety disorder (GAD)",
+        "why": "This page uses the name “generalized anxiety disorder (GAD)” for a mental disorder that brings excessive anxiety that is hard to control and goes on and on.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Social anxiety disorder",
+        "why": "This page uses the name “social anxiety disorder” for excessive anxiety in social situations and crowds, with worry about being criticized, mocked, or embarrassed in front of others.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Phobia",
+        "why": "This page uses the name “phobia” for excessive fear and anxiety set off by certain things, such as enclosed places, or by something that happened before.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Panic disorder",
+        "why": "This page uses the name “panic disorder” for panic attacks that come suddenly without earlier signs and can happen again and again.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "repeat": {
+      "label": "Hard to stop checking or repeating things",
+      "lead": "When you check the door or the gas again and again, wash your hands or repeat other actions, and find it hard to stop even when you want to.",
+      "scenes": [
+       "When I leave the house I have to check again and again that the door is locked and the stove is really off. Without that I cannot leave with peace of mind.",
+       "I wash my hands or my whole body more and more often, and even though I want to stop, I cannot.",
+       "The same worry comes into my head again and again and I cannot stop thinking about it, even though I want to.",
+       "When things are not tidy, or not done in the order I have set, I am overcome by unease and I tidy them again or start over from the beginning.",
+       "Checking takes me so long that I leave home later than planned, or I am late for appointments and for work.",
+       "I make sounds or move my body against my will, and it is hard to stop even when I try."
+      ],
+      "asks": [
+       "I would rather not be told that I am exaggerating. It helps me when someone listens to me first.",
+       "Checking takes me time, so it helps me when there is extra time for it.",
+       "When plans or the next steps change, it helps me when someone tells me in advance.",
+       "I would rather not be pointed at or laughed at in front of others for checking something or washing my hands.",
+       "It helps me when explanations and instructions are given to me one at a time and in writing.",
+       "Before we decide what comes next, it helps me when someone listens to my worries and when we decide together, calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Obsessive compulsive disorder (OCD)",
+        "why": "This page uses the name “obsessive compulsive disorder (OCD)” for doing certain things over and over to ease anxiety in the mind, such as washing hands or checking the door lock many times.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Autism spectrum disorder (ASD)",
+        "why": "This page uses the name “autism spectrum disorder (ASD)” for a group of brain development conditions linked to social interaction, verbal and nonverbal communication, and behavior that is limited and repeated.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Ayo Sehat",
+         "title": "Autisme (Internet Archive copy, 2023)",
+         "url": "https://web.archive.org/web/20231014005537/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/autisme",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "after": {
+      "label": "A hard experience is still affecting me",
+      "lead": "Memories that keep coming back, sleeping badly, or tension that does not go away after a hard experience.",
+      "scenes": [
+       "Any small detail can suddenly bring back the scene and the feelings of that very hard moment.",
+       "I keep having similar nightmares, and on many nights I cannot sleep deeply.",
+       "I constantly feel tense, and even a small noise or something unexpected makes me jump.",
+       "Whenever I can, I avoid the places, people and topics that remind me of it, and my daily life keeps getting smaller.",
+       "It is as if something inside me had switched off, and I cannot feel the same toward my family and friends as I used to.",
+       "I blame myself more and more, or it is harder for me to trust the people around me."
+      ],
+      "asks": [
+       "I would rather not be asked for every detail of what happened. I want to tell it at my own pace and only as far as I can.",
+       "Certain sounds, places and topics bring everything back. It helps me when someone understands that I prefer to avoid them.",
+       "It helps me when no one speaks to me suddenly from behind or makes loud noises near me.",
+       "When talking is too hard, I would like to be able to hand over something written.",
+       "There are days when I do not sleep or when the tiredness does not go away. I would rather this is not taken for laziness.",
+       "I would rather not be rushed with phrases like “Forget about it” or “Stop thinking about it”. It helps me to have a place where I can talk calmly."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Post-traumatic stress disorder (PTSD)",
+        "why": "This page uses the name “post-traumatic stress disorder (PTSD)” for a mental disorder set off by going through or witnessing a terrifying, even life threatening, event that leaves trauma.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Phobia",
+        "why": "This page uses the name “phobia” for excessive fear and anxiety, and says that it can be set off by something that happened before.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnsapa",
+       "idnuptdppa",
+       "idnpuskesmas"
+      ],
+      "crisis": []
+     },
+     "sleep": {
+      "label": "Trouble with sleep",
+      "lead": "Trouble falling asleep, waking up in the night, trouble getting up in the morning, or strong sleepiness during the day.",
+      "scenes": [
+       "Even when I get into bed, it takes me a very long time to fall asleep.",
+       "I wake up in the night again and again and do not sleep through until morning.",
+       "When it is time to get up I cannot manage it, and I am late for work or class again and again.",
+       "During the day a very strong sleepiness comes over me, and I almost nod off in a meeting or while driving.",
+       "People close to me tell me that I snore very loudly and that my breathing seems to stop while I sleep.",
+       "In the late afternoon and at night I feel an unpleasant sensation in my legs that does not let me rest or sleep."
+      ],
+      "asks": [
+       "It helps me when someone takes the time to ask about my sleep: how long it takes me to fall asleep, whether I wake up at night, how hard it is for me to get up, and how sleepy I feel during the day.",
+       "It helps me when we go over together the medicines I take and my habits with coffee, alcohol and cigarettes, to see whether anything has an influence.",
+       "It helps me when no one assumes that it is a matter of attitude, and when my physical health and my mood are looked at as well.",
+       "It helps me when I can hand over a note with the times I go to bed and get up, and when someone looks at it calmly.",
+       "If I have to take a medicine, it helps me when someone explains in simple words how it works and what to be careful about.",
+       "Mornings are very hard for me, so I would prefer an appointment in the afternoon."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Insomnia",
+        "why": "This page uses the name “insomnia” for a state in which a person has difficulty sleeping or cannot sleep soundly.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "5 Tips Mengatasi Insomnia",
+         "url": "https://kemkes.go.id/id/5-tips-mengatasi-insomnia",
+         "kind": "fact",
+         "upd": "2022-09-17"
+        }
+       },
+       {
+        "name": "Sleep disorders",
+        "why": "This page uses the name “sleep disorders” for a group of conditions with problems in the amount, quality, or timing of sleep.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Health Services",
+         "title": "Yuks… Mengenal Gangguan Tidur (Internet Archive copy, 2024)",
+         "url": "https://web.archive.org/web/20240809185051/https://yankes.kemkes.go.id/view_artikel/502/yuks-mengenal-gangguan-tidur",
+         "kind": "fact",
+         "upd": "2022-07-26"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas"
+      ],
+      "crisis": []
+     },
+     "eating": {
+      "label": "Trouble with eating",
+      "lead": "When eating becomes hard: you can hardly eat anything, you cannot stop, or eating frightens you.",
+      "scenes": [
+       "I do not feel like eating, and for many days food hardly goes down my throat.",
+       "When I start eating I cannot stop, and sometimes I eat so much that I feel sick.",
+       "Against my will I keep thinking about food and find it hard to concentrate on anything else.",
+       "I can eat very few things and I avoid many foods, because the taste, smell or texture is very unpleasant to me.",
+       "Ever since food got stuck in my throat or I started vomiting, I am afraid to eat.",
+       "At night I sometimes eat half asleep, and in the morning I sometimes remember nothing."
+      ],
+      "asks": [
+       "I would rather not have comments made about my body or my appearance.",
+       "It helps me when no one forces me to eat or rushes me to do it.",
+       "When we eat in a group, it helps me when I can choose another place or another time.",
+       "It helps me when someone asks beforehand what I can eat and which smells or textures are hard for me.",
+       "It helps me when someone explains beforehand how the appointment will go and what tests will be done.",
+       "I would rather be able to hand over in writing what is hard for me to say out loud."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Anorexia nervosa",
+        "why": "This page uses the name “anorexia nervosa” for a mental disorder in which a person eats less than the body needs, because of a fixation on being thin and on losing weight again and again.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Bulimia",
+        "why": "This page uses the name “bulimia” for a habit of eating far too much in a short time, followed by ways of “purging” to avoid gaining weight.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Ayo Sehat",
+         "title": "Bulimia (Internet Archive copy, 2023)",
+         "url": "https://web.archive.org/web/20231014043522/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/bulimia",
+         "kind": "fact",
+         "upd": "none"
+        }
+       },
+       {
+        "name": "Binge eating disorder",
+        "why": "This page uses the name “binge eating disorder” for losing control over how one eats, then eating faster and more, even when not hungry and already full.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "habit": {
+      "label": "Hard to stop drinking, gambling or playing video games",
+      "lead": "For when you want to stop or cut down, but it has not worked.",
+      "scenes": [
+       "I decide to stop or cut down, but then I see that everything stays the same as before.",
+       "I cannot keep to the limits on time, amount or money that I set for myself for the day.",
+       "I hide from the people close to me that I drink alcohol, gamble or play games, or I cover it up with excuses.",
+       "I stay up late into the night playing games, it is hard to get up in the morning, and more and more often I am late for work or school, or do not go at all.",
+       "When I lose money on sports bets, online games or slot machines, I want to win it back and I play again.",
+       "I know this is harming my body, but I cannot manage to drink less."
+      ],
+      "asks": [
+       "It helps me when someone listens to me first, without blaming me or jumping to conclusions.",
+       "It helps me when someone looks with me, step by step, at what my days look like with this problem and what difficulties it brings me.",
+       "It would be good if my sleep and my physical health were checked as well.",
+       "It helps me when someone says clearly where I can look for support and which places I can go to.",
+       "It would be good to know whether a family member or a person close to me can come with me to the appointment.",
+       "I would rather be told first who will get to know what I say, and how much of it."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Gambling disorder",
+        "why": "This page uses the name “gambling disorder” for a repeated pattern of gambling behaviour, offline or online through the internet.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Tingkat Candu Judi Online Seperti Zat Adiktif",
+         "url": "https://kemkes.go.id/eng/tingkat-candu-judi-online-seperti-zat-adiktif",
+         "kind": "fact",
+         "upd": "2024-07-10"
+        }
+       },
+       {
+        "name": "Gaming addiction (game disorder)",
+        "why": "This page from 2018 uses the name “gaming addiction” and says that gaming is counted as a mental disorder only when it leads to distress and dysfunction.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Bermain Game Online: Mengisi Waktu Luang, Bersenang-senang atau Ketergantungan",
+         "url": "https://kemkes.go.id/id/%20bermain-game-online-mengisi-waktu-luang-bersenang-senang-ketergantungan",
+         "kind": "fact",
+         "upd": "2018-07-06"
+        }
+       },
+       {
+        "name": "Bipolar disorder",
+        "why": "This page uses the name “bipolar disorder” and explains that during mania a person may do things that harm them, such as spending money freely or gambling.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": []
+     },
+     "attention": {
+      "label": "Trouble focusing or getting organized",
+      "lead": "Trouble concentrating, doing things step by step, or remembering things.",
+      "scenes": [
+       "Even when someone is talking to me, my mind drifts somewhere else without my noticing.",
+       "I cannot get my work or my housework done in order, and I often miss deadlines.",
+       "I often forget what I was asked to do or what was supposed to be done, or I lose things.",
+       "When I work on one task for a long time, I start making more and more small careless mistakes.",
+       "It is hard for me to sit still for long, and I feel restless, so I cannot stop moving.",
+       "People around me tell me that I often forget things or that I am late."
+      ],
+      "asks": [
+       "It helps me when I get instructions one at a time.",
+       "I would rather get important things in writing.",
+       "It helps me when someone reminds me of deadlines and appointments well in advance.",
+       "It helps me when people do not ask me for many things at once, but split them into small parts.",
+       "I would rather talk in a quiet place, where nothing distracts me.",
+       "It helps me when someone notices what I have managed to do, instead of pointing out what did not work."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": []
+     },
+     "social": {
+      "label": "Trouble with people, routines or the senses",
+      "lead": "Trouble talking or being with people, a strong need to do things your own way, or sounds, light and smells that are hard to bear.",
+      "scenes": [
+       "In a conversation it is hard for me to sense what the other person feels or what the mood is, and I often feel that we do not understand each other.",
+       "When I have to speak in front of other people or all eyes turn to me, I feel a lot of tension and end up avoiding it.",
+       "I can talk with people close to me, but in front of others my voice gets stuck in my throat.",
+       "When my usual way of doing things, the order of the steps or the place where I keep my things changes, I feel very uneasy.",
+       "Noise, light and smells are too strong for me, and crowded places are very hard for me.",
+       "It is hard for me to hear what others say, or my mood is low, and meeting or talking with people has become very hard."
+      ],
+      "asks": [
+       "It helps me when people speak to me slowly and clearly.",
+       "It helps me when the important things are written down for me.",
+       "I would rather talk in a quiet place.",
+       "It helps me when someone tells me in advance that plans or ways of doing things will change.",
+       "I would rather not be rushed, and be given time to answer.",
+       "I would rather be able to answer in writing or with a short note instead of speaking."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Social anxiety disorder",
+        "why": "This page uses the name “social anxiety disorder” for excessive anxiety in social situations and crowds, with worry about being criticized, mocked, or embarrassed in front of others.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       },
+       {
+        "name": "Autism spectrum disorder (ASD)",
+        "why": "This page uses the name “autism spectrum disorder (ASD)” for a group of brain development conditions linked to social interaction, verbal and nonverbal communication, and behavior that is limited and repeated.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Ayo Sehat",
+         "title": "Autisme (Internet Archive copy, 2023)",
+         "url": "https://web.archive.org/web/20231014005537/https://ayosehat.kemkes.go.id/topik-penyakit/kelainan-mental/autisme",
+         "kind": "fact",
+         "upd": "none"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": []
+     },
+     "reading": {
+      "label": "Trouble reading, writing or calculating",
+      "lead": "For when reading, writing or working with numbers still feels hard even though you try.",
+      "scenes": [
+       "Reading a text takes me longer than it takes other people, and I often have to read it again.",
+       "Even when I have read it, the content does not stay in my head, and it is hard for me to understand what is in documents or letters.",
+       "I have trouble with spelling: I make many mistakes, or letters and words go missing when I write.",
+       "My handwriting comes out uneven, and writing takes me a lot of time and effort.",
+       "I get stuck on simple calculations and on problems that are set out in a text.",
+       "I can speak and listen without difficulty, but with reading, writing and calculating I do not make the progress I expect, even though I give it a lot of time."
+      ],
+      "asks": [
+       "It helps me when I get texts in large print with more space between the lines, or in an easy-to-read version.",
+       "I would rather have important things read aloud to me or explained to me in person.",
+       "It helps me when I can write on a computer or a phone, or take notes with photos and voice recordings instead of writing by hand.",
+       "It helps me when I can use a calculator for calculations.",
+       "It helps me when I have more time to read, write and calculate.",
+       "I would rather get things one at a time, not all at once."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Dyslexia",
+        "why": "This page uses the name “dyslexia” for a difficulty in the learning process marked by trouble reading, writing, or spelling, and says it can be found in adults.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Health Services",
+         "title": "Mengenal Disleksia (Internet Archive copy, 2024)",
+         "url": "https://web.archive.org/web/20241209110313/https://yankes.kemkes.go.id/view_artikel/1434/mengenal-disleksia",
+         "kind": "fact",
+         "upd": "2022-08-31"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnkpd"
+      ],
+      "crisis": [],
+      "fewNote": true
+     },
+     "wave": {
+      "label": "Big swings in mood",
+      "lead": "For times when your mood goes up and down sharply and it is hard to keep up with your own feelings.",
+      "scenes": [
+       "Periods of too much energy alternate with periods when my mood is so low that I can hardly move.",
+       "There are periods when I sleep very little and still have a lot of energy and cannot stop moving.",
+       "One idea comes after another and everything is left unfinished.",
+       "In periods when I feel very happy, I spend so much money that I have trouble because of it afterwards.",
+       "I get irritated over the smallest thing, and it is hard for me to hold back my emotions.",
+       "What I do when my mood is very high affects my relationships or my work."
+      ],
+      "asks": [
+       "It helps me when someone also asks about the periods when I feel an unusual amount of energy.",
+       "It helps me when someone takes the time to go through the ups and downs of my mood with me.",
+       "It helps me when, before important decisions about money or work, someone invites me to stop for a moment and think.",
+       "I would rather have physical causes taken into account too, including sleep, medicines and alcohol.",
+       "If someone notices that something in me has changed, I would rather they tell me without blaming me.",
+       "It helps me when someone listens to me, both when my mood is high and when it is low."
+      ],
+      "meyasu": {
+       "has": false,
+       "text": "",
+       "src": null
+      },
+      "names": [
+       {
+        "name": "Bipolar disorder",
+        "why": "This page uses the name “bipolar disorder” for extreme changes in mood, from feeling very happy to then changing sharply to feeling very sad.",
+        "src": {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes)",
+         "title": "Jenis-jenis Gangguan Mental",
+         "url": "https://kemkes.go.id/id/jenis-jenis-gangguan-mental-mungkin-kamu-mengalami-salah-satunya",
+         "kind": "fact",
+         "upd": "2025-04-29"
+        }
+       }
+      ],
+      "windows": [
+       "idnpuskesmas",
+       "idnrsj"
+      ],
+      "crisis": [],
+      "fewNote": true
+     }
+    },
+    "common": {
+     "learn": [
+      {
+       "h": "Knowing a name can make ordinary ups and downs look like symptoms",
+       "body": "When you know the name of an illness or of a developmental condition, a passing tiredness or an everyday slip can start to look like a symptom to you.\n\nFeelings can change how your body and your mood feel, and that is not imagination: it really happens. But sleeping little, stress, phone use or what is going on around you can also produce something similar.\n\nIf, when you read a name, you think “maybe it is this”, do not stop there: think of other reasons too. And if what is hard for you continues, you can talk about it as it is, even without a name for it.",
+       "srcs": []
+      },
+      {
+       "h": "Everyone has ups and downs",
+       "body": "Feeling worn out by pressure can happen to anyone. One government regulation in the field of health describes a person as having a mental disorder when there is a disturbance in thought, behaviour and feeling that takes the form of a set of symptoms and/or meaningful changes in behaviour, can cause suffering and difficulty in functioning, and meets set diagnostic criteria. One answer in this app is not a diagnosis.",
+       "srcs": [
+        {
+         "org": "JDIH BPK (Audit Board of the Republic of Indonesia legal database)",
+         "title": "Peraturan Pemerintah Republik Indonesia Nomor 28 Tahun 2024 tentang Peraturan Pelaksanaan Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan",
+         "url": "https://peraturan.bpk.go.id/Download/353434/PP%20Nomor%2028%20Tahun%202024.pdf",
+         "kind": "fact",
+         "upd": "2024-07-26"
+        }
+       ]
+      },
+      {
+       "h": "You can talk about what you are going through",
+       "body": "The law on persons with disabilities describes reasonable accommodation as appropriate and necessary changes and adjustments. For workers with disabilities, the same law lists things an employer may provide, such as rest time, flexible working hours and assistance. You can explain what is hard and what help you need. Not every request can always be met.",
+       "srcs": [
+        {
+         "org": "JDIH BPK (Audit Board of the Republic of Indonesia legal database)",
+         "title": "Undang-Undang Republik Indonesia Nomor 8 Tahun 2016 tentang Penyandang Disabilitas",
+         "url": "https://peraturan.bpk.go.id/Download/26352/UU%20Nomor%208%20Tahun%202016.pdf",
+         "kind": "fact",
+         "upd": "2016-04-15"
+        }
+       ]
+      },
+      {
+       "h": "Some procedures ask for a written statement",
+       "body": "For pay while sick, the law on employment protection says an employer must pay wages when a worker is sick and cannot work, and its explanatory part says this means sick according to a doctor’s statement. For the Disability Card, a regulation of the Minister of Social Affairs says that people who register in person with the head of their urban ward or village attach a statement of disability signed by a local health worker or a social worker. Healing119 does not issue statements. Before you begin a procedure, ask the office that handles it which papers it needs.",
+       "srcs": [
+        {
+         "org": "JDIH BPK (Audit Board of the Republic of Indonesia legal database)",
+         "title": "Undang-Undang Republik Indonesia Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan",
+         "url": "https://peraturan.bpk.go.id/Download/425330/UU%20Nomor%2027%20Tahun%202026.pdf",
+         "kind": "fact",
+         "upd": "2026-10-28"
+        },
+        {
+         "org": "JDIH BPK (Audit Board of the Republic of Indonesia legal database)",
+         "title": "Peraturan Menteri Sosial Republik Indonesia Nomor 2 Tahun 2021 tentang Kartu Penyandang Disabilitas",
+         "url": "https://peraturan.bpk.go.id/Download/164699/PERMENSOS%20NOMOR%202%20TAHUN%202021.pdf",
+         "kind": "fact",
+         "upd": "2021-04-22"
+        },
+        {
+         "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+         "title": "FAQ Layanan Hotline Healing119.id",
+         "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+         "kind": "fact",
+         "upd": "none"
+        }
+       ]
+      },
+      {
+       "key": "notTool",
+       "h": "The name of an illness is not a tool for putting yourself above anyone",
+       "body": "The name of an illness is not a tool for putting yourself above anyone or for looking down on other people.\nSome people feel relief when they find a name for what they are going through. That matters.\nIt is also natural to want the people around us to understand us and to be kind to us.\n\nWhen you want someone to be kind to you, you can ask for it directly, without naming any illness.\nIt is easier to understand when you say two things together: what you find hard and what you would like the other person to do.\n\nFor example:\n“I have little energy today, so it helps me when someone speaks to me slowly.”\n“When I am told many things at once, I get lost; it helps me when someone explains them to me one by one.”\n“It is hard for me to remember what I hear; I would rather get the important things in writing, on paper or by e-mail.”\n“Crowded places are hard for me; I would rather talk in a quiet place.”\n“I need a moment to answer; it helps me when someone waits a little.”\n“Right now I have a great many feelings at once; it helps me when someone listens to me first. Advice can come later.”\n“I am not feeling well today; it helps me when I can rest for a while.”\n“Sudden changes of plan throw me off balance; it helps me when someone tells me about them in advance.”\n“When someone speaks to me loudly, I get scared; it helps me when someone speaks calmly.”\n\nIf it is hard to say it well, you can write it on a piece of paper and hand it over. You can also show the “My worries” screen with the “Show it large” button; it appears in this app when you choose a difficulty and answer the questions.\nIf you want to say the name of an illness or condition that you already know about, you can. Even then, it helps the other person to know right away what you find hard and what you would like them to do.\nSometimes the other person cannot do what you ask because of their own situation. Then the two of you can look for another way together.\n\nAt work you can ask in the same words: “It is hard for me to follow several instructions at once; I would rather get them in writing.”\n\nPlease do not use the list of names in this app to doubt the people around you.",
+       "srcs": []
+      },
+      {
+       "h": "About this app",
+       "body": "This is not a diagnosis. This list does not say whether you have an illness or a disorder.\n\nSOYOGI is a nonprofit volunteer group based in Japan. This app has no connection to the Government of the Republic of Indonesia or to any agency named in it. This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace a consultation with a health professional.\n\nYour answers are not sent anywhere or saved on this device. They are gone when you close the app.\n\nThe information comes from public pages and is written by SOYOGI in its own words. Each source is shown on its screen, with the date the page shows, when the page shows one. Checked on December 3, 2026. Numbers and hours may change.\n\nIt is you, not the app, who decides whether to ask for help.",
+       "srcs": []
+      }
+     ],
+     "meyasuGeneral": {
+      "text": "If you feel under pressure, you can contact Healing119 from the Ministry of Health. According to the Healing119 FAQ, you do not have to explain your problem in detail; you can share as much as feels comfortable for you. If you would like to talk for longer, the same FAQ suggests going to a health facility such as a Puskesmas, a hospital, or another place that offers mental health services.",
+      "src": {
+       "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
+      }
+     },
+     "devGeneral": [
+      {
+       "text": "According to the Healing119 FAQ, if you still need more support after a Healing119 session, you can visit a health facility such as a Puskesmas, a hospital, or another place that has a specialist doctor in mental health.",
+       "src": {
+        "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+        "title": "FAQ Layanan Hotline Healing119.id",
+        "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+        "kind": "fact",
+        "upd": "none"
+       }
+      }
+     ],
+     "namesHow": {
+      "lead": "A short note on the names below:",
+      "text": "These names are sometimes linked to situations like the ones you chose. The list is the same for everyone and does not decide anything about you. You can talk about what is hard without using any of these names.",
+      "src": {
+       "org": "Ministry of Health of the Republic of Indonesia (Kemenkes), Directorate General of Primary and Community Health",
+       "title": "FAQ Layanan Hotline Healing119.id",
+       "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+       "kind": "fact",
+       "upd": "none"
       }
      },
      "fewNote": "Only a few names could be confirmed on public health pages.",
