@@ -12010,7 +12010,7 @@ window.KOMARI_DATA = {
      "band": "day",
      "tel": "",
      "tel2": "",
-     "url": "https://www.sanidad.gob.es/ciudadanos/centros.do",
+     "url": "https://www.sanidad.gob.es/estadEstudios/centros.do",
      "linkOk": false,
      "es": {
       "name": "Tu centro de salud (médico o médica de familia)",
@@ -21841,7 +21841,7 @@ window.KOMARI_DATA = {
          "title": "妥瑞症的照護",
          "url": "https://ihealth.vghtpe.gov.tw/media/784",
          "kind": "fact",
-         "upd": "2024-10-15"
+         "upd": "2026-11-10"
         }
        }
       ],
@@ -23031,7 +23031,7 @@ window.KOMARI_DATA = {
          "title": "妥瑞症的照護",
          "url": "https://ihealth.vghtpe.gov.tw/media/784",
          "kind": "fact",
-         "upd": "2024-10-15"
+         "upd": "2026-11-10"
         }
        }
       ],
@@ -27162,7 +27162,7 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "sv": {
       "name": "Om du inte kan tala eller höra: sms, text och förmedlingstjänst till 112",
-      "desc": "Om du är döv, hörselskadad eller talskadad kan du registrera dig i förväg hos SOS Alarm för att kunna skicka sms till 112. Det tar några dagar efter anmälan innan tjänsten är klar att använda. Du kan också ringa 112 med realtidstext (RTT). Du behöver slå på RTT i inställningarna på telefonen. Via förmedlingstjänsten Teletal kan du nå 112 på 0200-22 11 12 utan att registrera dig, men bara under Teletals öppettider.",
+      "desc": "Om du är döv, hörselskadad eller talskadad kan du registrera dig i förväg hos SOS Alarm för att kunna skicka sms till 112. Det tar några dagar efter anmälan innan tjänsten är klar att använda. Enligt PTS (Post- och telestyrelsen) stänger SOS Alarm tjänsten SMS112: efter den 16 februari 2027 går det inte längre att larma 112 med sms. Du kan också ringa 112 med realtidstext (RTT). Du behöver slå på RTT i inställningarna på telefonen. Via förmedlingstjänsten Teletal kan du nå 112 på 0200-22 11 12 utan att registrera dig, men bara under Teletals öppettider.",
       "hours": "",
       "src": {
        "org": "SOS Alarm",
@@ -27174,7 +27174,7 @@ window.KOMARI_DATA = {
      },
      "en": {
       "name": "If you cannot speak or hear: SMS, text and relay service to 112",
-      "desc": "If you are deaf, hard of hearing or speech-impaired, you can register in advance with SOS Alarm to be able to send an SMS to 112. It takes a few days after you register before the service is ready to use. You can also call 112 with real-time text (RTT). You need to turn on RTT in the settings on your phone. Through the relay service Teletal you can reach 112 on 0200-22 11 12 without registering, but only during Teletal's opening hours.",
+      "desc": "If you are deaf, hard of hearing or speech-impaired, you can register in advance with SOS Alarm to be able to send an SMS to 112. It takes a few days after you register before the service is ready to use. According to PTS (the Swedish Post and Telecom Authority), SOS Alarm is closing the SMS112 service: after 16 February 2027 you will no longer be able to contact 112 by SMS. You can also call 112 with real-time text (RTT). You need to turn on RTT in the settings on your phone. Through the relay service Teletal you can reach 112 on 0200-22 11 12 without registering, but only during Teletal's opening hours.",
       "hours": "",
       "src": {
        "org": "SOS Alarm",
@@ -30587,8 +30587,8 @@ window.KOMARI_DATA = {
       "hours": "24 horas por dia, todos os dias.",
       "src": {
        "org": "Ministério das Mulheres",
-       "title": "Ligue 180 - Central de Atendimento à Mulher",
-       "url": "https://www.gov.br/mulheres/pt-br/ligue180",
+       "title": "Guia prático - Ligue 180: central de atendimento à mulher",
+       "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/publicacoes/guia-pratico-ligue-180_digital_ministeriodasmulheres.pdf/@@display-file/file",
        "kind": "fact",
        "upd": "none"
       }
@@ -30599,16 +30599,16 @@ window.KOMARI_DATA = {
       "hours": "24 hours a day, every day.",
       "src": {
        "org": "Ministério das Mulheres",
-       "title": "Ligue 180 - Central de Atendimento à Mulher",
-       "url": "https://www.gov.br/mulheres/pt-br/ligue180",
+       "title": "Guia prático - Ligue 180: central de atendimento à mulher",
+       "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/publicacoes/guia-pratico-ligue-180_digital_ministeriodasmulheres.pdf/@@display-file/file",
        "kind": "fact",
        "upd": "none"
       }
      },
      "src": {
       "org": "Ministério das Mulheres",
-      "title": "Ligue 180 - Central de Atendimento à Mulher",
-      "url": "https://www.gov.br/mulheres/pt-br/ligue180",
+      "title": "Guia prático - Ligue 180: central de atendimento à mulher",
+      "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/publicacoes/guia-pratico-ligue-180_digital_ministeriodasmulheres.pdf/@@display-file/file",
       "kind": "fact",
       "upd": "none"
      }
@@ -35673,21 +35673,21 @@ window.KOMARI_DATA = {
      "en": {
       "name": "Scotland: Breathing Space",
       "desc": "For people in Scotland over 16 who are feeling low, depressed or anxious. Calls are free and confidential.",
-      "hours": "Weekdays 6pm to 2am, 24 hours at the weekend.",
+      "hours": "Monday to Thursday 6pm to 2am; Friday 6pm until Monday 6am.",
       "src": {
-       "org": "NHS inform (NHS 24)",
-       "title": "Breathing Space helpline",
-       "url": "https://www.nhsinform.scot/care-support-and-rights/nhs-services/helplines/breathing-space-helpline/",
+       "org": "Breathing Space (NHS 24)",
+       "title": "Breathing Space",
+       "url": "https://www.breathingspace.scot/",
        "kind": "fact",
-       "upd": "2026-08-20"
+       "upd": "none"
       }
      },
      "src": {
-      "org": "NHS inform (NHS 24)",
-      "title": "Breathing Space helpline",
-      "url": "https://www.nhsinform.scot/care-support-and-rights/nhs-services/helplines/breathing-space-helpline/",
+      "org": "Breathing Space (NHS 24)",
+      "title": "Breathing Space",
+      "url": "https://www.breathingspace.scot/",
       "kind": "fact",
-      "upd": "2026-08-20"
+      "upd": "none"
      }
     },
     {
@@ -80452,34 +80452,34 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "fil": {
       "name": "National Problem Gambling Helpline (NPGH): (02) 8248 9568",
-      "desc": "National Problem Gambling Helpline (NPGH). Nakalista ito bilang help center sa pahina ng PAGCOR tungkol sa responsible gaming.",
-      "hours": "",
+      "desc": "Ang National Problem Gambling Helpline (NPGH) ng PAGCOR. Direkta nitong ikinokonekta ang tumatawag sa mga sinanay na counselor na nagbibigay ng suporta sa mga taong nahihirapan dahil sa pagsusugal. Puwede ring tumawag ang mga kapamilya ng mga apektado.",
+      "hours": "Bukas 24/7.",
       "src": {
        "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
-       "title": "Responsible Gaming",
-       "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+       "title": "PAGCOR launches 24/7 helpline for people with gambling problem",
+       "url": "https://www.pagcor.ph/headlines/pagcor-launches-247-helpline-for-people-with-gambling-problem.html",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-05-27"
       }
      },
      "en": {
       "name": "National Problem Gambling Helpline (NPGH): (02) 8248 9568",
-      "desc": "The National Problem Gambling Helpline (NPGH), listed as a help center on the PAGCOR responsible gaming page.",
-      "hours": "",
+      "desc": "PAGCOR's National Problem Gambling Helpline (NPGH). It connects callers directly to trained counselors who give support to people having problems with gambling. Family members of people who are affected can also call.",
+      "hours": "Open 24/7.",
       "src": {
        "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
-       "title": "Responsible Gaming",
-       "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+       "title": "PAGCOR launches 24/7 helpline for people with gambling problem",
+       "url": "https://www.pagcor.ph/headlines/pagcor-launches-247-helpline-for-people-with-gambling-problem.html",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-05-27"
       }
      },
      "src": {
       "org": "Philippine Amusement and Gaming Corporation (PAGCOR)",
-      "title": "Responsible Gaming",
-      "url": "https://www.pagcor.ph/regulatory/responsible-gaming.php",
+      "title": "PAGCOR launches 24/7 helpline for people with gambling problem",
+      "url": "https://www.pagcor.ph/headlines/pagcor-launches-247-helpline-for-people-with-gambling-problem.html",
       "kind": "fact",
-      "upd": "none"
+      "upd": "2026-05-27"
      }
     }
    ],
