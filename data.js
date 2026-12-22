@@ -505,7 +505,7 @@ window.KOMARI_DATA = {
       "src": {
        "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
        "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-       "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+       "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
        "kind": "summary"
       }
      },
@@ -516,14 +516,14 @@ window.KOMARI_DATA = {
       "src": {
        "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
        "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also appear in depression: consult your family doctor)",
-       "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+       "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
        "kind": "summary"
       }
      },
      "src": {
       "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
       "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-      "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+      "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
       "kind": "summary"
      }
     }
@@ -596,7 +596,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "不眠症",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -606,7 +606,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "アルコールと依存",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -616,7 +616,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -748,7 +748,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -1007,7 +1007,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "睡眠時無呼吸症候群 / SAS",
-         "url": "https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-026.html",
+         "url": "https://kennet.mhlw.go.jp/information/dictionary/heart/yk-026.html",
          "kind": "summary"
         }
        },
@@ -1027,7 +1027,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "概日リズム睡眠・覚醒障害",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-006.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-006.html",
          "kind": "summary"
         }
        },
@@ -1037,7 +1037,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "昼間の眠気",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -1047,7 +1047,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "不眠症",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -1057,7 +1057,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "不眠症",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -1067,7 +1067,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        }
@@ -1156,7 +1156,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -1215,7 +1215,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "不眠症 | 生活習慣病などの情報(e-ヘルスネット)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -1225,7 +1225,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "アルコールと依存 | 生活習慣病などの情報(e-ヘルスネット)",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -1330,7 +1330,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "昼間の眠気 - 睡眠不足だけではなく睡眠・覚醒障害にも注意が必要",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -1340,7 +1340,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "不眠症",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -1360,7 +1360,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -1455,7 +1455,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "生活習慣病などの情報(e-ヘルスネット)「体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう」",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -1560,7 +1560,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -1655,7 +1655,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "生活習慣病などの情報(e-ヘルスネット)「昼間の眠気」",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -1675,7 +1675,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "厚生労働省 生活習慣病などの情報(e-ヘルスネット)",
          "title": "生活習慣病などの情報(e-ヘルスネット)「アルコールと依存」",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -1929,7 +1929,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "不眠症 (Insomnia)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -1939,7 +1939,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "アルコールと依存 (Alcohol and dependence)",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -1949,7 +1949,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also appear in depression: talk to your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2081,7 +2081,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also appear in depression, so consult your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2340,7 +2340,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "睡眠時無呼吸症候群 / SAS (Sleep apnea syndrome)",
-         "url": "https://kennet.mhlw.go.jp/information/information/dictionary/heart/yk-026.html",
+         "url": "https://kennet.mhlw.go.jp/information/dictionary/heart/yk-026.html",
          "kind": "summary"
         }
        },
@@ -2360,7 +2360,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "概日リズム睡眠・覚醒障害 (Circadian rhythm sleep-wake disorders)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-006.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-006.html",
          "kind": "summary"
         }
        },
@@ -2370,7 +2370,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "昼間の眠気 (Daytime sleepiness)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -2380,7 +2380,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "不眠症 (Insomnia)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -2390,7 +2390,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "不眠症 (Insomnia)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -2400,7 +2400,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can appear in depression too: talk to your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        }
@@ -2489,7 +2489,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also appear in depression: talk to your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2548,7 +2548,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "不眠症 | 生活習慣病などの情報(e-ヘルスネット) (Insomnia: lifestyle-disease information site e-Healthnet)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -2558,7 +2558,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "アルコールと依存 | 生活習慣病などの情報(e-ヘルスネット) (Alcohol and dependence: e-Healthnet)",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -2663,7 +2663,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "昼間の眠気 - 睡眠不足だけではなく睡眠・覚醒障害にも注意が必要 (Daytime sleepiness: not only lack of sleep, sleep-wake disorders also need attention)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -2673,7 +2673,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "不眠症 (Insomnia)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-001.html",
          "kind": "summary"
         }
        },
@@ -2693,7 +2693,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also come from depression: consider consulting your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2788,7 +2788,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "生活習慣病などの情報(e-ヘルスネット)「体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう」 (Lifestyle disease information, e-Health Net: Physical symptoms can also appear with depression, so consider talking with your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2893,7 +2893,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "体の不調はうつ病でも現れます。かかりつけ医へ相談してみましょう (Physical symptoms can also appear in depression: talk to your family doctor)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-07-004.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-07-004.html",
          "kind": "summary"
         }
        },
@@ -2988,7 +2988,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "生活習慣病などの情報(e-ヘルスネット)「昼間の眠気」 (e-Health Net article on daytime sleepiness)",
-         "url": "https://kennet.mhlw.go.jp/information/information/heart/k-02-002.html",
+         "url": "https://kennet.mhlw.go.jp/information/heart/k-02-002.html",
          "kind": "summary"
         }
        },
@@ -3008,7 +3008,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "Ministry of Health, Labour and Welfare (MHLW), e-Health Net",
          "title": "生活習慣病などの情報(e-ヘルスネット)「アルコールと依存」 (e-Health Net article on alcohol and dependence)",
-         "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-05-001.html",
+         "url": "https://kennet.mhlw.go.jp/information/alcohol/a-05-001.html",
          "kind": "summary"
         }
        },
@@ -5057,7 +5057,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "en": {
@@ -5069,7 +5069,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "src": {
@@ -5077,7 +5077,7 @@ window.KOMARI_DATA = {
       "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
       "kind": "summary",
-      "upd": "2026-08-25"
+      "upd": "2026-12-03"
      }
     },
     {
@@ -5096,7 +5096,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-24"
+       "upd": "2026-12-14"
       }
      },
      "en": {
@@ -5108,7 +5108,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-24"
+       "upd": "2026-12-14"
       }
      },
      "src": {
@@ -5116,7 +5116,7 @@ window.KOMARI_DATA = {
       "title": "Les lignes d’écoute",
       "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
       "kind": "fact",
-      "upd": "2026-11-24"
+      "upd": "2026-12-14"
      }
     },
     {
@@ -5135,7 +5135,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-24"
+       "upd": "2026-12-14"
       }
      },
      "en": {
@@ -5147,7 +5147,7 @@ window.KOMARI_DATA = {
        "title": "Les lignes d’écoute",
        "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
        "kind": "fact",
-       "upd": "2026-11-24"
+       "upd": "2026-12-14"
       }
      },
      "src": {
@@ -5155,7 +5155,7 @@ window.KOMARI_DATA = {
       "title": "Les lignes d’écoute",
       "url": "https://www.psycom.org/sorienter/les-lignes-decoute/",
       "kind": "fact",
-      "upd": "2026-11-24"
+      "upd": "2026-12-14"
      }
     },
     {
@@ -5175,7 +5175,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "en": {
@@ -5187,7 +5187,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "src": {
@@ -5195,7 +5195,7 @@ window.KOMARI_DATA = {
       "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
       "kind": "summary",
-      "upd": "2026-08-25"
+      "upd": "2026-12-03"
      }
     },
     {
@@ -5214,7 +5214,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "en": {
@@ -5226,7 +5226,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "src": {
@@ -5234,7 +5234,7 @@ window.KOMARI_DATA = {
       "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
       "kind": "summary",
-      "upd": "2026-08-25"
+      "upd": "2026-12-03"
      }
     },
     {
@@ -5253,7 +5253,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "en": {
@@ -5265,7 +5265,7 @@ window.KOMARI_DATA = {
        "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
        "kind": "summary",
-       "upd": "2026-08-25"
+       "upd": "2026-12-03"
       }
      },
      "src": {
@@ -5273,7 +5273,7 @@ window.KOMARI_DATA = {
       "title": "Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
       "kind": "summary",
-      "upd": "2026-08-25"
+      "upd": "2026-12-03"
      }
     },
     {
@@ -5363,26 +5363,26 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "fr": {
       "name": "Mon soutien psy",
-      "desc": "Vous pouvez consulter un psychologue conventionné sans l’accord de votre médecin traitant. Une séance coûte 50 € ; l’Assurance maladie en prend en charge 60 %. La prise en charge se limite à 12 séances par année civile. La première séance permet de voir avec le psychologue si ce dispositif vous convient. Si vous pensez à disparaître ou au suicide, appelez d’abord le 3114.",
+      "desc": "Vous pouvez consulter un psychologue conventionné sans l’accord de votre médecin traitant. Une séance coûte 50 € ; l’Assurance maladie en prend en charge 60 %. La prise en charge se limite à 12 séances par année civile, sauf cas particuliers indiqués par l’Assurance maladie. La première séance permet de voir avec le psychologue si ce dispositif vous convient. Si vous pensez à disparaître ou au suicide, appelez d’abord le 3114.",
       "hours": "Selon le psychologue.",
       "src": {
        "org": "Service Public (service-public.gouv.fr)",
        "title": "Consultation d'un psychologue ou d'un psychiatre : quelle prise en charge ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34917",
        "kind": "summary",
-       "upd": "2026-07-03"
+       "upd": "2026-12-03"
       }
      },
      "en": {
       "name": "Mon soutien psy (sessions with a psychologist)",
-      "desc": "You can see a psychologist who has an agreement with the health insurance without your regular doctor's agreement. A session costs €50; the Assurance maladie covers 60% of it. Coverage is limited to 12 sessions per calendar year. The first session is a chance to see with the psychologist whether this scheme suits you. If you have thoughts of vanishing or of suicide, call 3114 first.",
+      "desc": "You can see a psychologist who has an agreement with the health insurance without your regular doctor's agreement. A session costs €50; the Assurance maladie covers 60% of it. Coverage is limited to 12 sessions per calendar year, except in particular cases listed by the Assurance maladie. The first session is a chance to see with the psychologist whether this scheme suits you. If you have thoughts of vanishing or of suicide, call 3114 first.",
       "hours": "Depends on the psychologist.",
       "src": {
        "org": "Service Public",
        "title": "Consultation d'un psychologue ou d'un psychiatre : quelle prise en charge ?",
        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34917",
        "kind": "summary",
-       "upd": "2026-07-03"
+       "upd": "2026-12-03"
       }
      },
      "src": {
@@ -5390,7 +5390,7 @@ window.KOMARI_DATA = {
       "title": "Consultation d'un psychologue ou d'un psychiatre : quelle prise en charge ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34917",
       "kind": "summary",
-      "upd": "2026-07-03"
+      "upd": "2026-12-03"
      }
     },
     {
@@ -5774,7 +5774,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s'en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "quote",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -5921,7 +5921,7 @@ window.KOMARI_DATA = {
          "title": "Troubles anxieux et phobies",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-anxieux-et-phobies/",
          "kind": "quote",
-         "upd": "2026-09-24"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -6191,7 +6191,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s'en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "quote",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -6269,7 +6269,7 @@ window.KOMARI_DATA = {
          "title": "Troubles du comportement alimentaire (TCA)",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "quote",
-         "upd": "2026-12-02"
+         "upd": "2026-12-15"
         }
        },
        {
@@ -6280,7 +6280,7 @@ window.KOMARI_DATA = {
          "title": "Troubles du comportement alimentaire (TCA)",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "quote",
-         "upd": "2026-12-02"
+         "upd": "2026-12-15"
         }
        },
        {
@@ -6461,7 +6461,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s’en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "quote",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -6605,7 +6605,7 @@ window.KOMARI_DATA = {
          "title": "Troubles anxieux et phobies",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-anxieux-et-phobies/",
          "kind": "quote",
-         "upd": "2026-09-24"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -6763,7 +6763,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s’en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "quote",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -6785,7 +6785,7 @@ window.KOMARI_DATA = {
          "title": "La santé mentale des femmes",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-femmes/",
          "kind": "quote",
-         "upd": "2026-09-16"
+         "upd": "2026-12-03"
         }
        },
        {
@@ -6902,7 +6902,7 @@ window.KOMARI_DATA = {
          "title": "Handicap : travail en milieu ordinaire",
          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15926",
          "kind": "summary",
-         "upd": "2026-06-01"
+         "upd": "2026-12-01"
         },
         {
          "org": "Service Public (service-public.gouv.fr)",
@@ -6936,7 +6936,7 @@ window.KOMARI_DATA = {
          "title": "Arrêt maladie : indemnités journalières versées au salarié",
          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3053",
          "kind": "summary",
-         "upd": "2026-06-01"
+         "upd": "2026-12-01"
         }
        ]
       },
@@ -7087,7 +7087,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s'en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "fact",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -7234,7 +7234,7 @@ window.KOMARI_DATA = {
          "title": "Troubles anxieux et phobies",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-anxieux-et-phobies/",
          "kind": "fact",
-         "upd": "2026-09-24"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -7504,7 +7504,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s'en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "fact",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -7582,7 +7582,7 @@ window.KOMARI_DATA = {
          "title": "Troubles du comportement alimentaire (TCA)",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "fact",
-         "upd": "2026-12-02"
+         "upd": "2026-12-15"
         }
        },
        {
@@ -7593,7 +7593,7 @@ window.KOMARI_DATA = {
          "title": "Troubles du comportement alimentaire (TCA)",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-du-comportement-alimentaire/",
          "kind": "fact",
-         "upd": "2026-12-02"
+         "upd": "2026-12-15"
         }
        },
        {
@@ -7774,7 +7774,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s’en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "fact",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -7918,7 +7918,7 @@ window.KOMARI_DATA = {
          "title": "Troubles anxieux et phobies",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-anxieux-et-phobies/",
          "kind": "fact",
-         "upd": "2026-09-24"
+         "upd": "2026-12-02"
         }
        },
        {
@@ -8076,7 +8076,7 @@ window.KOMARI_DATA = {
          "title": "Quand le sommeil s’en mêle",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/quand-le-sommeil-sen-mele/",
          "kind": "fact",
-         "upd": "2026-09-16"
+         "upd": "2026-11-24"
         }
        },
        {
@@ -8098,7 +8098,7 @@ window.KOMARI_DATA = {
          "title": "La santé mentale des femmes",
          "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-femmes/",
          "kind": "fact",
-         "upd": "2026-09-16"
+         "upd": "2026-12-03"
         }
        },
        {
@@ -8215,7 +8215,7 @@ window.KOMARI_DATA = {
          "title": "Handicap : travail en milieu ordinaire",
          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15926",
          "kind": "summary",
-         "upd": "2026-06-01"
+         "upd": "2026-12-01"
         },
         {
          "org": "Service Public (service-public.gouv.fr)",
@@ -8249,7 +8249,7 @@ window.KOMARI_DATA = {
          "title": "Arrêt maladie : indemnités journalières versées au salarié",
          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3053",
          "kind": "summary",
-         "upd": "2026-06-01"
+         "upd": "2026-12-01"
         }
        ]
       },
@@ -13287,7 +13287,7 @@ window.KOMARI_DATA = {
          "title": "Bienestar emocional y salud",
          "url": "https://www.comunidad.madrid/salud/bienestar-emocional-salud",
          "kind": "quote",
-         "upd": "2026-09-17"
+         "upd": "2026-10-29"
         },
         {
          "org": "Servicio Canario de la Salud (Gobierno de Canarias)",
@@ -13404,7 +13404,7 @@ window.KOMARI_DATA = {
          "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social (arts. 193 y 200)",
          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
          "kind": "summary",
-         "upd": "2026-10-21"
+         "upd": "2026-11-25"
         },
         {
          "org": "Agencia Estatal Boletín Oficial del Estado (BOE)",
@@ -14573,7 +14573,7 @@ window.KOMARI_DATA = {
          "title": "Bienestar emocional y salud",
          "url": "https://www.comunidad.madrid/salud/bienestar-emocional-salud",
          "kind": "fact",
-         "upd": "2026-09-17"
+         "upd": "2026-10-29"
         },
         {
          "org": "Servicio Canario de la Salud (Gobierno de Canarias)",
@@ -14690,7 +14690,7 @@ window.KOMARI_DATA = {
          "title": "Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social (arts. 193 y 200)",
          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
          "kind": "summary",
-         "upd": "2026-10-21"
+         "upd": "2026-11-25"
         },
         {
          "org": "Agencia Estatal Boletín Oficial del Estado (BOE)",
@@ -21412,7 +21412,7 @@ window.KOMARI_DATA = {
        "title": "諮詢服務專線",
        "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
        "kind": "summary",
-       "upd": "115-11-16"
+       "upd": "115-12-09"
       }
      },
      "en": {
@@ -21424,7 +21424,7 @@ window.KOMARI_DATA = {
        "title": "諮詢服務專線",
        "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
        "kind": "summary",
-       "upd": "115-11-16"
+       "upd": "115-12-09"
       }
      },
      "src": {
@@ -21432,7 +21432,7 @@ window.KOMARI_DATA = {
       "title": "諮詢服務專線",
       "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
       "kind": "summary",
-      "upd": "115-11-16"
+      "upd": "115-12-09"
      }
     },
     {
@@ -21522,26 +21522,26 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "zh": {
       "name": "法律扶助基金會 電話法律諮詢",
-      "desc": "有法律問題時，可以打電話請律師提供諮詢，不需要負擔律師費。撥打法扶全國專線 412-8518 後按「2」（用手機撥打時，前面加 02）。身心障礙者有專用的選項。通話費依電信業者計算。諮詢時會請您提供一些基本資料，通話會錄音。",
-      "hours": "週一至週五的白天（午休時間除外）。",
+      "desc": "有法律問題時，可以打電話請律師提供諮詢，不需要負擔律師費。撥打法扶全國專線 412-8518 後按「2」（用手機撥打時，前面加 02），再依身分選擇：一般民眾按「1」（勞工、家事、債務清理、原住民等問題）；身心障礙者按「2」（不限案件種類）；犯罪被害人按「5」；租屋糾紛的房客按「6」。通話費依電信業者計算。諮詢時會請您提供一些基本資料，通話會錄音。",
+      "hours": "週一至週五的白天（午休時間與國定假日除外）。",
       "src": {
        "org": "財團法人法律扶助基金會",
        "title": "電話法律諮詢",
        "url": "https://www.laf.org.tw/service-legal-advice-tel",
        "kind": "fact",
-       "upd": "2026-09-09"
+       "upd": "2026-12-16"
       }
      },
      "en": {
       "name": "法律扶助基金會 電話法律諮詢 (Legal Aid Foundation, legal advice by phone)",
-      "desc": "When you have a legal problem, you can call and get advice from a lawyer without paying lawyer's fees. Call the national line of the Legal Aid Foundation, 412-8518, and press “2” (from a mobile phone, add 02 in front). There is a special option for people with disabilities. The call charge depends on the telephone company. When you consult, you will be asked for some basic information, and the call is recorded.",
-      "hours": "Monday to Friday during the day (except the lunch break). Taiwan time.",
+      "desc": "When you have a legal problem, you can call and get advice from a lawyer without paying lawyer's fees. Call the national line of the Legal Aid Foundation, 412-8518, and press “2” (from a mobile phone, add 02 in front), then choose: “1” for the general public (matters such as labor, family, debt or Indigenous issues), “2” for people with disabilities (any legal matter), “5” for victims of crime, “6” for tenants in a rental dispute. The call charge depends on the telephone company. When you consult, you will be asked for some basic information, and the call is recorded.",
+      "hours": "Monday to Friday during the day (except the lunch break and national holidays). Taiwan time.",
       "src": {
        "org": "財團法人法律扶助基金會",
        "title": "電話法律諮詢",
        "url": "https://www.laf.org.tw/service-legal-advice-tel",
        "kind": "fact",
-       "upd": "2026-09-09"
+       "upd": "2026-12-16"
       }
      },
      "src": {
@@ -21549,7 +21549,7 @@ window.KOMARI_DATA = {
       "title": "電話法律諮詢",
       "url": "https://www.laf.org.tw/service-legal-advice-tel",
       "kind": "fact",
-      "upd": "2026-09-09"
+      "upd": "2026-12-16"
      }
     }
    ],
@@ -25654,7 +25654,7 @@ window.KOMARI_DATA = {
       },
       {
        "h": "Ma per alcune procedure possono servire documenti medici",
-       "body": "Ma alcune procedure richiedono documenti medici. Che cosa serve dipende dalla procedura.\n\nPer il riconoscimento della disabilità, un medico invia all'INPS un certificato medico elettronico; le modalità oggi non sono uguali in tutte le zone.\n\nAnche per l'esenzione dal ticket per una malattia cronica serve la certificazione di un medico specialista.\n\nPer un periodo di malattia il medico invia all'INPS il certificato telematico; al datore di lavoro arriva solo un attestato senza diagnosi.\n\nIl collocamento mirato è per le persone con disabilità riconosciuta.\n\nAll'università, per le misure legate alle difficoltà di lettura, scrittura e calcolo serve un documento rilasciato dal servizio sanitario.\n\nPrima di iniziare una procedura, chiedi all'ente competente quali documenti servono.",
+       "body": "Ma alcune procedure richiedono documenti medici. Che cosa serve dipende dalla procedura.\n\nPer il riconoscimento della disabilità, un medico invia all'INPS un certificato medico elettronico. Secondo l'INPS (dicembre 2026), dal 1° gennaio 2027 una nuova procedura vale in tutta Italia: si avvia con il nuovo certificato, senza una domanda a parte.\n\nAnche per l'esenzione dal ticket per una malattia cronica serve la certificazione di un medico specialista.\n\nPer un periodo di malattia il medico invia all'INPS il certificato telematico; al datore di lavoro arriva solo un attestato senza diagnosi.\n\nIl collocamento mirato è per le persone con disabilità riconosciuta.\n\nAll'università, per le misure legate alle difficoltà di lettura, scrittura e calcolo serve un documento rilasciato dal servizio sanitario.\n\nPrima di iniziare una procedura, chiedi all'ente competente quali documenti servono.",
        "srcs": [
         {
          "org": "INPS",
@@ -25671,6 +25671,13 @@ window.KOMARI_DATA = {
          "upd": "28 ottobre 2026"
         },
         {
+         "org": "INPS",
+         "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+         "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+         "kind": "fact",
+         "upd": "15 dicembre 2026"
+        },
+        {
          "org": "Normattiva",
          "title": "Decreto legislativo 3 maggio 2024, n. 62, art. 8",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62",
@@ -25682,7 +25689,7 @@ window.KOMARI_DATA = {
          "title": "Ticket, esenzioni ed erogabilità delle prestazioni a carico del SSR",
          "url": "https://www.regione.lombardia.it/sanita/ticket-ed-esenzioni/ticket-esenzioni-prestazioni-ssr",
          "kind": "fact",
-         "upd": "28 Luglio 2026"
+         "upd": "04 Dicembre 2026"
         },
         {
          "org": "Normattiva",
@@ -26859,7 +26866,7 @@ window.KOMARI_DATA = {
       },
       {
        "h": "But some procedures need medical documents",
-       "body": "But some procedures require medical documents. What is needed depends on the procedure.\n\nFor the recognition of disability, a doctor sends an electronic medical certificate to INPS; the way this is done today is not the same in all areas.\n\nFor an exemption from the co-payment (ticket) for a chronic illness, too, a certificate from a specialist doctor is needed.\n\nFor a period of sick leave, the doctor sends the electronic certificate to INPS; the employer receives only a statement without a diagnosis.\n\nCollocamento mirato is for people with a recognized disability.\n\nAt university, for the measures related to difficulties with reading, writing and calculation, a document issued by the health service is needed.\n\nBefore starting a procedure, ask the office in charge which documents are needed.",
+       "body": "But some procedures require medical documents. What is needed depends on the procedure.\n\nFor the recognition of disability, a doctor sends an electronic medical certificate to INPS. According to INPS (December 2026), from 1 January 2027 a new procedure applies throughout Italy: it starts with the new certificate, without a separate application.\n\nFor an exemption from the co-payment (ticket) for a chronic illness, too, a certificate from a specialist doctor is needed.\n\nFor a period of sick leave, the doctor sends the electronic certificate to INPS; the employer receives only a statement without a diagnosis.\n\nCollocamento mirato is for people with a recognized disability.\n\nAt university, for the measures related to difficulties with reading, writing and calculation, a document issued by the health service is needed.\n\nBefore starting a procedure, ask the office in charge which documents are needed.",
        "srcs": [
         {
          "org": "INPS",
@@ -26876,6 +26883,13 @@ window.KOMARI_DATA = {
          "upd": "28 ottobre 2026"
         },
         {
+         "org": "INPS",
+         "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+         "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+         "kind": "fact",
+         "upd": "15 dicembre 2026"
+        },
+        {
          "org": "Normattiva",
          "title": "Decreto legislativo 3 maggio 2024, n. 62, art. 8",
          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62",
@@ -26887,7 +26901,7 @@ window.KOMARI_DATA = {
          "title": "Ticket, esenzioni ed erogabilità delle prestazioni a carico del SSR",
          "url": "https://www.regione.lombardia.it/sanita/ticket-ed-esenzioni/ticket-esenzioni-prestazioni-ssr",
          "kind": "fact",
-         "upd": "28 Luglio 2026"
+         "upd": "04 Dicembre 2026"
         },
         {
          "org": "Normattiva",
@@ -27162,7 +27176,7 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "sv": {
       "name": "Om du inte kan tala eller höra: sms, text och förmedlingstjänst till 112",
-      "desc": "Om du är döv, hörselskadad eller talskadad kan du registrera dig i förväg hos SOS Alarm för att kunna skicka sms till 112. Det tar några dagar efter anmälan innan tjänsten är klar att använda. Enligt PTS (Post- och telestyrelsen) stänger SOS Alarm tjänsten SMS112: efter den 16 februari 2027 går det inte längre att larma 112 med sms. Du kan också ringa 112 med realtidstext (RTT). Du behöver slå på RTT i inställningarna på telefonen. Via förmedlingstjänsten Teletal kan du nå 112 på 0200-22 11 12 utan att registrera dig, men bara under Teletals öppettider.",
+      "desc": "Om du är döv, hörselskadad eller talskadad kan du registrera dig i förväg hos SOS Alarm för att kunna skicka sms till 112. Det tar några dagar efter anmälan innan tjänsten är klar att använda. Enligt PTS (Post- och telestyrelsen, som den 1 januari 2027 blir en del av Digitaliseringsmyndigheten) stänger SOS Alarm tjänsten SMS112: efter den 16 februari 2027 går det inte längre att larma 112 med sms. Du kan också ringa 112 med realtidstext (RTT). Du behöver slå på RTT i inställningarna på telefonen. Via förmedlingstjänsten Teletal kan du nå 112 på 0200-22 11 12 utan att registrera dig, men bara under Teletals öppettider.",
       "hours": "",
       "src": {
        "org": "SOS Alarm",
@@ -27174,7 +27188,7 @@ window.KOMARI_DATA = {
      },
      "en": {
       "name": "If you cannot speak or hear: SMS, text and relay service to 112",
-      "desc": "If you are deaf, hard of hearing or speech-impaired, you can register in advance with SOS Alarm to be able to send an SMS to 112. It takes a few days after you register before the service is ready to use. According to PTS (the Swedish Post and Telecom Authority), SOS Alarm is closing the SMS112 service: after 16 February 2027 you will no longer be able to contact 112 by SMS. You can also call 112 with real-time text (RTT). You need to turn on RTT in the settings on your phone. Through the relay service Teletal you can reach 112 on 0200-22 11 12 without registering, but only during Teletal's opening hours.",
+      "desc": "If you are deaf, hard of hearing or speech-impaired, you can register in advance with SOS Alarm to be able to send an SMS to 112. It takes a few days after you register before the service is ready to use. According to PTS (the Swedish Post and Telecom Authority, which becomes part of Digitaliseringsmyndigheten on 1 January 2027), SOS Alarm is closing the SMS112 service: after 16 February 2027 you will no longer be able to contact 112 by SMS. You can also call 112 with real-time text (RTT). You need to turn on RTT in the settings on your phone. Through the relay service Teletal you can reach 112 on 0200-22 11 12 without registering, but only during Teletal's opening hours.",
       "hours": "",
       "src": {
        "org": "SOS Alarm",
@@ -27670,25 +27684,25 @@ window.KOMARI_DATA = {
      "sv": {
       "name": "Diskrimineringsombudsmannen (DO)",
       "desc": "DO tar emot anmälningar om diskriminering. Du kan anmäla på flera sätt, till exempel med ett formulär på webben, med en blankett eller via en förmedlingstjänst.",
-      "hours": "Måndag, tisdag, onsdag och fredag 9-15, torsdag 9-12, lunchstängt 12-13 (svensk tid, inte på röda dagar).",
+      "hours": "Måndag, tisdag, onsdag och fredag 9-15, torsdag 9-12, lunchstängt 12-13 (svensk tid, inte på röda dagar eller midsommarafton).",
       "src": {
        "org": "Diskrimineringsombudsmannen (DO)",
        "title": "Kontakta oss",
        "url": "https://www.do.se/om-do/kontakta-oss/",
        "kind": "fact",
-       "upd": "1 oktober 2026"
+       "upd": "10 november 2026"
       }
      },
      "en": {
       "name": "Diskrimineringsombudsmannen (DO, the Equality Ombudsman)",
       "desc": "DO receives reports of discrimination. You can report in several ways, for example with a form on the web, with a paper form or through a relay service.",
-      "hours": "Monday, Tuesday, Wednesday and Friday 9-15, Thursday 9-12, closed for lunch 12-13 (Swedish time, not on public holidays).",
+      "hours": "Monday, Tuesday, Wednesday and Friday 9-15, Thursday 9-12, closed for lunch 12-13 (Swedish time, not on public holidays or Midsummer's Eve).",
       "src": {
        "org": "Diskrimineringsombudsmannen (DO)",
        "title": "Kontakta oss",
        "url": "https://www.do.se/om-do/kontakta-oss/",
        "kind": "fact",
-       "upd": "1 oktober 2026"
+       "upd": "10 november 2026"
       }
      },
      "src": {
@@ -27696,7 +27710,7 @@ window.KOMARI_DATA = {
       "title": "Kontakta oss",
       "url": "https://www.do.se/om-do/kontakta-oss/",
       "kind": "fact",
-      "upd": "1 oktober 2026"
+      "upd": "10 november 2026"
      }
     },
     {
@@ -28119,7 +28133,7 @@ window.KOMARI_DATA = {
          "title": "Paniksyndrom",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/paniksyndrom/",
          "kind": "fact",
-         "upd": "2022-09-29"
+         "upd": "2026-12-16"
         }
        },
        {
@@ -28130,7 +28144,7 @@ window.KOMARI_DATA = {
          "title": "Social ångest",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/social-angest/",
          "kind": "fact",
-         "upd": "2022-07-14"
+         "upd": "2026-12-17"
         }
        }
       ],
@@ -28196,7 +28210,7 @@ window.KOMARI_DATA = {
          "title": "Tics",
          "url": "https://www.1177.se/sjukdomar--besvar/hjarna-och-nerver/nerver/tics/",
          "kind": "fact",
-         "upd": "2022-09-08"
+         "upd": "2026-12-08"
         }
        },
        {
@@ -28251,7 +28265,7 @@ window.KOMARI_DATA = {
          "title": "Fysiska och psykiska konsekvenser av sexuellt våld",
          "url": "https://www.uu.se/centrum/nck/for-yrkesverksamma/webbstodforvarden/omhandertagande-och-sparsakring/fysiska-och-psykiska-konsekvenser-av-sexuellt-vald",
          "kind": "fact",
-         "upd": "2026-10-15"
+         "upd": "2026-11-16"
         }
        },
        {
@@ -28759,7 +28773,7 @@ window.KOMARI_DATA = {
          "title": "Social ångest",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/social-angest/",
          "kind": "fact",
-         "upd": "2022-07-14"
+         "upd": "2026-12-17"
         }
        },
        {
@@ -29074,28 +29088,28 @@ window.KOMARI_DATA = {
          "title": "Sjukskriven när du är anställd utan sjuklön",
          "url": "https://www.forsakringskassan.se/privatperson/sjuk-eller-skadad/ersattning-nar-du-ar-sjuk-eller-skadad-sjukpenning/sjukskriven-nar-du-ar-anstalld-utan-sjuklon",
          "kind": "fact",
-         "upd": "9 juni 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Försäkringskassan",
          "title": "Aktivitetsersättning för unga vuxna",
          "url": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/aktivitetsersattning-for-unga-vuxna",
          "kind": "fact",
-         "upd": "15 april 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Försäkringskassan",
          "title": "Merkostnadsersättning för vuxna",
          "url": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/merkostnadsersattning-for-vuxna",
          "kind": "fact",
-         "upd": "20 juli 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Karolinska Institutet",
          "title": "Ansök om stöd när du studerar med funktionsnedsättning",
          "url": "https://utbildning.ki.se/student-pa-ki/stod-resurser/studera-med-funktionsnedsattning/ansok-om-stod-nar-du-studerar-med-funktionsnedsattning",
          "kind": "fact",
-         "upd": "2026-09-07"
+         "upd": "2026-12-11"
         },
         {
          "org": "Malmö stad",
@@ -29387,7 +29401,7 @@ window.KOMARI_DATA = {
          "title": "Paniksyndrom",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/paniksyndrom/",
          "kind": "fact",
-         "upd": "2022-09-29"
+         "upd": "2026-12-16"
         }
        },
        {
@@ -29398,7 +29412,7 @@ window.KOMARI_DATA = {
          "title": "Social ångest",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/social-angest/",
          "kind": "fact",
-         "upd": "2022-07-14"
+         "upd": "2026-12-17"
         }
        }
       ],
@@ -29464,7 +29478,7 @@ window.KOMARI_DATA = {
          "title": "Tics",
          "url": "https://www.1177.se/sjukdomar--besvar/hjarna-och-nerver/nerver/tics/",
          "kind": "fact",
-         "upd": "2022-09-08"
+         "upd": "2026-12-08"
         }
        },
        {
@@ -29519,7 +29533,7 @@ window.KOMARI_DATA = {
          "title": "Fysiska och psykiska konsekvenser av sexuellt våld",
          "url": "https://www.uu.se/centrum/nck/for-yrkesverksamma/webbstodforvarden/omhandertagande-och-sparsakring/fysiska-och-psykiska-konsekvenser-av-sexuellt-vald",
          "kind": "fact",
-         "upd": "2026-10-15"
+         "upd": "2026-11-16"
         }
        },
        {
@@ -30027,7 +30041,7 @@ window.KOMARI_DATA = {
          "title": "Social ångest",
          "url": "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/social-angest/",
          "kind": "fact",
-         "upd": "2022-07-14"
+         "upd": "2026-12-17"
         }
        },
        {
@@ -30342,28 +30356,28 @@ window.KOMARI_DATA = {
          "title": "Sjukskriven när du är anställd utan sjuklön",
          "url": "https://www.forsakringskassan.se/privatperson/sjuk-eller-skadad/ersattning-nar-du-ar-sjuk-eller-skadad-sjukpenning/sjukskriven-nar-du-ar-anstalld-utan-sjuklon",
          "kind": "fact",
-         "upd": "9 juni 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Försäkringskassan",
          "title": "Aktivitetsersättning för unga vuxna",
          "url": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/aktivitetsersattning-for-unga-vuxna",
          "kind": "fact",
-         "upd": "15 april 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Försäkringskassan",
          "title": "Merkostnadsersättning för vuxna",
          "url": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/merkostnadsersattning-for-vuxna",
          "kind": "fact",
-         "upd": "20 juli 2026"
+         "upd": "12 november 2026"
         },
         {
          "org": "Karolinska Institutet",
          "title": "Ansök om stöd när du studerar med funktionsnedsättning",
          "url": "https://utbildning.ki.se/student-pa-ki/stod-resurser/studera-med-funktionsnedsattning/ansok-om-stod-nar-du-studerar-med-funktionsnedsattning",
          "kind": "fact",
-         "upd": "2026-09-07"
+         "upd": "2026-12-11"
         },
         {
          "org": "Malmö stad",
@@ -31378,13 +31392,13 @@ window.KOMARI_DATA = {
       "names": [
        {
         "name": "Ansiedade ligada a substâncias, à abstinência ou a doenças clínicas",
-        "why": "A página explica que a ansiedade pode surgir ligada ao uso de drogas, à abstinência ou a doenças do corpo.",
+        "why": "O guia explica que a ansiedade pode surgir ligada ao uso de drogas, à abstinência ou a doenças do corpo.",
         "src": {
-         "org": "Ministério da Saúde, Secretaria de Atenção Primária à Saúde (Linhas de Cuidado)",
-         "title": "Definição - Transtornos de Ansiedade no adulto",
-         "url": "https://linhasdecuidado.saude.gov.br/portal/ansiedade/definicao/",
+         "org": "Secretaria de Estado da Saúde do Espírito Santo",
+         "title": "Diretrizes Clínicas em Saúde Mental",
+         "url": "https://saude.es.gov.br/Media/Protocolo/Diretrizes%20Clinicas%20em%20saude%20mental.pdf",
          "kind": "fact",
-         "upd": "none"
+         "upd": "1ª edição, 2018"
         }
        },
        {
@@ -32127,7 +32141,7 @@ window.KOMARI_DATA = {
          "title": "Auxílio por incapacidade temporária",
          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria",
          "kind": "fact",
-         "upd": "04/10/2023"
+         "upd": "20/08/2026"
         },
         {
          "org": "Instituto Nacional do Seguro Social (INSS)",
@@ -32346,13 +32360,13 @@ window.KOMARI_DATA = {
       "names": [
        {
         "name": "Anxiety linked to substances, withdrawal or medical conditions",
-        "why": "The page explains that anxiety can appear linked to the use of drugs, to withdrawal, or to physical illnesses.",
+        "why": "The guide explains that anxiety can appear linked to the use of drugs, to withdrawal, or to physical illnesses.",
         "src": {
-         "org": "Ministério da Saúde, Secretaria de Atenção Primária à Saúde (Linhas de Cuidado)",
-         "title": "Definição - Transtornos de Ansiedade no adulto",
-         "url": "https://linhasdecuidado.saude.gov.br/portal/ansiedade/definicao/",
+         "org": "Secretaria de Estado da Saúde do Espírito Santo",
+         "title": "Diretrizes Clínicas em Saúde Mental",
+         "url": "https://saude.es.gov.br/Media/Protocolo/Diretrizes%20Clinicas%20em%20saude%20mental.pdf",
          "kind": "fact",
-         "upd": "none"
+         "upd": "1ª edição, 2018"
         }
        },
        {
@@ -33095,7 +33109,7 @@ window.KOMARI_DATA = {
          "title": "Auxílio por incapacidade temporária",
          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria",
          "kind": "fact",
-         "upd": "04/10/2023"
+         "upd": "20/08/2026"
         },
         {
          "org": "Instituto Nacional do Seguro Social (INSS)",
@@ -33841,7 +33855,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "اليوم العالمي لاضطراب ما بعد الصدمة: بين الذاكرة والألم والتعافي",
-         "url": "https://ncmh.org.sa/articles/119",
+         "url": "https://ncmh.gov.sa/articles/119",
          "kind": "fact",
          "upd": "none"
         }
@@ -33941,7 +33955,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "اليوم العالمي لاضطراب ما بعد الصدمة: بين الذاكرة والألم والتعافي",
-         "url": "https://ncmh.org.sa/articles/119",
+         "url": "https://ncmh.gov.sa/articles/119",
          "kind": "fact",
          "upd": "none"
         }
@@ -34138,7 +34152,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "الآثار النفسية لإدمان الكحول – مراجعة علمية ودعوة للتوعية",
-         "url": "https://ncmh.org.sa/articles/2746",
+         "url": "https://ncmh.gov.sa/articles/2746",
          "kind": "fact",
          "upd": "none"
         }
@@ -34566,7 +34580,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "اليوم العالمي لاضطراب ما بعد الصدمة: بين الذاكرة والألم والتعافي",
-         "url": "https://ncmh.org.sa/articles/119",
+         "url": "https://ncmh.gov.sa/articles/119",
          "kind": "fact",
          "upd": "none"
         }
@@ -34666,7 +34680,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "اليوم العالمي لاضطراب ما بعد الصدمة: بين الذاكرة والألم والتعافي",
-         "url": "https://ncmh.org.sa/articles/119",
+         "url": "https://ncmh.gov.sa/articles/119",
          "kind": "fact",
          "upd": "none"
         }
@@ -34863,7 +34877,7 @@ window.KOMARI_DATA = {
         "src": {
          "org": "المركز الوطني لتعزيز الصحة النفسية",
          "title": "الآثار النفسية لإدمان الكحول – مراجعة علمية ودعوة للتوعية",
-         "url": "https://ncmh.org.sa/articles/2746",
+         "url": "https://ncmh.gov.sa/articles/2746",
          "kind": "fact",
          "upd": "none"
         }
@@ -35246,7 +35260,7 @@ window.KOMARI_DATA = {
        "title": "Domestic abuse: how to get help",
        "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
        "kind": "fact",
-       "upd": "2025-04-29"
+       "upd": "2026-11-25"
       }
      },
      "src": {
@@ -35254,7 +35268,7 @@ window.KOMARI_DATA = {
       "title": "Domestic abuse: how to get help",
       "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
       "kind": "fact",
-      "upd": "2025-04-29"
+      "upd": "2026-11-25"
      }
     },
     {
@@ -35327,7 +35341,7 @@ window.KOMARI_DATA = {
        "title": "Get urgent mental health help",
        "url": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-support/get-urgent-mental-health-help/",
        "kind": "fact",
-       "upd": "2026-08-04"
+       "upd": "2026-11-24"
       }
      },
      "src": {
@@ -35335,7 +35349,7 @@ window.KOMARI_DATA = {
       "title": "Get urgent mental health help",
       "url": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-support/get-urgent-mental-health-help/",
       "kind": "fact",
-      "upd": "2026-08-04"
+      "upd": "2026-11-24"
      }
     },
     {
@@ -35436,7 +35450,7 @@ window.KOMARI_DATA = {
        "title": "Domestic abuse: how to get help",
        "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
        "kind": "fact",
-       "upd": "2025-04-29"
+       "upd": "2026-11-25"
       }
      },
      "src": {
@@ -35444,7 +35458,7 @@ window.KOMARI_DATA = {
       "title": "Domestic abuse: how to get help",
       "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
       "kind": "fact",
-      "upd": "2025-04-29"
+      "upd": "2026-11-25"
      }
     },
     {
@@ -35490,7 +35504,7 @@ window.KOMARI_DATA = {
        "title": "Domestic abuse: how to get help",
        "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
        "kind": "fact",
-       "upd": "2025-04-29"
+       "upd": "2026-11-25"
       }
      },
      "src": {
@@ -35498,7 +35512,7 @@ window.KOMARI_DATA = {
       "title": "Domestic abuse: how to get help",
       "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
       "kind": "fact",
-      "upd": "2025-04-29"
+      "upd": "2026-11-25"
      }
     },
     {
@@ -35517,7 +35531,7 @@ window.KOMARI_DATA = {
        "title": "Domestic abuse: how to get help",
        "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
        "kind": "fact",
-       "upd": "2025-04-29"
+       "upd": "2026-11-25"
       }
      },
      "src": {
@@ -35525,7 +35539,7 @@ window.KOMARI_DATA = {
       "title": "Domestic abuse: how to get help",
       "url": "https://www.gov.uk/guidance/domestic-abuse-how-to-get-help",
       "kind": "fact",
-      "upd": "2025-04-29"
+      "upd": "2026-11-25"
      }
     },
     {
@@ -35943,8 +35957,8 @@ window.KOMARI_DATA = {
      "linkOk": true,
      "en": {
       "name": "Men's Advice Line",
-      "desc": "A helpline for men experiencing domestic abuse, run by Respect. Monday to Friday, 10am to 8pm.",
-      "hours": "Monday to Friday, 10am to 8pm.",
+      "desc": "A helpline for men experiencing domestic abuse, run by Respect. Monday to Friday, from 10am. The NHS page says it is open until 8pm, but the helpline's own website says until 5pm.",
+      "hours": "Monday to Friday, from 10am (until 5pm on the helpline's own website).",
       "src": {
        "org": "NHS website (nhs.uk)",
        "title": "Domestic violence and abuse",
@@ -37148,7 +37162,7 @@ window.KOMARI_DATA = {
        "title": "Find mental health help now",
        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/mental+health+and+drug+and+alcohol+services/mental+health+services/find+mental+health+help+now",
        "kind": "fact",
-       "upd": "2026-10-06"
+       "upd": "2026-12-02"
       }
      },
      "src": {
@@ -37156,7 +37170,7 @@ window.KOMARI_DATA = {
       "title": "Find mental health help now",
       "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/mental+health+and+drug+and+alcohol+services/mental+health+services/find+mental+health+help+now",
       "kind": "fact",
-      "upd": "2026-10-06"
+      "upd": "2026-12-02"
      }
     },
     {
@@ -37352,26 +37366,26 @@ window.KOMARI_DATA = {
     {
      "id": "auhealthdirect",
      "band": "now",
-     "tel": "1800 022 222",
+     "tel": "1800 633 422",
      "tel2": "",
-     "url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
-     "linkOk": true,
+     "url": "https://www.1800medicare.gov.au/",
+     "linkOk": false,
      "en": {
-      "name": "healthdirect helpline",
-      "desc": "Registered nurses give advice, 24 hours a day, 7 days a week, if you are unsure what to do. Free to call, but call charges may apply from mobiles. If you have a hearing or speech impairment, you can call the National Relay Service on 1800 555 677 and ask them to put you through to healthdirect.",
+      "name": "1800MEDICARE (national health advice line)",
+      "desc": "Registered nurses give free health advice, 24 hours a day, 7 days a week, if you are unsure what to do. This is the national name of the healthdirect helpline, which can also be reached on 1800 022 222. If you are deaf, hard of hearing, or have difficulty speaking, you can call the National Relay Service on 1800 555 677 and ask to be connected to 1800MEDICARE. If you need an interpreter, call TIS National on 131 450 and ask for 1800MEDICARE.",
       "hours": "24 hours a day, 7 days a week.",
       "src": {
-       "org": "healthdirect (Healthdirect Australia)",
-       "title": "How healthdirect can help you",
-       "url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+       "org": "1800MEDICARE (Healthdirect Australia)",
+       "title": "1800MEDICARE",
+       "url": "https://www.1800medicare.gov.au/",
        "kind": "fact",
        "upd": "none"
       }
      },
      "src": {
-      "org": "healthdirect (Healthdirect Australia)",
-      "title": "How healthdirect can help you",
-      "url": "https://www.healthdirect.gov.au/how-healthdirect-can-help-you",
+      "org": "1800MEDICARE (Healthdirect Australia)",
+      "title": "1800MEDICARE",
+      "url": "https://www.1800medicare.gov.au/",
       "kind": "fact",
       "upd": "none"
      }
@@ -37629,7 +37643,7 @@ window.KOMARI_DATA = {
      "en": {
       "name": "Australian Human Rights Commission (National Information Service)",
       "desc": "If you are thinking about making a complaint to the Australian Human Rights Commission, for example about discrimination, you can contact its National Information Service by phone or in writing.",
-      "hours": "Phone line: Monday to Friday, 10:00 AM to 4:00 PM AEST.",
+      "hours": "Phone line: Monday to Friday, 10:00 AM to 4:00 PM AEST. In December 2026 and January 2027 (Sydney time): Monday, Wednesday and Friday, 10am to 4pm; Tuesday and Thursday, 1pm to 4pm.",
       "src": {
        "org": "Australian Human Rights Commission",
        "title": "Contact us",
@@ -37851,7 +37865,7 @@ window.KOMARI_DATA = {
          "title": "Tourette syndrome",
          "url": "https://www.healthdirect.gov.au/conditions/brain-diseases/tourette-syndrome",
          "kind": "fact",
-         "upd": "2024-12"
+         "upd": "2026-12"
         }
        }
       ],
@@ -38937,7 +38951,7 @@ window.KOMARI_DATA = {
        "title": "General practices",
        "url": "https://www.healthnz.govt.nz/hospitals-services/services-support/general-practices",
        "kind": "fact",
-       "upd": "2026-07-22"
+       "upd": "2026-11-25"
       }
      },
      "src": {
@@ -38945,7 +38959,7 @@ window.KOMARI_DATA = {
       "title": "General practices",
       "url": "https://www.healthnz.govt.nz/hospitals-services/services-support/general-practices",
       "kind": "fact",
-      "upd": "2026-07-22"
+      "upd": "2026-11-25"
      }
     },
     {
@@ -38991,7 +39005,7 @@ window.KOMARI_DATA = {
        "title": "Mental health crisis assessment teams",
        "url": "https://www.healthnz.govt.nz/health-topics/mental-health/crisis-assessment-teams",
        "kind": "fact",
-       "upd": "2026-07-22"
+       "upd": "2026-12-08"
       }
      },
      "src": {
@@ -38999,7 +39013,7 @@ window.KOMARI_DATA = {
       "title": "Mental health crisis assessment teams",
       "url": "https://www.healthnz.govt.nz/health-topics/mental-health/crisis-assessment-teams",
       "kind": "fact",
-      "upd": "2026-07-22"
+      "upd": "2026-12-08"
      }
     },
     {
@@ -39836,7 +39850,7 @@ window.KOMARI_DATA = {
          "title": "Taking sick leave",
          "url": "https://www.employment.govt.nz/leave-and-holidays/sick-leave/taking-sick-leave",
          "kind": "fact",
-         "upd": "2026-09-07"
+         "upd": "2026-12-09"
         }
        ]
       },
@@ -39880,7 +39894,7 @@ window.KOMARI_DATA = {
         "title": "General practices",
         "url": "https://www.healthnz.govt.nz/hospitals-services/services-support/general-practices",
         "kind": "quote",
-        "upd": "2026-07-22"
+        "upd": "2026-11-25"
        }
       },
       {
@@ -41964,7 +41978,7 @@ window.KOMARI_DATA = {
      "band": "day",
      "tel": "",
      "tel2": "",
-     "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+     "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
      "linkOk": false,
      "de": {
       "name": "Sozialministeriumservice: Schlichtung",
@@ -41973,7 +41987,7 @@ window.KOMARI_DATA = {
       "src": {
        "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
        "title": "Schlichtung",
-       "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+       "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
        "kind": "fact",
        "upd": "none"
       }
@@ -41985,7 +41999,7 @@ window.KOMARI_DATA = {
       "src": {
        "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
        "title": "Schlichtung",
-       "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+       "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
        "kind": "fact",
        "upd": "none"
       }
@@ -41993,7 +42007,7 @@ window.KOMARI_DATA = {
      "src": {
       "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
       "title": "Schlichtung",
-      "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+      "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
       "kind": "fact",
       "upd": "none"
      }
@@ -43093,7 +43107,7 @@ window.KOMARI_DATA = {
         {
          "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
          "title": "Schlichtung",
-         "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+         "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
          "kind": "fact",
          "upd": "none"
         }
@@ -43120,7 +43134,7 @@ window.KOMARI_DATA = {
         {
          "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
          "title": "Behindertenpass",
-         "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Behindertenpass_und_Parkausweis/Behindertenpass/Behindertenpass.de.html",
+         "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/behindertenpass-und-parkausweis/behindertenpass.html",
          "kind": "fact",
          "upd": "none"
         },
@@ -43185,7 +43199,7 @@ window.KOMARI_DATA = {
        "src": {
         "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
         "title": "fit2work Personenberatung",
-        "url": "https://www.sozialministeriumservice.gv.at/Unternehmen/Arbeitsmarktprojekte/fit2work/fit2work/fit2work-Personenberatung.de.html",
+        "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/jugendliche-und-junge-erwachsene/fit2work/personenberatung.html",
         "kind": "fact",
         "upd": "none"
        }
@@ -44259,7 +44273,7 @@ window.KOMARI_DATA = {
         {
          "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
          "title": "Schlichtung",
-         "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Gleichstellung/Schlichtung/Schlichtung.de.html",
+         "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html",
          "kind": "fact",
          "upd": "none"
         }
@@ -44286,7 +44300,7 @@ window.KOMARI_DATA = {
         {
          "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
          "title": "Behindertenpass",
-         "url": "https://www.sozialministeriumservice.gv.at/Menschen_mit_Behinderung/Behindertenpass_und_Parkausweis/Behindertenpass/Behindertenpass.de.html",
+         "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/behindertenpass-und-parkausweis/behindertenpass.html",
          "kind": "fact",
          "upd": "none"
         },
@@ -44351,7 +44365,7 @@ window.KOMARI_DATA = {
        "src": {
         "org": "Sozialministeriumservice (Bundesamt für Soziales und Behindertenwesen)",
         "title": "fit2work Personenberatung",
-        "url": "https://www.sozialministeriumservice.gv.at/Unternehmen/Arbeitsmarktprojekte/fit2work/fit2work/fit2work-Personenberatung.de.html",
+        "url": "https://www.sozialministeriumservice.gv.at/leistungen-fuer/jugendliche-und-junge-erwachsene/fit2work/personenberatung.html",
         "kind": "fact",
         "upd": "none"
        }
@@ -44916,11 +44930,11 @@ window.KOMARI_DATA = {
       "desc": "Pour parler à une infirmière ou un infirmier autorisé en cas de difficultés de santé mentale ou de dépendance : 811 ou 1-844-259-1793. Service gratuit et confidentiel, en français, en anglais et dans d’autres langues des Territoires du Nord-Ouest.",
       "hours": "En tout temps.",
       "src": {
-       "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-       "title": "Help Lines",
-       "url": "https://www.hss.gov.nt.ca/en/services/mental-wellness-and-addictions-recovery/help-lines",
+       "org": "Gouvernement des Territoires du Nord-Ouest",
+       "title": "811",
+       "url": "https://gnwt.ca/health-and-wellness/healthy-lifestyles-and-health-promotion/811",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-02-10"
       }
      },
      "en": {
@@ -44928,19 +44942,19 @@ window.KOMARI_DATA = {
       "desc": "To speak with a registered nurse about mental health or addiction difficulties: 811 or 1-844-259-1793. Free and confidential service, in French, in English and in other languages of the Northwest Territories.",
       "hours": "At all times.",
       "src": {
-       "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-       "title": "Help Lines",
-       "url": "https://www.hss.gov.nt.ca/en/services/mental-wellness-and-addictions-recovery/help-lines",
+       "org": "Gouvernement des Territoires du Nord-Ouest",
+       "title": "811",
+       "url": "https://gnwt.ca/health-and-wellness/healthy-lifestyles-and-health-promotion/811",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-02-10"
       }
      },
      "src": {
-      "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-      "title": "Help Lines",
-      "url": "https://www.hss.gov.nt.ca/en/services/mental-wellness-and-addictions-recovery/help-lines",
+      "org": "Gouvernement des Territoires du Nord-Ouest",
+      "title": "811",
+      "url": "https://gnwt.ca/health-and-wellness/healthy-lifestyles-and-health-promotion/811",
       "kind": "fact",
-      "upd": "none"
+      "upd": "2026-02-10"
      }
     },
     {
@@ -45157,7 +45171,7 @@ window.KOMARI_DATA = {
        "title": "Demander une ordonnance de protection en matière civile",
        "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
        "kind": "fact",
-       "upd": "2026-06-25"
+       "upd": "2026-12-15"
       }
      },
      "en": {
@@ -45169,7 +45183,7 @@ window.KOMARI_DATA = {
        "title": "Demander une ordonnance de protection en matière civile",
        "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
        "kind": "fact",
-       "upd": "2026-06-25"
+       "upd": "2026-12-15"
       }
      },
      "src": {
@@ -45177,7 +45191,7 @@ window.KOMARI_DATA = {
       "title": "Demander une ordonnance de protection en matière civile",
       "url": "https://www.quebec.ca/justice-et-etat-civil/accompagnement-victimes-crime/mesures-protection-securite/demander-ordonnance-protection-civile",
       "kind": "fact",
-      "upd": "2026-06-25"
+      "upd": "2026-12-15"
      }
     },
     {
@@ -45271,11 +45285,11 @@ window.KOMARI_DATA = {
       "desc": "1-866-223-7775, pour toute personne qui vit aux Territoires du Nord-Ouest et qui subit de la violence à la maison.",
       "hours": "24 heures sur 24, 7 jours sur 7.",
       "src": {
-       "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-       "title": "Getting Help with Family Violence",
-       "url": "https://www.hss.gov.nt.ca/en/services/family-violence/getting-help-family-violence",
+       "org": "Gouvernement des Territoires du Nord-Ouest",
+       "title": "NWT Family Violence Shelters (Shelter Network)",
+       "url": "https://gnwt.ca/health-and-wellness/mental-health-and-addictions/mental-wellness-and-addictions-recovery/nwt-family-violence-shelters-shelter-network",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-12-07"
       }
      },
      "en": {
@@ -45283,19 +45297,19 @@ window.KOMARI_DATA = {
       "desc": "1-866-223-7775, for anyone who lives in the Northwest Territories and is experiencing violence at home.",
       "hours": "24 hours a day, 7 days a week.",
       "src": {
-       "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-       "title": "Getting Help with Family Violence",
-       "url": "https://www.hss.gov.nt.ca/en/services/family-violence/getting-help-family-violence",
+       "org": "Gouvernement des Territoires du Nord-Ouest",
+       "title": "NWT Family Violence Shelters (Shelter Network)",
+       "url": "https://gnwt.ca/health-and-wellness/mental-health-and-addictions/mental-wellness-and-addictions-recovery/nwt-family-violence-shelters-shelter-network",
        "kind": "fact",
-       "upd": "none"
+       "upd": "2026-12-07"
       }
      },
      "src": {
-      "org": "Gouvernement des Territoires du Nord-Ouest (Santé et Services sociaux)",
-      "title": "Getting Help with Family Violence",
-      "url": "https://www.hss.gov.nt.ca/en/services/family-violence/getting-help-family-violence",
+      "org": "Gouvernement des Territoires du Nord-Ouest",
+      "title": "NWT Family Violence Shelters (Shelter Network)",
+      "url": "https://gnwt.ca/health-and-wellness/mental-health-and-addictions/mental-wellness-and-addictions-recovery/nwt-family-violence-shelters-shelter-network",
       "kind": "fact",
-      "upd": "none"
+      "upd": "2026-12-07"
      }
     },
     {
@@ -45353,7 +45367,7 @@ window.KOMARI_DATA = {
        "title": "Info-Santé 811",
        "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-sante-811",
        "kind": "fact",
-       "upd": "2022-12-07"
+       "upd": "2026-12-17"
       }
      },
      "en": {
@@ -45365,7 +45379,7 @@ window.KOMARI_DATA = {
        "title": "Info-Santé 811",
        "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-sante-811",
        "kind": "fact",
-       "upd": "2022-12-07"
+       "upd": "2026-12-17"
       }
      },
      "src": {
@@ -45373,7 +45387,7 @@ window.KOMARI_DATA = {
       "title": "Info-Santé 811",
       "url": "https://www.quebec.ca/sante/trouver-une-ressource/info-sante-811",
       "kind": "fact",
-      "upd": "2022-12-07"
+      "upd": "2026-12-17"
      }
     },
     {
@@ -45626,7 +45640,7 @@ window.KOMARI_DATA = {
        "title": "Contactez la Commission",
        "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
        "kind": "fact",
-       "upd": "2026-12-02"
+       "upd": "2026-12-22"
       }
      },
      "en": {
@@ -45638,7 +45652,7 @@ window.KOMARI_DATA = {
        "title": "Contactez la Commission",
        "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
        "kind": "fact",
-       "upd": "2026-12-02"
+       "upd": "2026-12-22"
       }
      },
      "src": {
@@ -45646,7 +45660,7 @@ window.KOMARI_DATA = {
       "title": "Contactez la Commission",
       "url": "https://www.ccdp-chrc.gc.ca/contactez-la-commission",
       "kind": "fact",
-      "upd": "2026-12-02"
+      "upd": "2026-12-22"
      }
     },
     {
@@ -45862,7 +45876,7 @@ window.KOMARI_DATA = {
          "title": "Autoformation Mieux accueillir les personnes handicapées : le trouble du spectre de l’autisme",
          "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/participation-sociale-personnes-handicapees/autoformation-mieux-accueillir-personnes-handicapees/trouble-spectre-autisme",
          "kind": "fact",
-         "upd": "2024-05-01"
+         "upd": "2026-12-15"
         }
        }
       ],
@@ -46246,7 +46260,7 @@ window.KOMARI_DATA = {
          "title": "Autoformation Mieux accueillir les personnes handicapées : le trouble du spectre de l’autisme",
          "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/participation-sociale-personnes-handicapees/autoformation-mieux-accueillir-personnes-handicapees/trouble-spectre-autisme",
          "kind": "fact",
-         "upd": "2024-05-01"
+         "upd": "2026-12-15"
         }
        }
       ],
@@ -46446,7 +46460,7 @@ window.KOMARI_DATA = {
          "title": "Mesures d'adaptation en milieu de travail - Un guide pour les milieux de travail sous réglementation fédérale",
          "url": "https://www.ccdp-chrc.gc.ca/node/771",
          "kind": "fact",
-         "upd": "2026-11-16"
+         "upd": "2026-12-22"
         },
         {
          "org": "Commission ontarienne des droits de la personne (CODP)",
@@ -46494,7 +46508,7 @@ window.KOMARI_DATA = {
          "title": "Mesures d'adaptation en milieu de travail - Un guide pour les milieux de travail sous réglementation fédérale",
          "url": "https://www.ccdp-chrc.gc.ca/node/771",
          "kind": "fact",
-         "upd": "2026-11-16"
+         "upd": "2026-12-22"
         }
        ]
       },
@@ -46723,7 +46737,7 @@ window.KOMARI_DATA = {
          "title": "Autoformation Mieux accueillir les personnes handicapées : le trouble du spectre de l’autisme",
          "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/participation-sociale-personnes-handicapees/autoformation-mieux-accueillir-personnes-handicapees/trouble-spectre-autisme",
          "kind": "fact",
-         "upd": "2024-05-01"
+         "upd": "2026-12-15"
         }
        }
       ],
@@ -47107,7 +47121,7 @@ window.KOMARI_DATA = {
          "title": "Autoformation Mieux accueillir les personnes handicapées : le trouble du spectre de l’autisme",
          "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/participation-sociale-personnes-handicapees/autoformation-mieux-accueillir-personnes-handicapees/trouble-spectre-autisme",
          "kind": "fact",
-         "upd": "2024-05-01"
+         "upd": "2026-12-15"
         }
        }
       ],
@@ -47307,7 +47321,7 @@ window.KOMARI_DATA = {
          "title": "Mesures d'adaptation en milieu de travail - Un guide pour les milieux de travail sous réglementation fédérale",
          "url": "https://www.ccdp-chrc.gc.ca/node/771",
          "kind": "fact",
-         "upd": "2026-11-16"
+         "upd": "2026-12-22"
         },
         {
          "org": "Commission ontarienne des droits de la personne (CODP)",
@@ -47355,7 +47369,7 @@ window.KOMARI_DATA = {
          "title": "Mesures d'adaptation en milieu de travail - Un guide pour les milieux de travail sous réglementation fédérale",
          "url": "https://www.ccdp-chrc.gc.ca/node/771",
          "kind": "fact",
-         "upd": "2026-11-16"
+         "upd": "2026-12-22"
         }
        ]
       },
@@ -47758,7 +47772,7 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "ptpt": {
       "name": "Madeira e Açores: serviços de saúde da região",
-      "desc": "Na Madeira, a página da Direção Regional da Saúde indica a Linha de Apoio Psicológico do SESARAM (969 320 140) e a linha 1411; a página não indica horário. Nos Açores, não encontrámos uma página pública atual com uma linha de apoio; pergunte nos serviços de saúde da sua ilha.",
+      "desc": "Na Madeira, a página da Direção Regional da Saúde indica a Linha de Apoio Psicológico do SESARAM (969 320 140) e a linha 1411; a página não indica horário. Nos Açores, o Governo Regional indica o 1411, a linha de prevenção do suicídio, como único número na região, 24 horas por dia.",
       "hours": "",
       "src": {
        "org": "Governo Regional da Madeira, Direção Regional da Saúde",
@@ -47770,7 +47784,7 @@ window.KOMARI_DATA = {
      },
      "en": {
       "name": "Madeira and the Azores: regional health services",
-      "desc": "In Madeira, the page of the Direção Regional da Saúde (Regional Directorate of Health) lists the Linha de Apoio Psicológico of SESARAM (969 320 140) and the 1411 line; the page does not give opening hours. In the Azores, we did not find a current public page with a support line; ask at the health services on your island.",
+      "desc": "In Madeira, the page of the Direção Regional da Saúde (Regional Directorate of Health) lists the Linha de Apoio Psicológico of SESARAM (969 320 140) and the 1411 line; the page does not give opening hours. In the Azores, the regional government gives 1411, the suicide prevention line, as the only number in the region, 24 hours a day.",
       "hours": "",
       "src": {
        "org": "Governo Regional da Madeira, Direção Regional da Saúde",
@@ -51273,21 +51287,14 @@ window.KOMARI_DATA = {
       },
       {
        "h": "Para algunos trámites se piden informes médicos u otros documentos",
-       "body": "Algunos trámites piden documentos médicos. Lo que hace falta depende de cada trámite.\n\nPara el Certificado de Discapacidad del DIF, en un Centro de Rehabilitación se pide un informe médico que describa el diagnóstico y una identificación oficial.\n\nCon ese certificado y una identificación oficial se tramita la Credencial Nacional para Personas con Discapacidad.\n\nLa Pensión para el Bienestar de las Personas con Discapacidad Permanente pide un certificado o constancia médica de una institución pública de salud federal, estatal o municipal que acredite la discapacidad permanente. Es para personas mexicanas que viven en México y cumplen los requisitos.\n\nAntes de empezar un trámite, pregunta en la oficina que corresponde qué documentos hacen falta.",
+       "body": "Algunos trámites piden documentos médicos. Lo que hace falta depende de cada trámite.\n\nPara la credencial del DIF para personas con discapacidad permanente se piden, entre otros, un documento de un médico especialista que acredite la discapacidad (se tramita antes), el acta de nacimiento, la CURP y un comprobante de domicilio.\n\nLa Pensión para el Bienestar de las Personas con Discapacidad Permanente pide un certificado o constancia médica de una institución pública de salud federal, estatal o municipal que acredite la discapacidad permanente. Es para personas mexicanas que viven en México y cumplen los requisitos.\n\nAntes de empezar un trámite, pregunta en la oficina que corresponde qué documentos hacen falta.",
        "srcs": [
         {
          "org": "Sistema Nacional para el Desarrollo Integral de la Familia (DIF) (gob.mx)",
-         "title": "Certificado de Discapacidad",
-         "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=DIF-2020-036-010-A",
+         "title": "Credencialización de las personas con discapacidad",
+         "url": "https://www.gob.mx/difnacional/acciones-y-programas/credencializacion-de-las-personas-con-discapacidad",
          "kind": "fact",
-         "upd": "none"
-        },
-        {
-         "org": "Sistema Nacional para el Desarrollo Integral de la Familia (DIF) (gob.mx)",
-         "title": "Credencial Nacional para Personas con Discapacidad",
-         "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=DIF-2020-036-006-A",
-         "kind": "fact",
-         "upd": "none"
+         "upd": "2016-10-03"
         },
         {
          "org": "Secretaría de Bienestar (gob.mx)",
@@ -52426,21 +52433,14 @@ window.KOMARI_DATA = {
       },
       {
        "h": "Some procedures ask for medical reports or other documents",
-       "body": "Some procedures ask for medical documents. What is needed depends on each procedure.\n\nFor the DIF Certificado de Discapacidad (disability certificate), a Centro de Rehabilitación (rehabilitation center) asks for a government-issued ID and a medical report that describes the diagnosis.\n\nWith that certificate and a government-issued ID, you apply for the Credencial Nacional para Personas con Discapacidad (national card for people with disabilities).\n\nThe Pensión para el Bienestar de las Personas con Discapacidad Permanente (pension for people with a permanent disability) asks for a medical certificate or statement from a federal, state or municipal public health institution that shows the permanent disability. It is for Mexican nationals who live in Mexico and meet the requirements.\n\nBefore starting a procedure, ask the relevant office which documents are needed.",
+       "body": "Some procedures ask for medical documents. What is needed depends on each procedure.\n\nFor the DIF card for people with a permanent disability, you are asked for, among other things, a document from a specialist doctor that shows the disability (you get it beforehand), your birth certificate, your CURP (population registry code) and proof of address.\n\nThe Pensión para el Bienestar de las Personas con Discapacidad Permanente (pension for people with a permanent disability) asks for a medical certificate or statement from a federal, state or municipal public health institution that shows the permanent disability. It is for Mexican nationals who live in Mexico and meet the requirements.\n\nBefore starting a procedure, ask the relevant office which documents are needed.",
        "srcs": [
         {
          "org": "Sistema Nacional para el Desarrollo Integral de la Familia (DIF) (gob.mx)",
-         "title": "Certificado de Discapacidad",
-         "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=DIF-2020-036-010-A",
+         "title": "Credencialización de las personas con discapacidad",
+         "url": "https://www.gob.mx/difnacional/acciones-y-programas/credencializacion-de-las-personas-con-discapacidad",
          "kind": "fact",
-         "upd": "none"
-        },
-        {
-         "org": "Sistema Nacional para el Desarrollo Integral de la Familia (DIF) (gob.mx)",
-         "title": "Credencial Nacional para Personas con Discapacidad",
-         "url": "https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=DIF-2020-036-006-A",
-         "kind": "fact",
-         "upd": "none"
+         "upd": "2016-10-03"
         },
         {
          "org": "Secretaría de Bienestar (gob.mx)",
@@ -52576,14 +52576,14 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "en": {
       "name": "995 (ambulance) or 999 (police)",
-      "desc": "If a life is in danger or someone needs emergency medical help, call 995 for an ambulance, or 999 for the police. If you cannot speak or it is not safe to call, you can send an SMS to 70999 (police) saying what is happening and where. You can also go to the emergency department (A&E) of any hospital.",
+      "desc": "If a life is in danger or someone needs emergency medical help, call 995 for an ambulance, or 999 for the police. If you cannot speak or it is not safe to call, you can send an SMS to 70999 (police) saying what is happening and where. If you are deaf, hard of hearing or have a speech impairment, you can also send an SMS to 70995 for an ambulance or a fire engine. You can also go to the emergency department (A&E) of any hospital.",
       "hours": "For emergencies.",
       "src": {
        "org": "Singapore Civil Defence Force",
        "title": "Emergency Medical Services",
        "url": "https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services",
        "kind": "fact",
-       "upd": "2026-07-01"
+       "upd": "2026-12-10"
       }
      },
      "src": {
@@ -52591,7 +52591,7 @@ window.KOMARI_DATA = {
       "title": "Emergency Medical Services",
       "url": "https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services",
       "kind": "fact",
-      "upd": "2026-07-01"
+      "upd": "2026-12-10"
      }
     },
     {
@@ -56315,7 +56315,7 @@ window.KOMARI_DATA = {
        "title": "Handling emergencies",
        "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies",
        "kind": "fact",
-       "upd": "2026-10-01"
+       "upd": "2026-11-30"
       }
      },
      "src": {
@@ -56576,7 +56576,7 @@ window.KOMARI_DATA = {
        "title": "محاربة الإتجار بالبشر",
        "url": "https://u.ae/ar/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
        "kind": "fact",
-       "upd": "2026-09-03"
+       "upd": "2026-12-21"
       }
      },
      "en": {
@@ -56588,7 +56588,7 @@ window.KOMARI_DATA = {
        "title": "Combatting human trafficking",
        "url": "https://u.ae/en/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
        "kind": "fact",
-       "upd": "2026-08-27"
+       "upd": "2026-12-21"
       }
      },
      "src": {
@@ -56596,7 +56596,7 @@ window.KOMARI_DATA = {
       "title": "محاربة الإتجار بالبشر",
       "url": "https://u.ae/ar/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
       "kind": "fact",
-      "upd": "2026-09-03"
+      "upd": "2026-12-21"
      }
     },
     {
@@ -56607,27 +56607,27 @@ window.KOMARI_DATA = {
      "url": "",
      "linkOk": false,
      "ar": {
-      "name": "مراكز إيواء للنساء والأطفال (8007283)",
-      "desc": "تذكر بوابة حكومة الإمارات هذا الرقم خطًا ساخنًا لبلاغات الإتجار بالبشر.",
+      "name": "مركز أبوظبي للإيواء والرعاية الإنسانية «إيواء» (8007283)",
+      "desc": "تذكر بوابة حكومة الإمارات هذا الرقم خطًا ساخنًا للإبلاغ عن حالات الإتجار بالبشر. ويوفر المركز مأوى آمنًا ورعاية لضحايا الإتجار بالبشر وضحايا العنف بأشكاله، ومنه العنف الأسري.",
       "hours": "",
       "src": {
        "org": "المنصة الرسمية لحكومة الإمارات العربية المتحدة (u.ae)",
        "title": "محاربة الإتجار بالبشر",
        "url": "https://u.ae/ar/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
        "kind": "fact",
-       "upd": "2026-09-03"
+       "upd": "2026-12-21"
       }
      },
      "en": {
-      "name": "EWAA Shelter for Women and Children (800 7283)",
-      "desc": "The UAE Government portal gives this number as the hotline for human trafficking issues.",
+      "name": "Abu Dhabi Center for Sheltering and Humanitarian Care, EWAA (800 7283)",
+      "desc": "The UAE Government portal gives this number as the EWAA hotline. The center offers a safe place to stay and care for victims of human trafficking and of all forms of violence, including domestic violence.",
       "hours": "",
       "src": {
        "org": "The Official Portal of the UAE Government (u.ae)",
        "title": "Combatting human trafficking",
        "url": "https://u.ae/en/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
        "kind": "fact",
-       "upd": "2026-08-27"
+       "upd": "2026-12-21"
       }
      },
      "src": {
@@ -56635,7 +56635,7 @@ window.KOMARI_DATA = {
       "title": "محاربة الإتجار بالبشر",
       "url": "https://u.ae/ar/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking",
       "kind": "fact",
-      "upd": "2026-09-03"
+      "upd": "2026-12-21"
      }
     },
     {
@@ -65447,8 +65447,8 @@ window.KOMARI_DATA = {
      "linkOk": false,
      "nl": {
       "name": "Unia (discriminatie)",
-      "desc": "Bij discriminatie, bijvoorbeeld om een handicap. Gratis nummer 0800 12 800, op werkdagen van 9.30 tot 13 uur. Vermeld je naam: bij een melding zonder naam opent Unia geen dossier. Voor Vlaamse bevoegdheden, zoals de huurmarkt of Nederlandstalig onderwijs, is het VMRI bevoegd.",
-      "hours": "Werkdagen van 9.30 tot 13 uur.",
+      "desc": "Bij discriminatie, bijvoorbeeld om een handicap. Gratis nummer 0800 12 800, op maandag, woensdag, donderdag en vrijdag van 9.30 tot 13 uur. Vermeld je naam: bij een melding zonder naam opent Unia geen dossier. Voor Vlaamse bevoegdheden, zoals de huurmarkt of Nederlandstalig onderwijs, is het VMRI bevoegd.",
+      "hours": "Maandag, woensdag, donderdag en vrijdag van 9.30 tot 13 uur.",
       "src": {
        "org": "Unia",
        "title": "Discriminatie melden",
@@ -65459,20 +65459,20 @@ window.KOMARI_DATA = {
      },
      "fr": {
       "name": "Unia (discrimination)",
-      "desc": "En cas de discrimination, par exemple liée à un handicap. Numéro gratuit 0800 12 800, les jours ouvrables de 9 h 30 à 13 h. Indiquez votre nom : sans nom, Unia n’ouvre pas de dossier. Pour les compétences flamandes, comme le marché locatif ou l’enseignement en néerlandais, c’est le VMRI qui est compétent.",
-      "hours": "Jours ouvrables de 9 h 30 à 13 h.",
+      "desc": "En cas de discrimination, par exemple liée à un handicap. Numéro gratuit 0800 12 800, les lundis, mardis, mercredis et vendredis de 9 h 30 à 13 h. Indiquez votre nom : sans nom, Unia n’ouvre pas de dossier. Pour les compétences flamandes, comme le marché locatif ou l’enseignement en néerlandais, c’est le VMRI qui est compétent.",
+      "hours": "Lundi, mardi, mercredi et vendredi de 9 h 30 à 13 h.",
       "src": {
        "org": "Unia",
-       "title": "Discriminatie melden",
-       "url": "https://www.unia.be/nl/discriminatie-melden",
+       "title": "Signaler une discrimination",
+       "url": "https://www.unia.be/fr/signaler-discrimination",
        "kind": "fact",
        "upd": "none"
       }
      },
      "de": {
       "name": "Unia (Diskriminierung)",
-      "desc": "Bei Diskriminierung, zum Beispiel wegen einer Behinderung. Kostenlose Nummer 0800 12 800, werktags von 9.30 bis 13 Uhr. Nennen Sie Ihren Namen: Ohne Namen eröffnet Unia keine Akte. Für flämische Zuständigkeiten, etwa den Mietmarkt oder den niederländischsprachigen Unterricht, ist das VMRI zuständig.",
-      "hours": "Werktags von 9.30 bis 13 Uhr.",
+      "desc": "Bei Diskriminierung, zum Beispiel wegen einer Behinderung. Kostenlose Nummer 0800 12 800, werktags von 9.30 bis 13 Uhr (auf Niederländisch nicht dienstags, auf Französisch nicht donnerstags). Nennen Sie Ihren Namen: Ohne Namen eröffnet Unia keine Akte. Für flämische Zuständigkeiten, etwa den Mietmarkt oder den niederländischsprachigen Unterricht, ist das VMRI zuständig.",
+      "hours": "Werktags von 9.30 bis 13 Uhr (auf Niederländisch nicht dienstags, auf Französisch nicht donnerstags).",
       "src": {
        "org": "Unia",
        "title": "Discriminatie melden",
@@ -65483,12 +65483,12 @@ window.KOMARI_DATA = {
      },
      "en": {
       "name": "Unia (discrimination)",
-      "desc": "For discrimination, for example because of a disability. Free number 0800 12 800, working days 9:30 to 13:00. Give your name: without a name, Unia does not open a case. For Flemish matters, such as the rental market or Dutch-language education, the VMRI is responsible.",
-      "hours": "Working days, 9:30 to 13:00.",
+      "desc": "For discrimination, for example because of a disability. Free number 0800 12 800, working days 9:30 to 13:00 (in Dutch not on Tuesdays, in French not on Thursdays). Give your name: without a name, Unia does not open a case. For Flemish matters, such as the rental market or Dutch-language education, the VMRI is responsible.",
+      "hours": "Working days, 9:30 to 13:00 (in Dutch not on Tuesdays, in French not on Thursdays).",
       "src": {
        "org": "Unia",
-       "title": "Discriminatie melden",
-       "url": "https://www.unia.be/nl/discriminatie-melden",
+       "title": "Report discrimination",
+       "url": "https://www.unia.be/en/report-discrimination",
        "kind": "fact",
        "upd": "none"
       }
