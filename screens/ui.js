@@ -9,7 +9,10 @@
 (function(){
   var DEV = ['attention','social','reading'];   // 「いつから」で「小さいころから」を先頭に・「学校に…」を足す(SPEC_V1 4-3)
   var OTHERS = ['repeat','wave'];               // 「まわりの人から言われた」の問いを足す(SPEC_V1 4-3)
-  function fmt(s, map){ var out = String(s); for(var k in map){ out = out.split('{' + k + '}').join(String(map[k])); } return out; }
+  /* 右から左のことば(ar)の画面では、区切りのある番号・日付・「1 / 6」が逆の並びに見える。見えない印(\u2066〜\u2069)ではさんで左から右に保つ(2026-12-24) */
+  function ltrNum(s){ return s.replace(/[*+]?\d+(?:(?: ?\/ ?|[ \-])\d+)+/g, '\u2066$&\u2069'); }
+  function isRtl(){ var d = document.documentElement; return !!d && d.dir === 'rtl'; }
+  function fmt(s, map){ var out = String(s); for(var k in map){ out = out.split('{' + k + '}').join(String(map[k])); } return isRtl() ? ltrNum(out) : out; }
   /* いま選んでいる国の箱(SPEC_V1 第9節・多国籍版)。箱の形は 0.1.x の data.js と同じ(ver・order・links・windows・<ことば>)。
      国はせってい(App.pref().country)。まだ選んでいない(はじめての使い方の途中)ときは先頭の国 */
   var EMPTY = { ver:'', order:[], links:{}, windows:[], freeHosts:[], fallback:'ja', ja:{ groups:{}, common:{} } };
